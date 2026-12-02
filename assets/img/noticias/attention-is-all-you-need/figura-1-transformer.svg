@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 55 580 752" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle">
+  <title>Figura 1. El Transformer: arquitectura del modelo (adaptada de Vaswani et al., 2017)</title>
+  <defs>
+    <marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1a1a1a"/></marker>
+    <symbol id="seno" viewBox="-16 -16 32 32"><circle r="15" fill="#fff" stroke="#1a1a1a" stroke-width="1.4"/><path d="M-11,0 C-8,-10 -3,-10 0,0 S8,10 11,0" fill="none" stroke="#1a1a1a" stroke-width="1.4"/></symbol>
+  </defs>
+  <rect y="55" width="580" height="752" fill="#fff"/>
+  <g stroke="#1a1a1a" stroke-width="1.5">
+    <!-- pilas -->
+    <rect x="85" y="350" width="185" height="268" rx="12" fill="#f2f2f2"/>
+    <rect x="330" y="212" width="195" height="406" rx="12" fill="#f2f2f2"/>
+    <!-- codificador -->
+    <rect x="105" y="366" width="150" height="22" rx="4" fill="#f4f6c8"/>
+    <rect x="105" y="412" width="150" height="44" rx="4" fill="#c9e7f5"/>
+    <rect x="105" y="492" width="150" height="22" rx="4" fill="#f4f6c8"/>
+    <rect x="105" y="538" width="150" height="44" rx="4" fill="#fbe2c4"/>
+    <rect x="105" y="672" width="150" height="44" rx="4" fill="#f8d7dc"/>
+    <!-- decodificador -->
+    <rect x="345" y="130" width="150" height="22" rx="4" fill="#d4ecd2"/>
+    <rect x="345" y="176" width="150" height="22" rx="4" fill="#dcdaf3"/>
+    <rect x="345" y="228" width="150" height="22" rx="4" fill="#f4f6c8"/>
+    <rect x="345" y="274" width="150" height="44" rx="4" fill="#c9e7f5"/>
+    <rect x="345" y="352" width="150" height="22" rx="4" fill="#f4f6c8"/>
+    <rect x="345" y="398" width="150" height="44" rx="4" fill="#fbe2c4"/>
+    <rect x="345" y="492" width="150" height="22" rx="4" fill="#f4f6c8"/>
+    <rect x="345" y="530" width="150" height="58" rx="4" fill="#fbe2c4"/>
+    <rect x="345" y="672" width="150" height="44" rx="4" fill="#f8d7dc"/>
+  </g>
+  <g fill="none" stroke="#1a1a1a" stroke-width="1.6" marker-end="url(#f)">
+    <!-- codificador: entrada, embedding, suma posicional -->
+    <path d="M180,760 V718"/>
+    <path d="M180,672 V651"/>
+    <path d="M154,640 H170"/>
+    <path d="M180,631 V600 H145 V584"/>
+    <path d="M180,600 V584"/>
+    <path d="M180,600 H215 V584"/>
+    <path d="M180,608 H95 V503 H103"/>
+    <path d="M180,538 V516"/>
+    <path d="M180,492 V458"/>
+    <path d="M180,474 H95 V377 H103"/>
+    <path d="M180,412 V390"/>
+    <!-- salida del codificador hacia la atención del decodificador (claves y valores) -->
+    <path d="M180,366 V330 H318 V462 H380 V444"/>
+    <path d="M318,462 H420 V444"/>
+    <!-- decodificador -->
+    <path d="M420,760 V718"/>
+    <path d="M420,672 V651"/>
+    <path d="M446,640 H430"/>
+    <path d="M420,631 V600 H380 V590"/>
+    <path d="M420,600 V590"/>
+    <path d="M420,600 H460 V590"/>
+    <path d="M420,610 H510 V503 H497"/>
+    <path d="M420,530 V516"/>
+    <path d="M420,492 V478 H460 V444"/>
+    <path d="M420,486 H510 V363 H497"/>
+    <path d="M420,352 V320"/>
+    <path d="M420,340 H510 V239 H497"/>
+    <path d="M420,274 V252"/>
+    <path d="M420,228 V200"/>
+    <path d="M420,176 V154"/>
+    <path d="M420,130 V106"/>
+  </g>
+  <g fill="#fff" stroke="#1a1a1a" stroke-width="1.4">
+    <circle cx="180" cy="640" r="9"/>
+    <circle cx="420" cy="640" r="9"/>
+  </g>
+  <g stroke="#1a1a1a" stroke-width="1.4">
+    <path d="M174,640 H186 M180,634 V646"/>
+    <path d="M414,640 H426 M420,634 V646"/>
+  </g>
+  <use href="#seno" x="122" y="624" width="32" height="32"/>
+  <use href="#seno" x="446" y="624" width="32" height="32"/>
+  <g fill="#1a1a1a">
+    <!-- rótulos del codificador -->
+    <text x="180" y="381.5">Suma y normalización</text>
+    <text x="180" y="430">Red</text><text x="180" y="446">feed-forward</text>
+    <text x="180" y="507.5">Suma y normalización</text>
+    <text x="180" y="556">Atención</text><text x="180" y="572">multicabeza</text>
+    <text x="180" y="690">Embedding</text><text x="180" y="706">de entrada</text>
+    <text x="180" y="780" font-size="14">Entradas</text>
+    <text x="116" y="636" text-anchor="end">Codificación</text><text x="116" y="652" text-anchor="end">posicional</text>
+    <text x="74" y="488" text-anchor="end" font-size="15">N×</text>
+    <!-- rótulos del decodificador -->
+    <text x="420" y="78" font-size="14">Probabilidades</text><text x="420" y="96" font-size="14">de salida</text>
+    <text x="420" y="145.5">Softmax</text>
+    <text x="420" y="191.5">Lineal</text>
+    <text x="420" y="243.5">Suma y normalización</text>
+    <text x="420" y="292">Red</text><text x="420" y="308">feed-forward</text>
+    <text x="420" y="367.5">Suma y normalización</text>
+    <text x="420" y="416">Atención</text><text x="420" y="432">multicabeza</text>
+    <text x="420" y="507.5">Suma y normalización</text>
+    <text x="420" y="547">Atención</text><text x="420" y="563">multicabeza</text><text x="420" y="579">enmascarada</text>
+    <text x="420" y="690">Embedding</text><text x="420" y="706">de salida</text>
+    <text x="420" y="778" font-size="14">Salidas</text><text x="420" y="795" font-size="13">(desplazadas a la derecha)</text>
+    <text x="484" y="636" text-anchor="start">Codificación</text><text x="484" y="652" text-anchor="start">posicional</text>
+    <text x="536" y="420" text-anchor="start" font-size="15">N×</text>
+  </g>
+</svg>

@@ -173,6 +173,21 @@ body.blog a { color: var(--bl-cat-osc, #0b7f99); }
 .bl-texto blockquote { margin: 1.6rem 0; padding: .2rem 0 .2rem 1.1rem; border-left: 3px solid var(--bl-cat); color: var(--bl-tenue); }
 .bl-texto hr { margin: 2.5rem 0; border: 0; border-top: 1px solid var(--bl-borde); }
 .bl-tabla { overflow-x: auto; }
+/* Figuras y tablas tomadas de artículos (lecturas guiadas): figura sobre fondo blanco también en modo oscuro, epígrafe
+   a la izquierda y tablas numéricas centradas; las fórmulas en bloque se desplazan en pantallas angostas */
+.bl-texto .bl-paper { margin: 2rem 0; }
+.bl-texto .bl-paper img { display: block; width: 100%; max-width: 520px; height: auto; margin: 0 auto; padding: .8rem; border: 1px solid var(--bl-borde); border-radius: 14px; background: #fff; }
+.bl-texto .bl-paper.ancha img { max-width: 660px; }
+.bl-texto .bl-paper figcaption { margin: .7rem 0; color: var(--bl-tenue); font-size: .85rem; line-height: 1.55; }
+.bl-texto .bl-paper table { margin: 0; font-size: .86rem; }
+.bl-texto .bl-paper th, .bl-texto .bl-paper td { padding: .4rem .55rem; text-align: center; vertical-align: middle; white-space: nowrap; }
+.bl-texto .bl-paper th:first-child, .bl-texto .bl-paper td:first-child { text-align: left; }
+.bl-texto .bl-paper.compacta table { font-size: .76rem; }
+.bl-texto .bl-paper.compacta th, .bl-texto .bl-paper.compacta td { padding: .3rem .4rem; text-align: center; }
+.bl-texto .katex-display { overflow-x: auto; overflow-y: hidden; padding: .2rem 0; }
+.bl-texto details { margin: 1.2rem 0 1.6rem; }
+.bl-texto details summary { cursor: pointer; color: var(--bl-tinta); font-weight: 600; }
+.bl-texto details ol { margin-top: 1rem; font-size: .88rem; line-height: 1.6; }
 /* Recuadro final de los artículos técnicos */
 .bl-texto .post-cta { margin-top: 3rem; padding: 2rem 2.2rem; border-radius: 16px; background: linear-gradient(135deg, var(--bl-noche), #13254a); color: #e8f1ff; text-align: center; }
 .bl-texto .post-cta h3 { margin-top: 0; color: #fff; }

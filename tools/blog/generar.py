@@ -1,10 +1,11 @@
-"""Genera el blog del LICDIA (/blog/) a partir de tools/blog/entradas/*.md.
+r"""Genera el blog del LICDIA (/blog/) a partir de tools/blog/entradas/*.md.
 
 Cada entrada es Markdown (admite HTML) con un encabezado entre dos líneas '---', una clave por línea:
   titulo, fecha (AAAA-MM-DD), autores, categoria (novedades | publicaciones | tesis | tecnicos),
   tema (ia | blockchain | datos), idioma (es | en), resumen
   y, si hacen falta: imagen, imagen_alt, imagen_vertical (si), imagen_en_entrada (no: la imagen queda solo para la
-  tarjeta y para compartir), video (id de YouTube), etiqueta, slug, codigo (si).
+  tarjeta y para compartir), video (id de YouTube), etiqueta, slug, codigo (si),
+  matematica (si: fórmulas LaTeX entre $$ … $$ o \( … \), que dibuja KaTeX).
 Escribe blog/<slug>/index.html, blog/index.html y blog/feed.xml; el bloque de novedades de la portada y las URL del blog
 en sitemap.xml (entre <!-- BLOG:INICIO --> y <!-- BLOG:FIN -->); y la redirección de /dev-ia/blog/ al blog
 (/blockchain-dev/blog/ tiene sus propias notas y no se toca).
@@ -38,6 +39,8 @@ MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto
          "diciembre"]
 REDIRECCIONES = ["dev-ia/blog"]  # blockchain-dev/blog has its own hand-written notes
 EN_PORTADA = 3   # entradas en el bloque de novedades de la portada (sin los artículos técnicos, que están en inglés)
+MATEMATICA = re.compile(r"\$\$.+?\$\$|\\\(.+?\\\)", re.S)   # fórmulas en bloque ($$ … $$) y en línea (\( … \))
+KATEX = "https://cdn.jsdelivr.net/npm/katex@0.16.11/dist"
 
 
 def leer(ruta):
@@ -57,12 +60,21 @@ def leer(ruta):
         raise SystemExit(f"{ruta.name}: categoría, tema o idioma desconocido")
     meta["fecha"] = datetime.date.fromisoformat(meta["fecha"])
     meta["slug"] = meta.get("slug") or re.sub(r"^\d{4}-\d{2}-\d{2}-", "", ruta.stem)
-    cuerpo = markdown.markdown(m.group(2), extensions=["extra", "sane_lists"])
+    texto_md, formulas = m.group(2), []
+    if meta.get("matematica") == "si":   # las fórmulas no pasan por Markdown (rompería _ y *): KaTeX las dibuja en el navegador
+        def guardar(f):
+            formulas.append(f.group(0))
+            return f"MATE{len(formulas) - 1}FIN"
+        texto_md = MATEMATICA.sub(guardar, texto_md)
+    cuerpo = markdown.markdown(texto_md, extensions=["extra", "sane_lists"])
+    for i, f in enumerate(formulas):
+        cuerpo = cuerpo.replace(f"MATE{i}FIN", html.escape(f, quote=False), 1)
     cuerpo = cuerpo.replace("<table>", '<div class="bl-tabla"><table>').replace("</table>", "</table></div>")
     plano = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", cuerpo))).strip()
     meta["cuerpo"] = cuerpo
     meta["hash"] = hashlib.sha256((meta["titulo"] + "\n" + plano).encode("utf-8")).hexdigest()
-    meta["minutos"] = max(1, round(len(plano.split()) / 220))
+    palabras = len(MATEMATICA.sub(" ", plano).split())   # el código LaTeX de las fórmulas no cuenta como lectura
+    meta["minutos"] = max(1, round(palabras / 220))
     return meta
 
 
@@ -139,6 +151,12 @@ def pagina_entrada(e, todas):
                   if e.get("codigo") == "si" else "")
     codigo_js = ('<script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.9.0/build/highlight.min.js"></script>'
                  '<script>hljs.highlightAll();</script>' if e.get("codigo") == "si" else "")
+    if e.get("matematica") == "si":
+        codigo_css += f'<link href="{KATEX}/katex.min.css" rel="stylesheet">'
+        codigo_js += (f'<script src="{KATEX}/katex.min.js"></script><script src="{KATEX}/contrib/auto-render.min.js"></script>'
+                      "<script>renderMathInElement(document.querySelector('.bl-texto'), {delimiters: ["
+                      "{left: '$$', right: '$$', display: true}, {left: '\\\\(', right: '\\\\)', display: false}], "
+                      "throwOnError: false});</script>")
     url = f"{SITIO}/blog/{e['slug']}/"
     ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": e["titulo"], "description": e["resumen"],
           "datePublished": e["fecha"].isoformat(), "inLanguage": e["idioma"], "mainEntityOfPage": url,

@@ -7,6 +7,24 @@
   <description>Novedades, publicaciones, tesis y artículos técnicos del Laboratorio de Investigación en Ciencia de Datos e Inteligencia Artificial (UNLu).</description>
   <language>es-ar</language>
   <item>
+    <title>«Attention Is All You Need», sección por sección</title>
+    <link>https://licdia.unlu.edu.ar/blog/attention-is-all-you-need/</link>
+    <guid isPermaLink="true">https://licdia.unlu.edu.ar/blog/attention-is-all-you-need/</guid>
+    <pubDate>Wed, 02 Dec 2026 12:00:00 -0300</pubDate>
+    <dc:creator>Juan Manuel Fernández</dc:creator>
+    <category>Artículos técnicos</category>
+    <description>Lectura guiada en castellano del artículo que presentó el Transformer, con sus ecuaciones en la notación original, sus figuras y sus tablas.</description>
+  </item>
+  <item>
+    <title>Defensa en profundidad para proteger los prompts de agentes de IA en la nube</title>
+    <link>https://licdia.unlu.edu.ar/blog/defensa-en-profundidad-agentes-ia/</link>
+    <guid isPermaLink="true">https://licdia.unlu.edu.ar/blog/defensa-en-profundidad-agentes-ia/</guid>
+    <pubDate>Tue, 01 Dec 2026 12:00:00 -0300</pubDate>
+    <dc:creator>David Petrocelli, Juan Manuel Fernández</dc:creator>
+    <category>Publicaciones</category>
+    <description>Se presentó en las JCC-BD&amp;ET 2026 una arquitectura de cuatro capas que protege los prompts de sistema de agentes de IA desplegados en cuentas de nube de los clientes, sin depender de hardware especializado.</description>
+  </item>
+  <item>
     <title>Diez pósters del LICDIA en las Jornadas de Ciencia, Tecnología y Extensión 2026</title>
     <link>https://licdia.unlu.edu.ar/blog/posters-jornadas-2026/</link>
     <guid isPermaLink="true">https://licdia.unlu.edu.ar/blog/posters-jornadas-2026/</guid>
