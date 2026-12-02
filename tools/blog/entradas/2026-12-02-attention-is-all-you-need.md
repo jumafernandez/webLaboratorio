@@ -5,16 +5,16 @@ autores: Juan Manuel Fernández
 categoria: tecnicos
 tema: ia
 idioma: es
-resumen: Lectura guiada en castellano del artículo que presentó el Transformer, con sus ecuaciones en la notación original, sus figuras y sus tablas.
+resumen: Lectura guiada en español del artículo que presentó el Transformer, con sus ecuaciones en la notación original, sus figuras y sus tablas.
 matematica: si
 imagen: /assets/img/noticias/attention-is-all-you-need/tarjeta.jpg
-imagen_alt: Figuras 1 y 2 del artículo redibujadas en castellano: la arquitectura del Transformer, la atención por producto escalar escalado y la atención multicabeza
+imagen_alt: Figuras 1 y 2 del artículo redibujadas en español: la arquitectura del Transformer, la atención por producto escalar escalado y la atención multicabeza
 imagen_en_entrada: no
 ---
 
 «Attention Is All You Need» (Vaswani et al., 2017) presentó el Transformer, la arquitectura sobre la que se construyeron después BERT, GPT y la mayor parte de los modelos de lenguaje actuales. El trabajo se publicó en la 31.ª conferencia NIPS (Long Beach, 2017) y la versión de arXiv ([1706.03762](https://arxiv.org/abs/1706.03762)) se actualizó varias veces desde entonces. Lo firman Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser e Illia Polosukhin, de Google Brain, Google Research y la Universidad de Toronto. Los ocho figuran con contribución equivalente y en orden aleatorio, y una nota del artículo detalla el aporte de cada uno. Por ejemplo, Uszkoreit propuso reemplazar las redes recurrentes por autoatención y Shazeer propuso la atención por producto escalar escalado, la atención multicabeza y la codificación posicional sin parámetros.
 
-Esta entrada recorre el artículo en el orden de sus secciones y conserva la numeración, la notación de las ecuaciones y la numeración de las referencias del original, de modo que cada parte se pueda cotejar con el texto en inglés. Las figuras 1 y 2 se redibujaron con los rótulos en castellano y las cuatro tablas se reproducen completas. El texto, en cambio, no es una traducción. Se trata de una lectura comentada, con algunas notas que desarrollan pasos que el artículo da por sobreentendidos.
+Esta entrada recorre el artículo en el orden de sus secciones y conserva la numeración, la notación de las ecuaciones y la numeración de las referencias del original, de modo que cada parte se pueda cotejar con el texto en inglés. Las figuras 1 y 2 se redibujaron con los rótulos en español y las cuatro tablas se reproducen completas. El texto, en cambio, no es una traducción. Se trata de una lectura comentada, con algunas notas que desarrollan pasos que el artículo da por sobreentendidos.
 
 ## Terminología
 
@@ -63,7 +63,7 @@ El Transformer conserva el esquema de codificador y decodificador [5, 2, 35]. El
 
 <figure class="bl-paper">
 <img src="/assets/img/noticias/attention-is-all-you-need/figura-1-transformer.svg" alt="Arquitectura del Transformer. A la izquierda, el codificador: embedding de entrada más codificación posicional y una pila de N capas con atención multicabeza y red feed-forward, cada una seguida de suma y normalización. A la derecha, el decodificador: embedding de salida más codificación posicional y una pila de N capas con atención multicabeza enmascarada, atención multicabeza sobre la salida del codificador y red feed-forward, seguida de una capa lineal y softmax que dan las probabilidades de salida." width="580" height="752" loading="lazy">
-<figcaption><strong>Figura 1.</strong> El Transformer: arquitectura del modelo. Adaptada de Vaswani et al. (2017), con los rótulos en castellano.</figcaption>
+<figcaption><strong>Figura 1.</strong> El Transformer: arquitectura del modelo. Adaptada de Vaswani et al. (2017), con los rótulos en español.</figcaption>
 </figure>
 
 ### 3.1 Pilas del codificador y del decodificador
@@ -82,7 +82,7 @@ Una función de atención recibe una consulta y un conjunto de pares clave-valor
 
 <figure class="bl-paper ancha">
 <img src="/assets/img/noticias/attention-is-all-you-need/figura-2-atencion.svg" alt="A la izquierda, la atención por producto escalar escalado: Q y K entran a un producto matricial, siguen una escala, una máscara opcional y un softmax, y el resultado se multiplica por V. A la derecha, la atención multicabeza: V, K y Q pasan por proyecciones lineales, h atenciones por producto escalar escalado en paralelo, una concatenación y una proyección lineal final." width="660" height="450" loading="lazy">
-<figcaption><strong>Figura 2.</strong> A la izquierda, la atención por producto escalar escalado. A la derecha, la atención multicabeza, que consiste en varias capas de atención en paralelo. Adaptada de Vaswani et al. (2017), con los rótulos en castellano.</figcaption>
+<figcaption><strong>Figura 2.</strong> A la izquierda, la atención por producto escalar escalado. A la derecha, la atención multicabeza, que consiste en varias capas de atención en paralelo. Adaptada de Vaswani et al. (2017), con los rótulos en español.</figcaption>
 </figure>
 
 ### 3.2.1 Atención por producto escalar escalado
