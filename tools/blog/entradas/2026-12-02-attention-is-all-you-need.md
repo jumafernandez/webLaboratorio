@@ -7,6 +7,9 @@ tema: ia
 idioma: es
 resumen: Lectura guiada en castellano del artículo que presentó el Transformer, con sus ecuaciones en la notación original, sus figuras y sus tablas.
 matematica: si
+imagen: /assets/img/noticias/attention-is-all-you-need/tarjeta.jpg
+imagen_alt: Figuras 1 y 2 del artículo redibujadas en castellano: la arquitectura del Transformer, la atención por producto escalar escalado y la atención multicabeza
+imagen_en_entrada: no
 ---
 
 «Attention Is All You Need» (Vaswani et al., 2017) presentó el Transformer, la arquitectura sobre la que se construyeron después BERT, GPT y la mayor parte de los modelos de lenguaje actuales. El trabajo se publicó en la 31.ª conferencia NIPS (Long Beach, 2017) y la versión de arXiv ([1706.03762](https://arxiv.org/abs/1706.03762)) se actualizó varias veces desde entonces. Lo firman Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser e Illia Polosukhin, de Google Brain, Google Research y la Universidad de Toronto. Los ocho figuran con contribución equivalente y en orden aleatorio, y una nota del artículo detalla el aporte de cada uno. Por ejemplo, Uszkoreit propuso reemplazar las redes recurrentes por autoatención y Shazeer propuso la atención por producto escalar escalado, la atención multicabeza y la codificación posicional sin parámetros.

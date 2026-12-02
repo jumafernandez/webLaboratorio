@@ -158,6 +158,8 @@ body.blog a { color: var(--bl-cat-osc, #0b7f99); }
 
 .bl-texto { font-size: 1.04rem; line-height: 1.78; color: var(--bl-texto); }
 .bl-texto p { margin: 0 0 1.25rem; }
+/* texto justificado con división en sílabas según el idioma de la página (lang="es" o "en") */
+.bl-texto p, .bl-texto li { text-align: justify; -webkit-hyphens: auto; hyphens: auto; }
 .bl-texto h2 { margin: 2.6rem 0 1rem; color: var(--bl-tinta); font: 600 1.55rem/1.25 var(--bl-titulo); letter-spacing: -.01em; }
 .bl-texto h3 { margin: 2rem 0 .8rem; color: var(--bl-tinta); font: 600 1.2rem/1.3 var(--bl-titulo); }
 .bl-texto ul, .bl-texto ol { margin: 0 0 1.25rem; padding-left: 1.4rem; }
@@ -191,7 +193,7 @@ body.blog a { color: var(--bl-cat-osc, #0b7f99); }
 /* Recuadro final de los artículos técnicos */
 .bl-texto .post-cta { margin-top: 3rem; padding: 2rem 2.2rem; border-radius: 16px; background: linear-gradient(135deg, var(--bl-noche), #13254a); color: #e8f1ff; text-align: center; }
 .bl-texto .post-cta h3 { margin-top: 0; color: #fff; }
-.bl-texto .post-cta p { color: rgba(220, 232, 250, .85); }
+.bl-texto .post-cta p { color: rgba(220, 232, 250, .85); text-align: center; }
 .bl-texto .post-cta a { display: inline-block; padding: .7rem 1.5rem; border-radius: 999px; background: var(--bl-cat); color: var(--bl-noche); font-weight: 700; text-decoration: none; }
 
 .bl-relacionadas { margin-top: 3.5rem; padding-top: 2rem; border-top: 1px solid var(--bl-borde); }
