@@ -150,8 +150,8 @@ If no, and value is high → L1.</p>
 <p>Don't fragment your attention across 5 chains. Master EVM Solidity first. Once you can ship on Sepolia and reason about gas, jumping to Base or Arbitrum is a deployment config change, not a new skill set.</p>
 <p>The teams hiring in 2026 are looking for "deep on EVM, comfortable on any L2", not "shallow on 6 chains".</p>
 
-          <div class="post-cta">
-            <h3>Want to go deeper?</h3>
-            <p>This article is a small slice of what we teach in the Blockchain Development Diploma at UNLu. The full program covers EVM internals, Solidity security patterns, DeFi, L2 deployments, and a complete USDC payment gateway as the capstone.</p>
-            <a href="/blockchain-dev/">Explore the Blockchain Diploma</a>
-          </div>
+<div class="post-cta">
+  <h3>Want to go deeper?</h3>
+  <p>This article is a small slice of what we teach in the Blockchain Development Diploma at UNLu. The full program covers EVM internals, Solidity security patterns, DeFi, L2 deployments, and a complete USDC payment gateway as the capstone.</p>
+  <a href="/blockchain-dev/">Explore the Blockchain Diploma</a>
+</div>

@@ -119,6 +119,8 @@ Versioning policy for this project:
 - Home y Publicaciones: "Remembering the Flow" (Fernández, Errecalde, Burdisso) figura como trabajo distinguido del Workshop de Bases de Datos y Minería de Datos de CACIC 2026. En Publicaciones el cambio va en `tools/publicaciones/gen_pubs_data.py` y la página se regeneró.
 
 ### Fixed
+- Blog: en pantallas angostas el número de cada ecuación va a continuación de la fórmula y se desplaza con ella, en lugar de taparla (`css/blog.css`).
+- Blog: en los cuatro artículos técnicos en inglés el recuadro final ("Want to go deeper?" y el enlace a la diplomatura) se mostraba como código, con el HTML a la vista, porque estaba con sangría en el Markdown; se quitó la sangría (`tools/blog/entradas/2026-05-27-*.md`). Cambia la huella SHA-256 de esas entradas.
 - Blog: en las entradas con fórmulas la página ya no se corre de costado en los celulares; la copia MathML oculta de KaTeX se salía del texto (`.bl-texto .katex { position: relative; }` en `css/blog.css`).
 - Mapa de Google de las páginas de proyectos y del director (8 páginas): se cargaba con `async` y a veces terminaba antes que `js/scripts.js`, donde está `initMap`; el mapa no aparecía y quedaba "initMap is not a function" en la consola. Ahora se carga con `defer`, que corre después de leer la página.
 - `instalar.sh` del asistente: la verificación del modelo de embeddings usa primero la caché sin conexión (ya no consulta a Hugging Face ni avisa por la falta de token; solo la primera instalación descarga el modelo) y la función nueva `get_embedding_dimension` (la anterior daba un aviso de obsolescencia).

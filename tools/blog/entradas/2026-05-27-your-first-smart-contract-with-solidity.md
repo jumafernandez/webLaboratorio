@@ -122,8 +122,8 @@ main().catch((error) =&gt; {
 </ul>
 <p>If you go down that rabbit hole, you'll find yourself asking: "When should I use Ethereum directly vs an L2?" That's exactly the topic of the next article.</p>
 
-          <div class="post-cta">
-            <h3>Want to go deeper?</h3>
-            <p>This article is a small slice of what we teach in the Blockchain Development Diploma at UNLu. The full program covers EVM internals, Solidity security patterns, DeFi, L2 deployments, and a complete USDC payment gateway as the capstone.</p>
-            <a href="/blockchain-dev/">Explore the Blockchain Diploma</a>
-          </div>
+<div class="post-cta">
+  <h3>Want to go deeper?</h3>
+  <p>This article is a small slice of what we teach in the Blockchain Development Diploma at UNLu. The full program covers EVM internals, Solidity security patterns, DeFi, L2 deployments, and a complete USDC payment gateway as the capstone.</p>
+  <a href="/blockchain-dev/">Explore the Blockchain Diploma</a>
+</div>

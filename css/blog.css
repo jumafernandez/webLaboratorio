@@ -189,13 +189,18 @@ body.blog a { color: var(--bl-cat-osc, #0b7f99); }
 .bl-texto .katex-display { overflow-x: auto; overflow-y: hidden; padding: .2rem 0; }
 /* la copia MathML oculta de KaTeX va con position: absolute; sin esto se sale del texto y la página se corre de costado en celulares */
 .bl-texto .katex { position: relative; }
+/* en pantallas angostas el número de la ecuación va a continuación de la fórmula y se desplaza con ella, en vez de quedar
+   fijo a la derecha y taparla */
+@media (max-width: 767.98px) {
+    .bl-texto .katex-display > .katex > .katex-html > .tag { position: static; margin-left: 1.2em; }
+}
 .bl-texto details { margin: 1.2rem 0 1.6rem; }
 .bl-texto details summary { cursor: pointer; color: var(--bl-tinta); font-weight: 600; }
 .bl-texto details ol { margin-top: 1rem; font-size: .88rem; line-height: 1.6; }
 /* Recuadro final de los artículos técnicos */
 .bl-texto .post-cta { margin-top: 3rem; padding: 2rem 2.2rem; border-radius: 16px; background: linear-gradient(135deg, var(--bl-noche), #13254a); color: #e8f1ff; text-align: center; }
 .bl-texto .post-cta h3 { margin-top: 0; color: #fff; }
-.bl-texto .post-cta p { color: rgba(220, 232, 250, .85); text-align: center; }
+.bl-texto .post-cta p { color: rgba(220, 232, 250, .85); text-align: center; -webkit-hyphens: manual; hyphens: manual; }
 .bl-texto .post-cta a { display: inline-block; padding: .7rem 1.5rem; border-radius: 999px; background: var(--bl-cat); color: var(--bl-noche); font-weight: 700; text-decoration: none; }
 
 .bl-relacionadas { margin-top: 3.5rem; padding-top: 2rem; border-top: 1px solid var(--bl-borde); }

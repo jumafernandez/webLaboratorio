@@ -202,8 +202,8 @@ slug: real-costs-of-serving-an-llm-in-production
 <p>Forget cost per million tokens. The number to optimize is <strong>cost per successful task completion</strong>. A $0.10 query that solves a problem is cheaper than a $0.005 query that requires three retries and a human escalation.</p>
 <p>That's the metric we teach our students to track. It's the only one that maps directly to whether your LLM product is profitable.</p>
 
-          <div class="post-cta">
-            <h3>Want to go deeper?</h3>
-            <p>This article is a small slice of what we teach in the Generative AI Development Diploma at UNLu. The full program covers RAG architectures, fine-tuning, evaluation frameworks, MLOps for LLMs, and production deployment.</p>
-            <a href="/dev-ia/">Explore the IA Diploma</a>
-          </div>
+<div class="post-cta">
+  <h3>Want to go deeper?</h3>
+  <p>This article is a small slice of what we teach in the Generative AI Development Diploma at UNLu. The full program covers RAG architectures, fine-tuning, evaluation frameworks, MLOps for LLMs, and production deployment.</p>
+  <a href="/dev-ia/">Explore the IA Diploma</a>
+</div>

@@ -122,8 +122,8 @@ serve it like any other model
 <p>Whatever you choose, you need a <strong>regression test suite of 50-200 representative queries</strong> with expected behaviors. Without that, you can't tell if a change made things better or worse. This single discipline separates production-grade LLM systems from demos that work on Tuesday and break on Wednesday.</p>
 <p>We dedicate an entire module of the curriculum to evaluation methodology because it's the unsexy skill that determines whether anything else you build is actually working.</p>
 
-          <div class="post-cta">
-            <h3>Want to go deeper?</h3>
-            <p>This article is a small slice of what we teach in the Generative AI Development Diploma at UNLu. The full program covers RAG architectures, fine-tuning, evaluation frameworks, MLOps for LLMs, and production deployment.</p>
-            <a href="/dev-ia/">Explore the IA Diploma</a>
-          </div>
+<div class="post-cta">
+  <h3>Want to go deeper?</h3>
+  <p>This article is a small slice of what we teach in the Generative AI Development Diploma at UNLu. The full program covers RAG architectures, fine-tuning, evaluation frameworks, MLOps for LLMs, and production deployment.</p>
+  <a href="/dev-ia/">Explore the IA Diploma</a>
+</div>
