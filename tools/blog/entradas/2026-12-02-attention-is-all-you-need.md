@@ -310,11 +310,20 @@ Como trabajo futuro, los autores anuncian la aplicación a otras tareas y a moda
 
 El apéndice del original muestra tres ejemplos de la autoatención del codificador en la capa 5 de 6. Cada figura dibuja una oración en inglés dos veces, una frente a la otra, y une las palabras con líneas cuyo grosor indica el peso de la atención y cuyo color identifica la cabeza.
 
-- **Figura 3.** Varias cabezas atienden desde el verbo *making* a una dependencia lejana y completan la frase *making… more difficult*. Solo se muestran las atenciones que salen de *making*.
-- **Figura 4.** Dos cabezas, también de la capa 5, que parecen intervenir en la resolución de anáforas. Arriba, todas las atenciones de la cabeza 5. Abajo, solo las que salen de la palabra *its* en las cabezas 5 y 6, que se concentran casi por completo en un único destino.
-- **Figura 5.** Dos cabezas distintas con comportamientos asociados a la estructura de la oración. Según los autores, las cabezas aprendieron claramente a resolver tareas diferentes.
+<figure class="bl-paper ancha">
+<a href="/assets/img/noticias/attention-is-all-you-need/figura-3-visualizacion.png"><picture><source srcset="/assets/img/noticias/attention-is-all-you-need/figura-3-visualizacion.webp" type="image/webp"><img src="/assets/img/noticias/attention-is-all-you-need/figura-3-visualizacion.png" alt="La oración It is in this spirit that a majority of American governments have passed new laws since 2009 making the registration or voting process more difficult, escrita dos veces. Desde la palabra making salen líneas de varios colores hacia more y difficult, y otras más tenues hacia laws, 2009, making y EOS." width="1133" height="575" loading="lazy"></picture></a>
+<figcaption><strong>Figura 3.</strong> Varias cabezas atienden desde el verbo <em>making</em> a una dependencia lejana y completan la frase <em>making… more difficult</em>. Solo se muestran las atenciones que salen de <em>making</em>, y cada color corresponde a una cabeza. Tomada de Vaswani et al. (2017).</figcaption>
+</figure>
 
-Las tres figuras se pueden ver en el [PDF del artículo en arXiv](https://arxiv.org/pdf/1706.03762).
+<figure class="bl-paper">
+<a href="/assets/img/noticias/attention-is-all-you-need/figura-4-visualizacion.png"><picture><source srcset="/assets/img/noticias/attention-is-all-you-need/figura-4-visualizacion.webp" type="image/webp"><img src="/assets/img/noticias/attention-is-all-you-need/figura-4-visualizacion.png" alt="Dos paneles con la oración The Law will never be perfect, but its application should be just - this is what we are missing, in my opinion, escrita dos veces. Arriba, muchas líneas violetas entre las palabras. Abajo, desde its salen solo dos líneas, hacia Law y hacia application." width="1094" height="1244" loading="lazy"></picture></a>
+<figcaption><strong>Figura 4.</strong> Dos cabezas de la capa 5 que parecen intervenir en la resolución de anáforas. Arriba, todas las atenciones de la cabeza 5. Abajo, solo las que salen de la palabra <em>its</em> en las cabezas 5 y 6, que se concentran casi por completo en <em>Law</em> y <em>application</em>. Tomada de Vaswani et al. (2017).</figcaption>
+</figure>
+
+<figure class="bl-paper">
+<a href="/assets/img/noticias/attention-is-all-you-need/figura-5-visualizacion.png"><picture><source srcset="/assets/img/noticias/attention-is-all-you-need/figura-5-visualizacion.webp" type="image/webp"><img src="/assets/img/noticias/attention-is-all-you-need/figura-5-visualizacion.png" alt="Dos paneles con la misma oración escrita dos veces. Arriba, las atenciones de una cabeza en verde; abajo, las de otra cabeza en rojo, con patrones de líneas distintos." width="1094" height="1178" loading="lazy"></picture></a>
+<figcaption><strong>Figura 5.</strong> Dos cabezas distintas de la autoatención del codificador en la capa 5, con comportamientos asociados a la estructura de la oración. Según los autores, las cabezas aprendieron claramente a resolver tareas diferentes. Tomada de Vaswani et al. (2017).</figcaption>
+</figure>
 
 ## Referencias
 
@@ -370,4 +379,4 @@ La numeración es la del original, que es la que usan las citas de esta entrada.
 
 Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser e Illia Polosukhin. Attention Is All You Need. En Advances in Neural Information Processing Systems 30 (NIPS 2017). [arXiv:1706.03762](https://arxiv.org/abs/1706.03762).
 
-Las tablas y las figuras se reproducen con el permiso que Google otorga en la primera página del artículo para usarlas en trabajos académicos o periodísticos con la atribución correspondiente. Las figuras 1 y 2 se redibujaron con los rótulos traducidos.
+Las tablas y las figuras se reproducen con el permiso que Google otorga en la primera página del artículo para usarlas en trabajos académicos o periodísticos con la atribución correspondiente. Las figuras 1 y 2 se redibujaron con los rótulos traducidos. Las figuras 3 a 5 son recortes del PDF de arXiv (versión 7), sin cambios; al tocarlas se abren en tamaño completo.

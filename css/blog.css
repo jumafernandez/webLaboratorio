@@ -187,6 +187,8 @@ body.blog a { color: var(--bl-cat-osc, #0b7f99); }
 .bl-texto .bl-paper.compacta table { font-size: .76rem; }
 .bl-texto .bl-paper.compacta th, .bl-texto .bl-paper.compacta td { padding: .3rem .4rem; text-align: center; }
 .bl-texto .katex-display { overflow-x: auto; overflow-y: hidden; padding: .2rem 0; }
+/* la copia MathML oculta de KaTeX va con position: absolute; sin esto se sale del texto y la página se corre de costado en celulares */
+.bl-texto .katex { position: relative; }
 .bl-texto details { margin: 1.2rem 0 1.6rem; }
 .bl-texto details summary { cursor: pointer; color: var(--bl-tinta); font-weight: 600; }
 .bl-texto details ol { margin-top: 1rem; font-size: .88rem; line-height: 1.6; }
