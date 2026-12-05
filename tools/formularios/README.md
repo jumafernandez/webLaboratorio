@@ -41,7 +41,7 @@ no está conectado. En la página personal, `?t=demo-recibida`, `demo-observada`
 
 Por cada inscripción, el script:
 
-- crea la carpeta «MCD27-0007 · Apellido, Nombre · DNI …» dentro de la carpeta de la cohorte, con la documentación
+- crea la carpeta «MCD27-0007 - Apellido, Nombre - DNI …» dentro de la carpeta de la cohorte, con la documentación
   numerada (foto en JPG; el resto en PDF: el navegador convierte las fotos de documentos en PDF antes de subirlas);
 - genera la «Solicitud del aspirante» de la Dirección de Posgrado con los datos del formulario (mismos campos que el
   formulario de ingreso en Word) y la guarda en la carpeta (`GENERAR_SOLICITUD`);
@@ -74,7 +74,9 @@ resto pendiente para el día siguiente.
 
 ### Instalación (una vez, con la sesión de licdia.unlu@gmail.com)
 
-1. En la carpeta de la cohorte (MCD / Cohorte 2027) crear la planilla «Inscripciones · MCD Cohorte 2027».
+1. En el Drive, crear la carpeta «Maestría en Ciencia de Datos» y adentro «Cohorte 2027»; en esta, crear la planilla
+   «Inscripciones - MCD Cohorte 2027». La carpeta donde queda la planilla es la raíz de la cohorte: ahí se crean las
+   carpetas de los aspirantes.
 2. En la planilla, «Extensiones» → «Apps Script»; pegar el contenido de `maestria-inscripcion.gs` y guardar con el
    nombre «Inscripciones MCD 2027».
 3. Ejecutar `configurar` y autorizar (Hojas de cálculo, Drive y Gmail; el aviso de "app no verificada" es normal):

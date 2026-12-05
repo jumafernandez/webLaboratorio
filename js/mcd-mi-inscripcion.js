@@ -98,7 +98,7 @@
     raiz.innerHTML =
       (M.demo ? '<div class="mcdi-aviso atencion mb-4"><i class="fas fa-clock"></i><div class="mcdi-aviso-texto">Modo de prueba: datos de ejemplo.</div></div>' : '') +
       '<div class="mcdi-mia-cab"><div><h2>Hola, ' + M.esc(datos.nombre) + '</h2>' +
-      '<div class="mcdi-mia-num">Inscripción <strong>' + M.esc(datos.numero) + '</strong> · Primera cohorte 2027</div></div>' +
+      '<div class="mcdi-mia-num">Inscripción <strong>' + M.esc(datos.numero) + '</strong> - Primera cohorte 2027</div></div>' +
       '<span class="mcdi-estado ' + est[1] + '">' + est[0] + '</span></div>' +
       '<div class="mcdi-mia-grilla"><div class="mcdi-panel">' + linea(e) + '</div><div id="mcdiDetalle">' + detalle(e) + '</div></div>';
     conectar(e);
@@ -145,7 +145,7 @@
       return panel('La Comisión necesita que completes la documentación',
         '<div class="mcdi-cita">' + M.esc(datos.observaciones || '') + '</div>' +
         '<form id="mcdiCorreccion" novalidate>' +
-        zona('correccion', 'Documentación', 'PDF o fotos · las fotos se unen en un PDF · hasta 6 archivos') +
+        zona('correccion', 'Documentación', 'PDF o fotos - las fotos se unen en un PDF - hasta 6 archivos') +
         '<div class="mcdi-campo mt-3"><label for="f-mensaje">Comentario para la Comisión<span class="mcdi-opc">opcional</span></label>' +
         '<textarea id="f-mensaje" class="form-control" maxlength="500" rows="3"></textarea></div>' +
         '<div id="mcdiFormAviso"></div>' +
@@ -158,7 +158,7 @@
         nivelacion() + pago() +
         '<form id="mcdiComprobante" novalidate>' +
         '<div class="mcdi-subtitulo">Comprobante y datos para la factura</div>' +
-        zona('comprobante', 'Comprobante de la transferencia', 'PDF o captura legible · se guarda en PDF') +
+        zona('comprobante', 'Comprobante de la transferencia', 'PDF o captura legible - se guarda en PDF') +
         '<div class="row g-3 mt-1">' +
         '<div class="col-sm-6 mcdi-campo"><label for="f-cuit">CUIL o CUIT<span class="mcdi-req">*</span></label>' +
         '<input id="f-cuit" class="form-control" inputmode="numeric" maxlength="13" placeholder="20-12345678-3"></div>' +

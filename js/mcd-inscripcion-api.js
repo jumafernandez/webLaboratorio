@@ -6,7 +6,7 @@
 window.MCDI = (function () {
   'use strict';
 
-  var URL_API = '';
+  var URL_API = 'https://script.google.com/macros/s/AKfycbxOXeVOsq03Cq6ihe8s5HuvOKip8ULLfPlerwleENyB-lX9nkV3dmrqkiU4L4KECh8u/exec';
   var MAX_ARCHIVO = 10 * 1024 * 1024;
   var demo = !URL_API && (/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) || /[?&]demo\b/.test(location.search));
 
@@ -238,7 +238,7 @@ window.MCDI = (function () {
   function simuladoGet(p) {
     if (p.accion === 'cupo') return pausa(300).then(function () { return { ok: true, cupo: 40, ocupadas: 9, completo: false, mostrar: true }; });
     var etapa = String(p.t || '').replace(/^demo-/, '');
-    var base = { ok: true, numero: 'MCD27-0007', nombre: 'Ana', categoria: 'Graduado/a de la UNLu · beca del 25 %', cupo: 40 };
+    var base = { ok: true, numero: 'MCD27-0007', nombre: 'Ana', categoria: 'Graduado/a de la UNLu - beca del 25 %', cupo: 40 };
     var pago = { matricula: 300000, cuenta: CUENTA, nivelacion: '' };
     var casos = {
       recibida: {},

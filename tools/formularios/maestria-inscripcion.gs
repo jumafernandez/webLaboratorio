@@ -1,7 +1,7 @@
 /* Inscripción a la Maestría en Ciencia de Datos, primera cohorte 2027
    (https://licdia.unlu.edu.ar/maestria-ciencia-datos/inscripcion-maestria-ciencia-datos/).
 
-   Aplicación web de Apps Script ligada a la planilla «Inscripciones · MCD Cohorte 2027», en la cuenta
+   Aplicación web de Apps Script ligada a la planilla «Inscripciones - MCD Cohorte 2027», en la cuenta
    licdia.unlu@gmail.com. La carpeta raíz de la cohorte es la carpeta donde está la planilla.
 
    Circuito:
@@ -25,7 +25,7 @@ const CUPO = 40;
 const MOSTRAR_VACANTES_DESDE = 15;
 const AVISOS = 'licdia.unlu@gmail.com';        // recibe el aviso de cada inscripción, corrección y comprobante
 const RESPONDER_A = 'licdia.unlu@gmail.com';   // a dónde van las respuestas de los aspirantes
-const REMITENTE = 'Maestría en Ciencia de Datos · UNLu';
+const REMITENTE = 'Maestría en Ciencia de Datos - UNLu';
 const SITIO = 'https://licdia.unlu.edu.ar/maestria-ciencia-datos/';
 const ENLACE_PERSONAL = SITIO + 'mi-inscripcion/?t=';
 // Cada comprobante de matrícula se reenvía a Aranceles de Posgrado con los datos para la factura (sale desde esta
@@ -41,8 +41,8 @@ const CARPETA_EN_CARGA = '_En carga (inscripciones sin terminar)';
 
 const CATEGORIAS = {
   general: { nombre: 'Arancel general', matricula: 400000 },
-  graduado: { nombre: 'Graduado/a de la UNLu · beca del 25 %', matricula: 300000 },
-  unlu: { nombre: 'Docente o nodocente de la UNLu · beca del 50 %', matricula: 200000 }
+  graduado: { nombre: 'Graduado/a de la UNLu - beca del 25 %', matricula: 300000 },
+  unlu: { nombre: 'Docente o nodocente de la UNLu - beca del 50 %', matricula: 200000 }
 };
 const CUENTA = {
   titular: 'Universidad Nacional de Luján',
@@ -254,7 +254,7 @@ function enviar_(token) {
     if (GENERAR_SOLICITUD) {
       try { solicitud = solicitud_(carpeta, datos, numero); } catch (err) { console.error('Solicitud ' + numero + ': ' + err); }
     }
-    carpeta.setName(numero + ' · ' + datos.apellido + ', ' + datos.nombre + ' · ' + datos.tipoDoc + ' ' + datos.documento);
+    carpeta.setName(numero + ' - ' + datos.apellido + ', ' + datos.nombre + ' - ' + datos.tipoDoc + ' ' + datos.documento);
     carpeta.moveTo(raiz_());
     carpeta.getFilesByName('datos.json').next().setTrashed(true);
 
@@ -267,9 +267,9 @@ function enviar_(token) {
       cuilInscripcion: datos.cuil,
       nacimiento: datos.nacimiento.split('-').reverse().join('/'),
       domicilio: domicilio_(datos),
-      trabajoTxt: datos.trabaja === 'Sí' ? 'Sí, ' + datos.horas + ' h/semana' + (datos.trabajo ? ' · ' + datos.trabajo : '') : 'No',
+      trabajoTxt: datos.trabaja === 'Sí' ? 'Sí, ' + datos.horas + ' h/semana' + (datos.trabajo ? ' - ' + datos.trabajo : '') : 'No',
       categoriaTxt: CATEGORIAS[datos.categoria].nombre,
-      claustroTxt: datos.claustro ? datos.claustro + (datos.resolucion ? ' · ' + datos.resolucion : '') : '',
+      claustroTxt: datos.claustro ? datos.claustro + (datos.resolucion ? ' - ' + datos.resolucion : '') : '',
       carpeta: carpeta.getUrl(),
       documentacion: 'Recibida',
       dictamen: 'Pendiente',
@@ -284,7 +284,7 @@ function enviar_(token) {
     cerrojo.releaseLock();
   }
 
-  const acuse = correoAspirante_(datos.correo, 'Recibimos tu inscripción · ' + numero, [
+  const acuse = correoAspirante_(datos.correo, 'Recibimos tu inscripción - ' + numero, [
     p_('Hola, ' + esc_(datos.nombre) + ':'),
     p_('Recibimos tu inscripción a la primera cohorte ' + COHORTE + ' de la Maestría en Ciencia de Datos. Tu número de inscripción es <strong>' + numero + '</strong>.'),
     p_('<strong>Documentación recibida</strong>'),
@@ -296,7 +296,7 @@ function enviar_(token) {
     nota_('Este enlace es personal: con él vas a poder seguir tu inscripción, completar la documentación si se te pide y subir el comprobante de la matrícula. No lo compartas.')
   ], solicitud ? [solicitud.getBlob()] : []);
   if (!acuse) actualizar_(registro, { notas: juntar_(registro.v.notas, 'El acuse no se pudo mandar (cuota diaria de correo): usar «Reenviar el enlace personal».') });
-  aviso_('Nueva inscripción ' + numero + ' · ' + datos.apellido + ', ' + datos.nombre, [
+  aviso_('Nueva inscripción ' + numero + ' - ' + datos.apellido + ', ' + datos.nombre, [
     tabla_([['Número', numero], ['Nombre', datos.apellido + ', ' + datos.nombre], ['Documento', datos.tipoDoc + ' ' + datos.documento],
       ['Correo', datos.correo], ['Teléfono', datos.telefono], ['Título', datos.titulo + ' (' + datos.universidad + ', ' + datos.egreso + ')'],
       ['Perfil', datos.perfil], ['Categoría', CATEGORIAS[datos.categoria].nombre]]),
@@ -349,7 +349,7 @@ function solicitud_(carpeta, d, numero) {
     '<td style="width:3.2cm"><div class="foto">' + (foto || '<br><br>Foto 4x4') + '</div></td></tr></table>' +
     '<h1>SOLICITUD DEL ASPIRANTE – Año ' + COHORTE + '</h1>' +
     tabla([
-      celda('CARRERA:', 'Maestría en Ciencia de Datos (UNLu – UADER) · primera cohorte ' + COHORTE, 3),
+      celda('CARRERA:', 'Maestría en Ciencia de Datos (UNLu-UADER) - primera cohorte ' + COHORTE, 3),
       celda('APELLIDO/S:', d.apellido, 3),
       celda('NOMBRE/S:', d.nombre, 3),
       celda('Documento:', d.tipoDoc) + celda('N°:', d.documento) + celda('CUIL/CUIT N°:', d.cuil),
@@ -360,7 +360,7 @@ function solicitud_(carpeta, d, numero) {
     ]) +
     titulo('Datos de contacto') +
     tabla([
-      celda('DOMICILIO ACTUAL · Calle:', d.calle) + celda('N°:', d.numero) + celda('Piso:', d.piso) + celda('Dpto.:', d.dpto),
+      celda('DOMICILIO ACTUAL - Calle:', d.calle) + celda('N°:', d.numero) + celda('Piso:', d.piso) + celda('Dpto.:', d.dpto),
       celda('Barrio:', d.barrio) + celda('Localidad:', d.localidad, 2) + celda('C.P.:', d.cp),
       celda('Provincia:', d.provincia, 2) + celda('País:', d.pais, 2),
       celda('Tel. particular/mensajes:', '', 2) + celda('Celular:', d.telefono, 2),
@@ -391,7 +391,7 @@ function solicitud_(carpeta, d, numero) {
     '.............................................................<br>FIRMA DEL ASPIRANTE</div>' +
     '</body></html>';
   const pdf = Utilities.newBlob(html, 'text/html', 'solicitud.html').getAs('application/pdf')
-    .setName('00 Solicitud del aspirante · ' + d.apellido + ', ' + d.nombre + '.pdf');
+    .setName('00 Solicitud del aspirante - ' + d.apellido + ', ' + d.nombre + '.pdf');
   const archivo = carpeta.createFile(pdf);
   archivo.setDescription('solicitud');
   return archivo;
@@ -433,8 +433,8 @@ function correccion_(token, mensaje) {
   if (!fila) return { ok: false, error: 'token' };
   if (['observada', 'corregida'].indexOf(etapa_(fila.v)) < 0) return { ok: false, error: 'etapa' };
   const nota = 'Corrección enviada el ' + fecha_(new Date()) + (mensaje ? ': ' + mensaje.slice(0, 500) : '');
-  actualizar_(fila, { documentacion: 'Corregida', comunicado: 'Corrección recibida · ' + fecha_(new Date()), notas: juntar_(fila.v.notas, nota) });
-  aviso_('Corrección de documentación · ' + fila.v.numero + ' · ' + fila.v.apellido + ', ' + fila.v.nombre, [
+  actualizar_(fila, { documentacion: 'Corregida', comunicado: 'Corrección recibida - ' + fecha_(new Date()), notas: juntar_(fila.v.notas, nota) });
+  aviso_('Corrección de documentación - ' + fila.v.numero + ' - ' + fila.v.apellido + ', ' + fila.v.nombre, [
     p_('El aspirante subió la documentación que se le pidió.' + (mensaje ? ' Mensaje: «' + esc_(mensaje.slice(0, 500)) + '»' : '')),
     boton_('Abrir la carpeta', fila.v.carpeta)
   ], fila.v.correo);
@@ -459,7 +459,7 @@ function comprobante_(token, f) {
   actualizar_(fila, Object.assign({ comprobante: new Date() }, factura));
 
   const v = fila.v;
-  correoAspirante_(v.correo, 'Recibimos tu comprobante · ' + v.numero, [
+  correoAspirante_(v.correo, 'Recibimos tu comprobante - ' + v.numero, [
     p_('Hola, ' + esc_(v.nombre) + ':'),
     p_('Recibimos el comprobante de la matrícula' + (REENVIAR_COMPROBANTES_A ? ' y lo enviamos a Aranceles de Posgrado de la UNLu con tus datos para la factura' : '') +
       '. Cuando se acredite el pago te vamos a confirmar la vacante por correo.'),
@@ -469,13 +469,13 @@ function comprobante_(token, f) {
     ['Carrera', 'Maestría en Ciencia de Datos (UNLu-UADER), cohorte ' + COHORTE], ['Categoría', v.categoriaTxt],
     ['Importe de la matrícula', pesos_((CATEGORIAS[v.categoria] || CATEGORIAS.general).matricula)],
     ['CUIL/CUIT para la factura', factura.facturaCuit], ['Condición frente al IVA', factura.facturaIva], ['Domicilio fiscal', factura.facturaDomicilio]];
-  aviso_('Comprobante de matrícula · ' + v.numero + ' · ' + v.apellido + ', ' + v.nombre, [
+  aviso_('Comprobante de matrícula - ' + v.numero + ' - ' + v.apellido + ', ' + v.nombre, [
     tabla_(filasFactura), boton_('Abrir la carpeta', v.carpeta)
   ], v.correo);
   if (REENVIAR_COMPROBANTES_A) {
     MailApp.sendEmail({
       to: REENVIAR_COMPROBANTES_A, replyTo: v.correo, name: REMITENTE,
-      subject: 'Comprobante de matrícula · Maestría en Ciencia de Datos · ' + v.apellido + ', ' + v.nombre + ' · ' + v.documentoTxt,
+      subject: 'Comprobante de matrícula - Maestría en Ciencia de Datos - ' + v.apellido + ', ' + v.nombre + ' - ' + v.documentoTxt,
       htmlBody: plantilla_('Comprobante de matrícula', [p_('Se adjunta el comprobante de pago de la matrícula, con los datos para la factura.'), tabla_(filasFactura)]),
       attachments: comprobantes.map(function (a) { return a.getBlob(); })
     });
@@ -562,7 +562,7 @@ function comunicarResultados() {
     ui.alert('Faltan las observaciones para el aspirante en: ' + sinObs.map(function (f) { return f.v.numero; }).join(', ') + '. Completalas y volvé a intentar.');
     return;
   }
-  const resumen = Object.keys(cuenta).map(function (t) { return '· ' + t + ': ' + cuenta[t]; }).join('\n');
+  const resumen = Object.keys(cuenta).map(function (t) { return '- ' + t + ': ' + cuenta[t]; }).join('\n');
   const cuota = MailApp.getRemainingDailyQuota();
   const aviso = pendientes.length > cuota
     ? '\n\nHoy quedan ' + cuota + ' correos en la cuota diaria de Gmail: se mandan los primeros ' + cuota + ' y el resto queda pendiente para volver a correr el menú mañana.'
@@ -572,7 +572,7 @@ function comunicarResultados() {
   pendientes.slice(0, cuota).forEach(function (f) {
     const tipo = tipoAComunicar_(f.v);
     if (correoResultado_(tipo, f.v)) {
-      actualizar_(f, { comunicado: tipo + ' · ' + fecha_(new Date()) });
+      actualizar_(f, { comunicado: tipo + ' - ' + fecha_(new Date()) });
       enviados++;
     }
   });
@@ -631,7 +631,7 @@ function reenviarEnlace() {
 }
 
 function mandarEnlace_(v) {
-  return correoAspirante_(v.correo, 'Tu enlace de inscripción · ' + v.numero, [
+  return correoAspirante_(v.correo, 'Tu enlace de inscripción - ' + v.numero, [
     p_('Hola, ' + esc_(v.nombre) + ':'),
     p_('Este es tu enlace personal para seguir la inscripción ' + v.numero + ' a la Maestría en Ciencia de Datos.'),
     boton_('Ver el estado de mi inscripción', ENLACE_PERSONAL + v.clave),
@@ -667,7 +667,7 @@ function correoResultado_(tipo, v) {
   const enlace = ENLACE_PERSONAL + v.clave;
   const hola = p_('Hola, ' + esc_(v.nombre) + ':');
   if (tipo === 'Observada') {
-    return correoAspirante_(v.correo, 'Tu inscripción necesita una corrección · ' + v.numero, [
+    return correoAspirante_(v.correo, 'Tu inscripción necesita una corrección - ' + v.numero, [
       hola,
       p_('La Comisión Académica revisó tu inscripción a la Maestría en Ciencia de Datos y necesita que completes o corrijas lo siguiente:'),
       cita_(v.observaciones),
@@ -675,7 +675,7 @@ function correoResultado_(tipo, v) {
       boton_('Completar la documentación', enlace)
     ]);
   } else if (tipo === 'No admitido') {
-    return correoAspirante_(v.correo, 'Resultado de tu inscripción · ' + v.numero, [
+    return correoAspirante_(v.correo, 'Resultado de tu inscripción - ' + v.numero, [
       hola,
       p_('La Comisión Académica evaluó tu inscripción a la Maestría en Ciencia de Datos y, en esta oportunidad, no fue admitida.'),
       v.observaciones ? cita_(v.observaciones) : '',
@@ -686,13 +686,13 @@ function correoResultado_(tipo, v) {
     const nivel = tipo === 'Admitido con nivelación' && v.nivelacion
       ? p_('La Comisión te asignó los siguientes <strong>cursos de nivelación</strong>, que se dictan en abril de ' + COHORTE + ' y cuya aprobación es condición para iniciar la cursada: <strong>' + esc_(v.nivelacion) + '</strong>.')
       : '';
-    return correoAspirante_(v.correo, '¡Fuiste admitido/a en la Maestría en Ciencia de Datos! · ' + v.numero, [
+    return correoAspirante_(v.correo, '¡Fuiste admitido/a en la Maestría en Ciencia de Datos! - ' + v.numero, [
       hola,
       p_('La Comisión Académica aprobó tu admisión a la primera cohorte ' + COHORTE + ' de la Maestría en Ciencia de Datos. ¡Felicitaciones!'),
       nivel,
       p_('<strong>Para confirmar tu vacante, aboná la matrícula.</strong> Las vacantes se confirman por orden de acreditación del pago hasta completar las ' + CUPO + '.'),
       tabla_([['Importe de la matrícula', '<strong>' + pesos_(cat.matricula) + '</strong> (' + esc_(cat.nombre) + ')'],
-        ['Titular', CUENTA.titular], ['Cuenta', CUENTA.cuenta + ' · ' + CUENTA.banco], ['CUIT', CUENTA.cuit], ['CBU', '<strong>' + CUENTA.cbu + '</strong>']], true),
+        ['Titular', CUENTA.titular], ['Cuenta', CUENTA.cuenta + ' - ' + CUENTA.banco], ['CUIT', CUENTA.cuit], ['CBU', '<strong>' + CUENTA.cbu + '</strong>']], true),
       p_('Después de transferir, subí el comprobante y los datos para la factura desde tu enlace personal.'),
       boton_('Subir el comprobante', enlace),
       nota_('La matrícula equivale a una cuota y no es reembolsable, salvo que la cohorte no abra.')
@@ -703,7 +703,7 @@ function correoResultado_(tipo, v) {
 function correoVacante_(v) {
   const nivel = v.dictamen === 'Admitido con nivelación' && v.nivelacion
     ? '<li>En abril de ' + COHORTE + ': cursos de nivelación (' + esc_(v.nivelacion) + ').</li>' : '';
-  return correoAspirante_(v.correo, 'Tu vacante está confirmada · Maestría en Ciencia de Datos', [
+  return correoAspirante_(v.correo, 'Tu vacante está confirmada - Maestría en Ciencia de Datos', [
     p_('Hola, ' + esc_(v.nombre) + ':'),
     p_('Se acreditó el pago de tu matrícula y tu vacante en la primera cohorte ' + COHORTE + ' de la Maestría en Ciencia de Datos está <strong>confirmada</strong> (vacante ' + v.vacante + ' de ' + CUPO + ').'),
     p_('<strong>Próximos pasos</strong>'),
@@ -721,7 +721,7 @@ const RESERVA_CUOTA = 20;
 
 function correoAspirante_(para, asunto, bloques, adjuntos) {
   try {
-    MailApp.sendEmail({ to: para, replyTo: RESPONDER_A, name: REMITENTE, subject: asunto, htmlBody: plantilla_(asunto.split(' · ')[0], bloques),
+    MailApp.sendEmail({ to: para, replyTo: RESPONDER_A, name: REMITENTE, subject: asunto, htmlBody: plantilla_(asunto.split(' - ')[0], bloques),
       attachments: adjuntos || [] });
     return true;
   } catch (err) {
@@ -753,11 +753,11 @@ function plantilla_(titulo, bloques) {
   return '<div style="background:#f6f1f2;padding:24px 12px;font-family:\'Helvetica Neue\',Arial,sans-serif;color:#2b2b2b">' +
     '<div style="max-width:600px;margin:0 auto;background:#ffffff;border-radius:12px;overflow:hidden;border:1px solid #eadde0">' +
     '<div style="background:#800020;background:linear-gradient(135deg,#800020,#4d0013);padding:22px 28px;color:#ffffff">' +
-    '<div style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;opacity:.8">Maestría en Ciencia de Datos · UNLu – UADER</div>' +
+    '<div style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;opacity:.8">Maestría en Ciencia de Datos - UNLu-UADER</div>' +
     '<div style="font-family:Georgia,serif;font-size:22px;margin-top:6px">' + esc_(titulo) + '</div></div>' +
     '<div style="padding:24px 28px;font-size:15px;line-height:1.6">' + bloques.filter(Boolean).join('') + '</div>' +
     '<div style="padding:14px 28px;background:#faf6f7;font-size:12px;color:#7a6d70;border-top:1px solid #eadde0">' +
-    'Maestría en Ciencia de Datos · Universidad Nacional de Luján y Universidad Autónoma de Entre Ríos<br>' +
+    'Maestría en Ciencia de Datos - Universidad Nacional de Luján y Universidad Autónoma de Entre Ríos<br>' +
     '<a href="' + SITIO + '" style="color:#800020">licdia.unlu.edu.ar/maestria-ciencia-datos</a></div></div></div>';
 }
 

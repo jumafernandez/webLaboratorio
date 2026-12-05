@@ -19,16 +19,16 @@
   // paginas: se aceptan un PDF o hasta N fotos, que se unen en un solo PDF (una página por foto)
   // varios: se aceptan hasta N archivos independientes
   var DOCS = [
-    { campo: 'foto', nombre: 'Foto 4x4', pista: 'Reciente, de frente y con fondo claro · JPG o PNG', icono: 'fa-user', tipos: IMAGEN, lado: 1200, foto: true, oblig: true },
+    { campo: 'foto', nombre: 'Foto 4x4', pista: 'Reciente, de frente y con fondo claro - JPG o PNG', icono: 'fa-user', tipos: IMAGEN, lado: 1200, foto: true, oblig: true },
     { campo: 'cv', nombre: 'Currículum vitae', pista: 'En PDF', icono: 'fa-file-lines', tipos: ['pdf'], oblig: true },
-    { campo: 'titulo', nombre: 'Título de grado', pista: 'Frente y dorso · Si está en trámite, la constancia de egreso · PDF o fotos', icono: 'fa-graduation-cap', tipos: DOCUMENTO, paginas: 4, oblig: true },
-    { campo: 'analitico', nombre: 'Certificado analítico', pista: 'Si lo tenés · PDF o una foto por página', icono: 'fa-list-check', tipos: DOCUMENTO, paginas: 10, oblig: false },
-    { campo: 'doc_frente', nombre: 'Documento · frente', pista: 'PDF o foto legible, sin reflejos', icono: 'fa-id-card', tipos: DOCUMENTO, oblig: true },
-    { campo: 'doc_dorso', nombre: 'Documento · dorso', pista: 'PDF o foto legible, sin reflejos', icono: 'fa-id-card', tipos: DOCUMENTO,
+    { campo: 'titulo', nombre: 'Título de grado', pista: 'Frente y dorso - Si está en trámite, la constancia de egreso - PDF o fotos', icono: 'fa-graduation-cap', tipos: DOCUMENTO, paginas: 4, oblig: true },
+    { campo: 'analitico', nombre: 'Certificado analítico', pista: 'Si lo tenés - PDF o una foto por página', icono: 'fa-list-check', tipos: DOCUMENTO, paginas: 10, oblig: false },
+    { campo: 'doc_frente', nombre: 'Documento - frente', pista: 'PDF o foto legible, sin reflejos', icono: 'fa-id-card', tipos: DOCUMENTO, oblig: true },
+    { campo: 'doc_dorso', nombre: 'Documento - dorso', pista: 'PDF o foto legible, sin reflejos', icono: 'fa-id-card', tipos: DOCUMENTO,
       oblig: function () { return valor('tipoDoc') === 'DNI'; }, visible: function () { return valor('tipoDoc') !== 'Pasaporte'; } },
-    { campo: 'constancia_unlu', nombre: 'Constancia de cargo en la UNLu', pista: 'Recibo de haberes o certificación de servicios · PDF o fotos', icono: 'fa-building-columns',
+    { campo: 'constancia_unlu', nombre: 'Constancia de cargo en la UNLu', pista: 'Recibo de haberes o certificación de servicios - PDF o fotos', icono: 'fa-building-columns',
       tipos: DOCUMENTO, paginas: 4, oblig: true, ancho: true, visible: function () { return valor('categoria') === 'unlu'; } },
-    { campo: 'otros', nombre: 'Otros títulos o certificaciones', pista: 'Posgrados, cursos o certificaciones · hasta 5 archivos', icono: 'fa-award',
+    { campo: 'otros', nombre: 'Otros títulos o certificaciones', pista: 'Posgrados, cursos o certificaciones - hasta 5 archivos', icono: 'fa-award',
       tipos: DOCUMENTO, oblig: false, varios: 5, ancho: true }
   ];
   var NIVELES = ['Terciario', 'Universitario de pregrado', 'Universitario de grado', 'Especialización', 'Maestría', 'Doctorado'];
@@ -390,7 +390,7 @@
     propios.forEach(function (a, i) {
       var fila = document.createElement('div');
       fila.className = 'mcdi-archivo';
-      var ahorro = a.original > a.peso * 1.15 ? ' <span class="ahorro">· optimizado desde ' + M.peso(a.original) + '</span>' : '';
+      var ahorro = a.original > a.peso * 1.15 ? ' <span class="ahorro">- optimizado desde ' + M.peso(a.original) + '</span>' : '';
       fila.innerHTML = (a.vista ? '<img class="mcdi-miniatura" alt="" src="' + a.vista + '">' : '<span class="mcdi-miniatura">' + M.esc(a.ext.toUpperCase()) + '</span>') +
         '<div class="mcdi-archivo-dato"><div class="mcdi-archivo-nombre" title="' + M.esc(a.nombre) + '">' + M.esc(a.nombre) + '</div>' +
         '<div class="mcdi-archivo-peso">' + M.peso(a.peso) + ahorro + '</div></div>' +
@@ -444,7 +444,7 @@
     if (valor('piso')) d += ', piso ' + valor('piso');
     if (valor('dpto')) d += ', dpto. ' + valor('dpto');
     if (valor('barrio')) d += ', barrio ' + valor('barrio');
-    if (valor('cp')) d += ' · CP ' + valor('cp');
+    if (valor('cp')) d += ' - CP ' + valor('cp');
     return d.trim();
   }
 
@@ -470,24 +470,24 @@
         fila('Nombre', valor('nombre') + ' ' + valor('apellido')) +
         fila('Documento', valor('tipoDoc') + ' ' + valor('documento')) +
         fila('CUIL', valor('cuil')) +
-        fila('Nacimiento', fechaLarga(valor('nacimiento')) + (valor('lugarNac') ? ' · ' + valor('lugarNac') : '')) +
-        fila('Nacionalidad', valor('nacionalidad') + (valor('nacionalizado') ? ' · nacionalizado/a: ' + valor('nacionalizado') : '')) +
+        fila('Nacimiento', fechaLarga(valor('nacimiento')) + (valor('lugarNac') ? ' - ' + valor('lugarNac') : '')) +
+        fila('Nacionalidad', valor('nacionalidad') + (valor('nacionalizado') ? ' - nacionalizado/a: ' + valor('nacionalizado') : '')) +
         fila('Correo', valor('correo')) +
         fila('Teléfono', valor('telefono')) +
         fila('Domicilio', domicilio()) +
         fila('Residencia', lugar) + '</dl>') +
       bloque('Formación y perfil', 2, '<dl class="mcdi-dl">' +
         fila('Título', valor('titulo')) +
-        fila('Universidad', valor('universidad') + (valor('egreso') ? ' · ' + valor('egreso') : '')) +
+        fila('Universidad', valor('universidad') + (valor('egreso') ? ' - ' + valor('egreso') : '')) +
         fila('Perfil', valor('perfil')) +
-        fila('Otros estudios', otrosEstudios().join(' · ')) +
-        fila('Trabaja', valor('trabaja') === 'Sí' ? 'Sí, ' + valor('horas') + ' h semanales' + (valor('trabajo') ? ' · ' + valor('trabajo') : '') : valor('trabaja')) +
-        fila('Categoría', (cat.nombre || '') + (cat.beca ? ' · ' + cat.beca : '')) +
-        fila('Claustro', valor('categoria') === 'unlu' ? valor('claustro') + (valor('resolucion') ? ' · ' + valor('resolucion') : '') : '') +
+        fila('Otros estudios', otrosEstudios().join(' - ')) +
+        fila('Trabaja', valor('trabaja') === 'Sí' ? 'Sí, ' + valor('horas') + ' h semanales' + (valor('trabajo') ? ' - ' + valor('trabajo') : '') : valor('trabaja')) +
+        fila('Categoría', (cat.nombre || '') + (cat.beca ? ' - ' + cat.beca : '')) +
+        fila('Claustro', valor('categoria') === 'unlu' ? valor('claustro') + (valor('resolucion') ? ' - ' + valor('resolucion') : '') : '') +
         fila('Matrícula', cat.matricula ? M.pesos(cat.matricula) : '') +
         fila('Estado civil', valor('estadoCivil')) +
-        fila('Padre', [valor('padre'), valor('padreNivel')].filter(Boolean).join(' · ')) +
-        fila('Madre', [valor('madre'), valor('madreNivel')].filter(Boolean).join(' · ')) + '</dl>') +
+        fila('Padre', [valor('padre'), valor('padreNivel')].filter(Boolean).join(' - ')) +
+        fila('Madre', [valor('madre'), valor('madreNivel')].filter(Boolean).join(' - ')) + '</dl>') +
       bloque('Documentación', 3, '<div class="mcdi-chips">' + docs + '</div>');
   }
 
