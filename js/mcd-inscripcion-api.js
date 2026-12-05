@@ -231,12 +231,12 @@ window.MCDI = (function () {
     if (d.accion === 'enviar') {
       return pausa(900).then(function () { return { ok: true, numero: 'MCD27-0007', correo: 'tu correo' }; });
     }
-    if (d.accion === 'correccion' || d.accion === 'comprobante') return pausa(800).then(function () { return { ok: true }; });
+    if (d.accion === 'correccion' || d.accion === 'comprobante' || d.accion === 'recuperar') return pausa(800).then(function () { return { ok: true }; });
     return Promise.resolve({ ok: false, error: 'accion' });
   }
 
   function simuladoGet(p) {
-    if (p.accion === 'cupo') return pausa(300).then(function () { return { ok: true, cupo: 40, ocupadas: 0, completo: false }; });
+    if (p.accion === 'cupo') return pausa(300).then(function () { return { ok: true, cupo: 40, ocupadas: 9, completo: false, mostrar: true }; });
     var etapa = String(p.t || '').replace(/^demo-/, '');
     var base = { ok: true, numero: 'MCD27-0007', nombre: 'Ana', categoria: 'Graduado/a de la UNLu · beca del 25 %', cupo: 40 };
     var pago = { matricula: 300000, cuenta: CUENTA, nivelacion: '' };

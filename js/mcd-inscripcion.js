@@ -763,9 +763,9 @@
         '<div class="mt-3"><a class="mcdi-btn mcdi-btn-secundario" href="../#contact">Ir al contacto</a></div></div>';
       return;
     }
-    if (quedan <= 15) {
+    if (r.mostrar) {
       var q = $('#mcdiQuedan');
-      q.innerHTML = '<i class="fas fa-fire"></i> Quedan ' + quedan + ' vacantes de ' + r.cupo;
+      q.innerHTML = '<i class="fas fa-hourglass-half"></i><span>Quedan <strong>' + quedan + '</strong> de ' + r.cupo + ' vacantes</span>';
       q.hidden = false;
     }
   }, function () { /* sin conexión con la planilla: el formulario sigue disponible */ });

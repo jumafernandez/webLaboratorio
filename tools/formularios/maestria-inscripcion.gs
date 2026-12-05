@@ -20,6 +20,9 @@
 const COHORTE = '2027';
 const PREFIJO = 'MCD27';
 const CUPO = 40;
+// A partir de esta cantidad de inscripciones, el formulario muestra «Quedan N de 40 vacantes». Las vacantes se
+// descuentan con las confirmadas (matrícula acreditada), no con las inscripciones.
+const MOSTRAR_VACANTES_DESDE = 15;
 const AVISOS = 'licdia.unlu@gmail.com';        // recibe el aviso de cada inscripción, corrección y comprobante
 const RESPONDER_A = 'licdia.unlu@gmail.com';   // a dónde van las respuestas de los aspirantes
 const REMITENTE = 'Maestría en Ciencia de Datos · UNLu';
@@ -117,6 +120,7 @@ function doPost(e) {
     if (p.accion === 'enviar') return salida_(enviar_(String(p.token || '')));
     if (p.accion === 'correccion') return salida_(correccion_(String(p.token || ''), String(p.mensaje || '')));
     if (p.accion === 'comprobante') return salida_(comprobante_(String(p.token || ''), p.factura || {}));
+    if (p.accion === 'recuperar') return salida_(recuperar_(String(p.correo || ''), String(p.documento || '')));
     return salida_({ ok: false, error: 'accion' });
   } catch (err) {
     console.error(err);
@@ -622,12 +626,39 @@ function reenviarEnlace() {
   const f = filas_(hoja).filter(function (x) { return x.fila === fila; })[0];
   if (!f || !f.v.clave) { ui.alert('Esa fila no tiene una inscripción.'); return; }
   if (ui.alert('Reenviar enlace', '¿Reenviar el enlace personal a ' + f.v.correo + '?', ui.ButtonSet.YES_NO) !== ui.Button.YES) return;
-  correoAspirante_(f.v.correo, 'Tu enlace de inscripción · ' + f.v.numero, [
-    p_('Hola, ' + esc_(f.v.nombre) + ':'),
-    p_('Este es tu enlace personal para seguir la inscripción ' + f.v.numero + ' a la Maestría en Ciencia de Datos.'),
-    boton_('Ver el estado de mi inscripción', ENLACE_PERSONAL + f.v.clave)
-  ]);
+  mandarEnlace_(f.v);
   SpreadsheetApp.getActive().toast('Enlace reenviado a ' + f.v.correo, 'Inscripciones', 5);
+}
+
+function mandarEnlace_(v) {
+  return correoAspirante_(v.correo, 'Tu enlace de inscripción · ' + v.numero, [
+    p_('Hola, ' + esc_(v.nombre) + ':'),
+    p_('Este es tu enlace personal para seguir la inscripción ' + v.numero + ' a la Maestría en Ciencia de Datos.'),
+    boton_('Ver el estado de mi inscripción', ENLACE_PERSONAL + v.clave),
+    nota_('Si no lo pediste, podés ignorar este correo: el enlace solo llega a la dirección con la que te inscribiste.')
+  ]);
+}
+
+/* --- «¿Perdiste tu enlace?» ---
+   Con el correo y el número de documento de una inscripción, manda el enlace personal a ESE correo; nunca lo devuelve
+   en la respuesta. La respuesta es siempre la misma, coincida o no, para no revelar quién se inscribió. Un pedido por
+   correo cada 10 minutos y hasta 30 por hora en total. */
+function recuperar_(correo, documento) {
+  const c = correo.trim().toLowerCase().slice(0, 120);
+  const doc = documento.replace(/[^a-z0-9]/gi, '').toLowerCase().slice(0, 20);
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(c) || doc.length < 5) return { ok: false, error: 'datos' };
+  const cache = CacheService.getScriptCache();
+  if (cache.get('rec_' + c)) return { ok: true };
+  const total = Number(cache.get('rec_total') || 0);
+  if (total >= 30) return { ok: true };
+  cache.put('rec_' + c, '1', 600);
+  cache.put('rec_total', String(total + 1), 3600);
+  const coinciden = filas_(hoja_()).filter(function (f) {
+    const numero = String(f.v.documentoTxt || '').replace(/^\S+\s+/, '').replace(/[^a-z0-9]/gi, '').toLowerCase();
+    return String(f.v.correo || '').toLowerCase() === c && numero === doc && f.v.clave;
+  });
+  if (coinciden.length) mandarEnlace_(coinciden[coinciden.length - 1].v);
+  return { ok: true };
 }
 
 /* ============================== Correos ============================== */
@@ -814,8 +845,9 @@ function fecha_(d) { return Utilities.formatDate(d, ZONA, 'dd/MM/yyyy HH:mm'); }
 function pesos_(n) { return '$ ' + Number(n).toLocaleString('es-AR').replace(/,/g, '.'); }
 
 function cupo_() {
-  const ocupadas = filas_(hoja_()).filter(function (f) { return f.v.vacante; }).length;
-  return { ok: true, cupo: CUPO, ocupadas: ocupadas, completo: ocupadas >= CUPO };
+  const todas = filas_(hoja_());
+  const ocupadas = todas.filter(function (f) { return f.v.vacante; }).length;
+  return { ok: true, cupo: CUPO, ocupadas: ocupadas, completo: ocupadas >= CUPO, mostrar: todas.length > MOSTRAR_VACANTES_DESDE };
 }
 
 function salida_(o) {
