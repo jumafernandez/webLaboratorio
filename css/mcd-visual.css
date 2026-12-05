@@ -766,3 +766,34 @@ html body section#cronograma { padding-top: 1rem; }
 @media (min-width: 992px) and (max-width: 1199.98px) {
     html body header.backgroundhead.fondoMcd, html body header.backgroundAr.fondoMcd { padding-top: 10.525rem !important; }
 }
+
+/* ---------- 19. Inscripción abierta ----------
+   Estado de la primera cohorte en verde, con un punto que late, y el aviso de cupo limitado en bordó. */
+html body header .mcd-hero-cohorte.abierta {
+    display: inline-flex; align-items: center; gap: .55rem;
+    padding: .45rem 1.1rem; font-size: 1rem;
+    background: #1e9e5a; color: #fff;
+    box-shadow: 0 0 0 4px rgba(30, 158, 90, .25), 0 8px 24px rgba(0, 0, 0, .25);
+}
+.mcd-pulso {
+    display: inline-block; flex: none; width: .6rem; height: .6rem; border-radius: 50%;
+    background: currentColor; vertical-align: middle; margin-right: .5rem;
+    animation: mcd-pulso 1.6s ease-out infinite;
+}
+.mcd-hero-cohorte.abierta .mcd-pulso { margin-right: 0; }
+@keyframes mcd-pulso {
+    0% { box-shadow: 0 0 0 0 rgba(255, 255, 255, .75); }
+    100% { box-shadow: 0 0 0 .7rem rgba(255, 255, 255, 0); }
+}
+.tag-abierta, .tag-cupo {
+    display: inline-block; font-weight: 700; font-size: .72rem; letter-spacing: .04em; text-transform: uppercase;
+    padding: .2rem .6rem; border-radius: 999px; vertical-align: middle; white-space: nowrap;
+}
+.tag-abierta { background: #1e9e5a; color: #fff; }
+.tag-cupo { background: var(--mcd-bordo); color: #fff; }
+@media (prefers-reduced-motion: reduce) {
+    .mcd-pulso { animation: none; }
+}
+/* Botón de inscripción del encabezado: en verde, para que no se pierda sobre el fondo bordó */
+html body header #buttonInscripcion { background: #1e9e5a !important; border-color: #1e9e5a !important; color: #fff !important; }
+html body header #buttonInscripcion:hover, html body header #buttonInscripcion:focus { background: #178048 !important; border-color: #178048 !important; }
