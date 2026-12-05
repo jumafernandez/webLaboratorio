@@ -60,6 +60,14 @@ Por cada inscripción, el script:
 4. Con el pago verificado se pone «Matrícula: Acreditada» y el menú «Confirmar vacantes…» asigna las vacantes (de 1 a
    `CUPO`, por orden de llegada del comprobante) y manda la confirmación.
 
+### Enlace perdido
+
+El enlace personal no se muestra nunca en pantalla. Si alguien lo pierde, entra a `mi-inscripcion/` sin enlace (desde
+«¿Ya te inscribiste? Consultá tu inscripción» en el formulario, o desde un enlace que no corresponde), escribe el correo
+y el número de documento, y si coinciden con una inscripción el script le manda el enlace a ese correo (el mismo
+correo que el menú «Reenviar el enlace personal»). La respuesta es la misma coincidan o no, para no revelar quién se
+inscribió. Se acepta un pedido por correo cada 10 minutos y hasta 30 por hora en total.
+
 Gmail permite 100 correos por día desde Apps Script en una cuenta personal, compartidos con `maestria-registro.gs`.
 Los avisos internos se dejan de mandar cuando quedan 20, y los menús mandan solo lo que entra en la cuota y dejan el
 resto pendiente para el día siguiente.

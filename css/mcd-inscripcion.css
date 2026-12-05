@@ -355,6 +355,16 @@
 .mcdi-panel { background: #fff; border: 1px solid var(--mcd-borde); border-radius: 18px; padding: 1.4rem 1.5rem; box-shadow: var(--mcdi-sombra); }
 .mcdi-panel h3 { font-family: var(--mcd-serif); color: var(--mcd-bordo-osc); font-size: 1.3rem; margin: 0 0 .6rem; text-transform: none; letter-spacing: 0; }
 .mcdi-panel p { color: #4a4044; }
+.mcdi-recuperar { max-width: 560px; margin: 0 auto; text-align: center; padding: 2rem 1.75rem; }
+.mcdi-recuperar-icono {
+    width: 56px; height: 56px; margin: 0 auto 1rem; border-radius: 50%; display: grid; place-items: center;
+    background: var(--mcd-bordo-claro); color: var(--mcd-bordo); font-size: 1.4rem;
+}
+.mcdi-recuperar-icono.ok { background: var(--mcdi-verde-claro); color: var(--mcdi-verde); }
+.mcdi-giro-chico { display: inline-block; width: 1em; height: 1em; margin: 0; border-width: 2px; border-color: rgba(255, 255, 255, .45); border-top-color: #fff; }
+.mcdi-consultar { margin: .9rem 0 0; font-size: .92rem; color: var(--mcdi-suave); }
+.mcdi-consultar a { color: var(--mcd-bordo); font-weight: 600; text-decoration: none; border-bottom: 1px solid currentColor; }
+.mcdi-consultar a:hover { color: var(--mcd-bordo-osc); }
 .mcdi-cita {
     margin: .4rem 0 1.2rem; padding: .9rem 1.1rem; border-left: 4px solid var(--mcdi-ambar); background: var(--mcdi-ambar-claro);
     border-radius: 0 12px 12px 0; white-space: pre-wrap; color: #4a3510;

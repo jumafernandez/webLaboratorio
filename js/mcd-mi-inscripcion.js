@@ -23,7 +23,7 @@
   };
 
   if (!token) {
-    mensaje('Para ver tu inscripción usá el enlace que te llegó por correo.', 'Si no lo encontrás, escribinos y te lo reenviamos.');
+    recuperar('Consultá tu inscripción', 'Escribí el correo con el que te inscribiste y tu número de documento. Si coinciden con una inscripción, te mandamos a ese correo el enlace a tu página personal.');
     return;
   }
   cargar();
@@ -31,7 +31,7 @@
   function cargar() {
     M.get({ accion: 'estado', t: token }).then(function (r) {
       if (!r || !r.ok) {
-        mensaje('No encontramos una inscripción con este enlace.', 'Revisá que el enlace esté completo, tal como llegó en el correo. Si el problema sigue, respondé ese correo y te ayudamos.');
+        recuperar('No encontramos una inscripción con este enlace', 'Revisá que el enlace esté completo, tal como llegó en el correo. También podés pedir que te lo mandemos de nuevo con tu correo y tu número de documento.');
         return;
       }
       datos = r;
@@ -48,6 +48,45 @@
     if (reintentar) $('#mcdiOtraVez').addEventListener('click', function () {
       raiz.innerHTML = '<div class="mcdi-cargando"><div class="mcdi-giro"></div>Buscando tu inscripción…</div>';
       cargar();
+    });
+  }
+
+  /* «¿Perdiste tu enlace?»: el enlace nunca se muestra en pantalla, llega solo al correo de la inscripción. La respuesta
+     es la misma coincidan o no los datos, para no revelar quién se inscribió. */
+  function recuperar(titulo, texto) {
+    raiz.innerHTML = '<div class="mcdi-panel mcdi-recuperar"><div class="mcdi-recuperar-icono"><i class="fas fa-envelope-open-text"></i></div>' +
+      '<h3>' + M.esc(titulo) + '</h3><p>' + M.esc(texto) + '</p>' +
+      '<form id="mcdiRecuperar" novalidate><div class="row g-3 text-start">' +
+      '<div class="col-sm-7 mcdi-campo"><label for="r-correo">Correo de la inscripción</label>' +
+      '<input id="r-correo" type="email" class="form-control" autocomplete="email" maxlength="120" placeholder="nombre@correo.com"></div>' +
+      '<div class="col-sm-5 mcdi-campo"><label for="r-doc">Número de documento</label>' +
+      '<input id="r-doc" class="form-control" autocomplete="off" maxlength="20" placeholder="Sin puntos"></div>' +
+      '</div><div id="mcdiRecAviso"></div>' +
+      '<div class="mt-3"><button type="submit" class="mcdi-btn mcdi-btn-primario"><i class="fas fa-paper-plane"></i>Enviarme el enlace</button></div></form>' +
+      '<p class="mcdi-ayuda mt-3 mb-0">Por seguridad, el enlace no se muestra en pantalla: llega solo al correo con el que te inscribiste.</p></div>';
+    var form = $('#mcdiRecuperar');
+    var aviso = $('#mcdiRecAviso');
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var correo = $('#r-correo').value.trim();
+      var doc = $('#r-doc').value.replace(/[^a-z0-9]/gi, '');
+      marcar('r-correo', /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(correo) ? '' : 'Escribí un correo válido.');
+      marcar('r-doc', doc.length >= 5 ? '' : 'Escribí el número de documento, sin puntos.');
+      if ($('.invalido', form)) { $('.invalido input', form).focus(); return; }
+      var boton = $('button', form);
+      boton.disabled = true;
+      boton.innerHTML = '<span class="mcdi-giro mcdi-giro-chico"></span>Enviando…';
+      aviso.innerHTML = '';
+      M.post({ accion: 'recuperar', correo: correo, documento: doc }).then(function (r) {
+        if (!r || !r.ok) throw new Error(r && r.error || 'error');
+        $('.mcdi-recuperar').innerHTML = '<div class="mcdi-recuperar-icono ok"><i class="fas fa-check"></i></div>' +
+          '<h3>Pedido recibido</h3><p>Si los datos coinciden con una inscripción, en unos minutos te llega el enlace a <strong>' + M.esc(correo) + '</strong>.</p>' +
+          '<p class="mcdi-ayuda mb-0">Si no lo ves, revisá la carpeta de correo no deseado. Se puede pedir de nuevo dentro de diez minutos.</p>';
+      }).catch(function () {
+        boton.disabled = false;
+        boton.innerHTML = '<i class="fas fa-paper-plane"></i>Enviarme el enlace';
+        aviso.innerHTML = '<div class="mcdi-aviso error mt-3"><i class="fas fa-triangle-exclamation"></i><div class="mcdi-aviso-texto">No pudimos enviar el pedido. Puede ser un problema de conexión: probá de nuevo en unos minutos.</div></div>';
+      });
     });
   }
 
