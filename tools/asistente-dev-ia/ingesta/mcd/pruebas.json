@@ -1,0 +1,380 @@
+{
+ "_nota": "Preguntas de prueba de la recuperación del asistente de la maestría (ingesta/evaluar.py indice-mcd): cada requisito es una lista de alternativas de título y tienen que cumplirse todos. Incluye las preguntas sugeridas de cada página (SUGERENCIAS en js/mcd-asistente-panel.js).",
+ "pruebas": [
+  [
+   "¿Qué título otorga?",
+   [
+    [
+     "título otorga",
+     "Acreditación"
+    ]
+   ]
+  ],
+  [
+   "¿El título tiene validez nacional?",
+   [
+    [
+     "validez",
+     "respaldo tiene el título",
+     "Acreditación"
+    ]
+   ]
+  ],
+  [
+   "¿Cuánto cuesta?",
+   [
+    [
+     "Aranceles: Cuotas",
+     "Aranceles: Estructura",
+     "¿Cuánto cuesta?"
+    ]
+   ]
+  ],
+  [
+   "¿Cuál es el precio de la maestría?",
+   [
+    [
+     "Aranceles: Cuotas",
+     "Aranceles: Estructura",
+     "¿Cuánto cuesta?"
+    ]
+   ]
+  ],
+  [
+   "¿Hay becas para graduados de la UNLu?",
+   [
+    [
+     "Aranceles: Cuotas",
+     "Aranceles: Estructura",
+     "¿Cuánto cuesta?"
+    ]
+   ]
+  ],
+  [
+   "¿Cómo se paga?",
+   [
+    [
+     "Cómo pagar"
+    ]
+   ]
+  ],
+  [
+   "¿Qué días y en qué horario son las clases?",
+   [
+    [
+     "Modalidad de cursada",
+     "modalidad y la duración",
+     "Datos generales",
+     "¿Cómo se cursa?"
+    ]
+   ]
+  ],
+  [
+   "¿Es virtual o presencial?",
+   [
+    [
+     "Modalidad de cursada",
+     "modalidad y la duración",
+     "Datos generales",
+     "¿Cómo se cursa?"
+    ]
+   ]
+  ],
+  [
+   "¿Cuánto dura la maestría?",
+   [
+    [
+     "modalidad y la duración",
+     "Datos generales",
+     "Modalidad de cursada",
+     "Plan de estudios"
+    ]
+   ]
+  ],
+  [
+   "¿Cuándo empieza la cursada?",
+   [
+    [
+     "Cronograma",
+     "Cuándo abre la primera cohorte",
+     "Datos generales"
+    ]
+   ]
+  ],
+  [
+   "¿Hasta cuándo me puedo inscribir?",
+   [
+    [
+     "Inscripción",
+     "Cronograma",
+     "Cuándo abre la primera cohorte",
+     "Datos generales"
+    ]
+   ]
+  ],
+  [
+   "¿Qué requisitos piden para ingresar?",
+   [
+    [
+     "Requisitos",
+     "requisitos de ingreso"
+    ]
+   ]
+  ],
+  [
+   "¿Puedo inscribirme si soy contador?",
+   [
+    [
+     "Requisitos",
+     "Destinatarios",
+     "requisitos de ingreso",
+     "perfil profesional"
+    ]
+   ]
+  ],
+  [
+   "¿Necesito saber programar?",
+   [
+    [
+     "nivelación",
+     "Requisitos",
+     "Destinatarios"
+    ]
+   ]
+  ],
+  [
+   "¿Qué documentación tengo que presentar?",
+   [
+    [
+     "Inscripción"
+    ]
+   ]
+  ],
+  [
+   "¿Cómo me inscribo?",
+   [
+    [
+     "Inscripción"
+    ]
+   ]
+  ],
+  [
+   "¿Qué pasa después de inscribirme?",
+   [
+    [
+     "Inscripción"
+    ]
+   ]
+  ],
+  [
+   "¿Cuántas vacantes hay?",
+   [
+    [
+     "Requisitos",
+     "Datos generales",
+     "Inscripción"
+    ]
+   ]
+  ],
+  [
+   "¿Qué se ve en Aprendizaje Automático?",
+   [
+    [
+     "Aprendizaje Automático"
+    ]
+   ]
+  ],
+  [
+   "¿Qué materias tiene la maestría?",
+   [
+    [
+     "Plan de estudios"
+    ]
+   ]
+  ],
+  [
+   "¿Qué cursos optativos hay?",
+   [
+    [
+     "optativos"
+    ]
+   ]
+  ],
+  [
+   "¿Hay cursos de nivelación?",
+   [
+    [
+     "nivelación"
+    ]
+   ]
+  ],
+  [
+   "¿En qué orden se dictan los cursos?",
+   [
+    [
+     "Modalidad de cursada (2)",
+     "Cronograma",
+     "Plan de estudios"
+    ]
+   ]
+  ],
+  [
+   "¿Qué universidad dicta Visualización de Información?",
+   [
+    [
+     "Modalidad de cursada (2)",
+     "Visualización de Información"
+    ]
+   ]
+  ],
+  [
+   "¿Quiénes son los docentes?",
+   [
+    [
+     "Equipo docente"
+    ]
+   ]
+  ],
+  [
+   "¿Quién dirige la maestría?",
+   [
+    [
+     "Equipo docente"
+    ]
+   ]
+  ],
+  [
+   "¿Cómo es la tesis?",
+   [
+    [
+     "tesis",
+     "Tesis"
+    ]
+   ]
+  ],
+  [
+   "¿Puedo cursar materias sueltas?",
+   [
+    [
+     "materias sueltas",
+     "Cursos individuales"
+    ]
+   ]
+  ],
+  [
+   "¿Qué salida laboral tiene?",
+   [
+    [
+     "Salida académica",
+     "perfil profesional"
+    ]
+   ]
+  ],
+  [
+   "¿Para quién está pensada la maestría?",
+   [
+    [
+     "Destinatarios",
+     "perfil profesional",
+     "Requisitos"
+    ]
+   ]
+  ],
+  [
+   "¿Qué la diferencia de otras maestrías?",
+   [
+    [
+     "Por qué elegirnos"
+    ]
+   ]
+  ],
+  [
+   "¿Qué enfoque tiene la maestría?",
+   [
+    [
+     "Enfoque"
+    ]
+   ]
+  ],
+  [
+   "¿Cuánto cuesta y cómo se paga?",
+   [
+    [
+     "Aranceles: Cuotas",
+     "Aranceles: Estructura",
+     "¿Cuánto cuesta?"
+    ],
+    [
+     "Cómo pagar"
+    ]
+   ]
+  ],
+  [
+   "¿Qué título otorga y cuánto dura?",
+   [
+    [
+     "título otorga",
+     "Acreditación"
+    ],
+    [
+     "duración",
+     "Datos generales",
+     "Modalidad de cursada"
+    ]
+   ]
+  ],
+  [
+   "¿Qué título otorga y tiene validez nacional?",
+   [
+    [
+     "título otorga",
+     "Acreditación"
+    ],
+    [
+     "validez",
+     "respaldo tiene el título",
+     "Acreditación"
+    ]
+   ]
+  ],
+  [
+   "¿Cómo es la cursada si trabajo todo el día?",
+   [
+    [
+     "Modalidad de cursada",
+     "modalidad y la duración",
+     "Datos generales",
+     "¿Cómo se cursa?"
+    ]
+   ]
+  ],
+  [
+   "¿Cuándo empieza la tesis?",
+   [
+    [
+     "tesis",
+     "Tesis"
+    ]
+   ]
+  ],
+  [
+   "¿Puedo inscribirme si mi título no es de informática?",
+   [
+    [
+     "Requisitos",
+     "Destinatarios",
+     "requisitos de ingreso",
+     "perfil profesional"
+    ]
+   ]
+  ],
+  [
+   "¿Qué documentación tengo que subir?",
+   [
+    [
+     "Inscripción"
+    ]
+   ]
+  ]
+ ]
+}

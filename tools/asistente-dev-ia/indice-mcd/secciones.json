@@ -1,0 +1,453 @@
+{
+ "secciones": [
+  {
+   "titulo": "Plan de estudios: Curso 1: Técnicas de Análisis para Ciencia de Datos",
+   "url": "/maestria-ciencia-datos/",
+   "ancla": "cm-1",
+   "tipo": "texto",
+   "texto": "Técnicas de Análisis para Ciencia de Datos, curso del plan de estudios de la maestría (64 h).\nContenidos mínimos: Análisis exploratorio de datos y sus etapas. Revisión de modelos de probabilidad. Test de hipótesis e intervalos de confianza. Regresión: métodos lineales. Estimación puntual, máxima verosimilitud y optimización básica: ajuste de modelos estadísticos genéricos. Reducción de dimensionalidad: Análisis en componentes principales y análisis factorial de correspondencias y exploratorio. Explicación de la variabilidad.",
+   "id": "S1"
+  },
+  {
+   "titulo": "Plan de estudios: Curso 2: Fundamentos de Ciencia de Datos",
+   "url": "/maestria-ciencia-datos/",
+   "ancla": "cm-2",
+   "tipo": "texto",
+   "texto": "Fundamentos de Ciencia de Datos, curso del plan de estudios de la maestría (64 h).\nContenidos mínimos: Nociones básicas de ciencia de datos. Metodologías relacionadas con la generación de conocimiento a partir de datos. Conceptualización del problema y los objetivos de descubrimiento de conocimiento. Selección de técnicas de aprendizaje adecuadas. Adquisición (crawling, scraping, consultas). Preprocesamiento (limpieza, integración). Transformación (normalización, discretización, binning). Interpretación de las relaciones en el conjunto de datos resultante. Datos Faltantes.",
+   "id": "S2"
+  },
+  {
+   "titulo": "Plan de estudios: Curso 3: Aprendizaje Automático",
+   "url": "/maestria-ciencia-datos/",
+   "ancla": "cm-3",
+   "tipo": "texto",
+   "texto": "Aprendizaje Automático, curso del plan de estudios de la maestría (96 h).\nContenidos mínimos: Paradigmas de aprendizaje automático. Diseño de sistemas de aprendizaje. Aprendizaje Estadístico. Regresión lineal. Clasificación. Regresión logística. Cross-validation. Regularización. Métricas de performance y error. Árboles de decisión. División en entrenamiento y prueba. Métodos de combinación de modelos: Votación, Bagging y Boosting. Support Vector Machines. Aprendizaje no supervisado. Clustering jerárquico y por densidad. K-means, DBSCAN. Conceptos básicos de Redes Neuronales. Métodos para evaluar la incertidumbre. Análisis Discriminante Lineal.",
+   "id": "S3"
+  },
+  {
+   "titulo": "Plan de estudios: Curso 4: Visualización de Información",
+   "url": "/maestria-ciencia-datos/",
+   "ancla": "cm-4",
+   "tipo": "texto",
+   "texto": "Visualización de Información, curso del plan de estudios de la maestría (64 h).\nContenidos mínimos: El proceso de visualización de datos: Objetivos y dinámica. Formulación de preguntas a responder con los datos. Representaciones de datos altamente dimensionales, temporales y geoespaciales. Transformación de datos. Marcas y canales: expresividad y efectividad. Análisis visual de grandes volúmenes de datos. Evaluación de la visualización: expresividad y efectividad.",
+   "id": "S4"
+  },
+  {
+   "titulo": "Plan de estudios: Curso 5: Ciencia de Datos Aplicada I",
+   "url": "/maestria-ciencia-datos/",
+   "ancla": "cm-5",
+   "tipo": "texto",
+   "texto": "Ciencia de Datos Aplicada I, curso del plan de estudios de la maestría (64 h).\nContenidos mínimos: Procesamiento y análisis de flujos de datos. Algoritmos de aprendizaje para modelado de flujos. Casos de aplicación. Técnicas de manejo de datos no estructurados (imágenes, texto). Representaciones de datos textuales en espacios multidimensionales (matrices, embeddings). Introducción a la estadística geoespacial.",
+   "id": "S5"
+  },
+  {
+   "titulo": "Plan de estudios: Curso 6: Ciencia de Datos Aplicada II",
+   "url": "/maestria-ciencia-datos/",
+   "ancla": "cm-6",
+   "tipo": "texto",
+   "texto": "Ciencia de Datos Aplicada II, curso del plan de estudios de la maestría (64 h).\nContenidos mínimos: Diseño de proyectos con un enfoque basado en datos (data-driven, data-informed). Análisis de objetivos, datos y modelos. Criterios para selección de herramientas. Conceptos sobre la generación de productos basados en datos.",
+   "id": "S6"
+  },
+  {
+   "titulo": "Plan de estudios: Curso 7: Aspectos Legales y Éticos del Uso de la Información",
+   "url": "/maestria-ciencia-datos/",
+   "ancla": "cm-7",
+   "tipo": "texto",
+   "texto": "Aspectos Legales y Éticos del Uso de la Información, curso del plan de estudios de la maestría (32 h).\nContenidos mínimos: Conceptualización de datos personales. Legislación sobre la obtención, almacenamiento, distribución y explotación de datos personales. Cuestiones de propiedad de los datos y privacidad de los usuarios. Casos paradigmáticos. Aspectos éticos asociados a todo el proceso de manejo de datos.",
+   "id": "S7"
+  },
+  {
+   "titulo": "Plan de estudios: Curso 8: Taller de Formulación de Tesis",
+   "url": "/maestria-ciencia-datos/",
+   "ancla": "cm-8",
+   "tipo": "texto",
+   "texto": "Taller de Formulación de Tesis, curso del plan de estudios de la maestría (32 h).\nContenidos mínimos: El curso brinda conocimientos y apoyo para la formulación del proyecto personal de tesis profesional. Durante su desarrollo, las/los estudiantes deberán atender los criterios y pautas metodológicas en relación a: definición del problema, objetivo de la investigación, marco teórico, estrategia metodológica, descripción y sistematización de las fuentes de información, análisis de los resultados y elaboración de conclusiones.",
+   "id": "S8"
+  },
+  {
+   "titulo": "Plan de estudios: Cursos optativos",
+   "url": "/maestria-ciencia-datos/",
+   "ancla": "cm-opt",
+   "tipo": "texto",
+   "texto": "Cursos optativos, curso del plan de estudios de la maestría (2 × 48 h). El plan prevé veinte cursos posibles, de posgrados de ambas universidades.\nContenidos mínimos: Los cursos optativos podrán ir ofertándose a propuesta del Comité Académico de la Carrera en función de temáticas de interés. A su vez, se señalan una serie de cursos pre-existentes en ambas Universidades que podrían ofrecerse en el Marco de la Maestría en Ciencia de Datos.\nIntroducción general a la bioinformática\nAnálisis y preprocesamiento de datos biológicos\nProcesamiento masivo de datos\nHerramientas para la creación de empresas innovadoras\nMétodos de análisis de secuencias\nAnálisis exploratorio de datos\nOptimización combinatoria e investigación operativa\nBioestadística espacial\nAgrupamiento y clasificación de datos textuales\nDespliegue automatizado y procesamiento cloud\nProcesamiento y análisis digital de imágenes satelitales\nSistemas de información geográfica\nAplicaciones teóricas y prácticas de la teledetección ambiental\nGeneración de series temporales y su aplicación en estudios a macroescala\nAnálisis espacial: técnicas cuantitativas aplicadas\nInfraestructura de datos espaciales y mapas interactivos en línea\nGeoestadística\nIntroducción a la econometría\nDiseño y análisis de experimentos\nGestión de datos para modelados de distribución de especies en escenarios de cambio climático",
+   "id": "S9"
+  },
+  {
+   "titulo": "Preguntas frecuentes: ¿Qué título otorga la Maestría?",
+   "url": "/maestria-ciencia-datos/",
+   "ancla": "faq1",
+   "tipo": "texto",
+   "texto": "¿Qué título otorga la Maestría?\nTítulo de Magíster en Ciencia de Datos, con Reconocimiento Oficial y Validez Nacional (Disposición SSPU N° 490/25). Propuesta interinstitucional de la UNLu y la FCyT-UADER, acreditada favorablemente por CONEAU (Acta 621, 25/11/2024).",
+   "id": "S10"
+  },
+  {
+   "titulo": "Preguntas frecuentes: ¿Cuál es la modalidad y la duración?",
+   "url": "/maestria-ciencia-datos/",
+   "ancla": "faq2",
+   "tipo": "texto",
+   "texto": "¿Cuál es la modalidad y la duración?\nCursada sincrónica, con encuentros que pueden seguirse en forma remota o en el aula, en el marco de la modalidad presencial con la que la carrera está acreditada. Régimen semestral, 2 años de duración. Estructura: 8 cursos obligatorios, 2 optativos y tesis, con 776 horas en total. Los cursos se dictan de forma consecutiva, con 2 encuentros semanales sincrónicos de tres horas, desde las 18 h, que pueden seguirse en forma remota o en el aula y cubren el 60% de la carga horaria.",
+   "id": "S11"
+  },
+  {
+   "titulo": "Preguntas frecuentes: ¿Cuándo abre la primera cohorte?",
+   "url": "/maestria-ciencia-datos/",
+   "ancla": "faq3",
+   "tipo": "texto",
+   "texto": "¿Cuándo abre la primera cohorte?\nLa inscripción a la primera cohorte 2027 está abierta Inscripción abierta, de diciembre de 2026 a abril de 2027, y la cursada comienza en mayo de 2027. Los cupos son limitados: 40 vacantes por cohorte. La apertura está sujeta a un mínimo de inscriptos; si no se alcanza, se reintegra la matrícula.",
+   "id": "S12"
+  },
+  {
+   "titulo": "Preguntas frecuentes: ¿Cuáles son los requisitos de ingreso?",
+   "url": "/maestria-ciencia-datos/",
+   "ancla": "faq4",
+   "tipo": "texto",
+   "texto": "¿Cuáles son los requisitos de ingreso?\nTítulo de grado universitario. El Comité Académico evalúa los antecedentes de cada aspirante y asigna, cuando corresponde, cursos de nivelación. El cupo es limitado, de 40 vacantes por cohorte.",
+   "id": "S13"
+  },
+  {
+   "titulo": "Preguntas frecuentes: ¿Cuánto cuesta? ¿Hay becas?",
+   "url": "/maestria-ciencia-datos/",
+   "ancla": "faq5",
+   "tipo": "texto",
+   "texto": "¿Cuánto cuesta? ¿Hay becas?\n16 cuotas mensuales de $400.000 En trámite. Becas automáticas para la comunidad UNLu: la cuota es de $300.000 para graduados (25%) y de $200.000 para docentes y nodocentes (50%). La matrícula y el derecho de defensa de tesis equivalen a una cuota cada uno. Los valores están expresados en pesos de octubre de 2026 y la cuota se revisa cada semestre según el Índice de Precios al Consumidor (INDEC). Detalle y totales en Aranceles.",
+   "id": "S14"
+  },
+  {
+   "titulo": "Preguntas frecuentes: ¿Puedo cursar materias sueltas?",
+   "url": "/maestria-ciencia-datos/",
+   "ancla": "faq6",
+   "tipo": "texto",
+   "texto": "¿Puedo cursar materias sueltas?\nSí. Los cursos pueden cursarse de manera individual, sin inscripción al programa completo, en el marco de planes doctorales o maestrías semi-estructuradas que los reconozcan como créditos académicos. El arancel para cursantes externos equivale a 1,5 cuotas mensuales por curso, con las mismas becas para la comunidad UNLu: 50% para docentes y nodocentes y 25% para graduados.",
+   "id": "S15"
+  },
+  {
+   "titulo": "Datos generales",
+   "url": "/maestria-ciencia-datos/",
+   "ancla": "containerInfo",
+   "tipo": "texto",
+   "texto": "Universidad Nacional de Luján · Universidad Autónoma de Entre Ríos\nInscripción abierta · Primera cohorte 2027 · Cupos limitados\nModalidad: Sincrónica, en forma remota o en el aula\nHorario: Dos veces por semana, de 18 a 21 h\nEstado: Primera cohorte 2027 Inscripción abierta\nInicio de cursada: Mayo de 2027\nDuración: 2 años, en régimen semestral\nInscripción: Diciembre de 2026 a abril de 2027 Cupos limitados · 40 vacantes\nTítulo: Magíster en Ciencia de Datos, con validez nacional\n776 horas\n10 cursos\n2 universidades\n2 años",
+   "id": "S16"
+  },
+  {
+   "titulo": "Primera cohorte 2027",
+   "url": "/maestria-ciencia-datos/",
+   "ancla": "cta-inscripcion",
+   "tipo": "texto",
+   "texto": "La inscripción está prevista desde diciembre de 2026. Quienes completen la solicitud de información reciben el aviso de apertura y los pasos del proceso de admisión.",
+   "id": "S17"
+  },
+  {
+   "titulo": "Presentación",
+   "url": "/maestria-ciencia-datos/",
+   "ancla": "informacion",
+   "tipo": "texto",
+   "texto": "La Maestría en Ciencia de Datos forma profesionales capaces de diseñar, implementar e interpretar soluciones basadas en datos, con criterio ético y legal sobre el uso de la información. Es una carrera de posgrado de la Universidad Nacional de Luján y la Facultad de Ciencia y Tecnología de la UADER, acreditada por CONEAU y con título de validez nacional.\nInscripción abierta a la primera cohorte 2027 · Cupos limitados: 40 vacantes | Inscribirme\nInicio de cursada\nMayo de 2027\nModalidad\nSincrónica, en forma remota o en el aula\nTítulo\nMagíster en Ciencia de Datos\nDuración\n2 años · 776 h",
+   "id": "S18"
+  },
+  {
+   "titulo": "Plan de estudios",
+   "url": "/maestria-ciencia-datos/",
+   "ancla": "informacionPlan",
+   "tipo": "texto",
+   "texto": "8 cursos obligatorios, 2 optativos y tesis · 776 horas · Régimen semestral · Cursada sincrónica\nEl plan se organiza en 8 cursos obligatorios, 2 optativos y la tesis. Los cursos se dictan de a uno, en forma consecutiva, para concentrar el trabajo en un tema por vez. Antes del primero, el Comité Académico puede asignar cursos de nivelación según los antecedentes de cada admitido. Cada tarjeta se da vuelta y muestra los contenidos mínimos del curso.\nContenidos mínimos según el Anexo III de la Resolución HCS 789/23 de la Universidad Nacional de Luján.\nCada punto es un tema de los contenidos mínimos de los ocho cursos obligatorios (Res. HCS 789/23). Posición: t-SNE sobre la distancia coseno entre embeddings BGE-M3; los temas cercanos tratan contenidos parecidos y los ejes no tienen unidades.\nDiseñada para profesionales que trabajan a tiempo completo Dos veces por semana, de 18 a 21 h, en forma remota o en el aula, sin necesidad de viajar.",
+   "id": "S19"
+  },
+  {
+   "titulo": "Equipo docente",
+   "url": "/maestria-ciencia-datos/",
+   "ancla": "team",
+   "tipo": "texto",
+   "texto": "Dr. Enrique Álvarez\nMatemática aplicada y estadística UNLu\nDr. Marcos Angelini\nModelado de datos y análisis geoespacial UNLu\nMg. Guillermo Cherencio\nBases de datos e ingeniería de datos UNLu\nDr. Marcelo Errecalde\nProcesamiento del lenguaje natural y aprendizaje automático UNSL\nDra. Ana Nora Feldman\nMetodología de la investigación y análisis de datos UNLu\nMg. Juan Manuel Fernández (director)\nProcesamiento del lenguaje natural y LLMs UNLu\nMg. Diego Gasch\nCiencia de datos y aprendizaje automático aplicado UNLu\nDra. Rosana Matuk Herrera\nRedes neuronales y aprendizaje automático UNLu\nMg. Mario Oloriz\nGestión universitaria y aspectos legales de la información UNLu\nDr. David Petrocelli\nCómputo de alto desempeño y arquitectura en la nube UNLu\nDr. Walter Sione\nTeledetección y datos ambientales UADER\nMg. Stella Vaira\nEstadística y análisis de datos UADER",
+   "id": "S20"
+  },
+  {
+   "titulo": "Acreditación y validez oficial",
+   "url": "/maestria-ciencia-datos/",
+   "ancla": "acreditacion",
+   "tipo": "texto",
+   "texto": "Aprobada por ambas universidades, acreditada por CONEAU y con reconocimiento oficial del título\nTítulo de Magíster en Ciencia de Datos con reconocimiento oficial y validez nacional\nRes. HCS UNLu N° 789/23\nAprobación del Plan de Estudios 80.01 y reglamento de la Maestría por el Honorable Consejo Superior de la UNLu.\nRes. CS UADER N° 1487/23\nAprobación institucional por el Consejo Superior de la Universidad Autónoma de Entre Ríos.\nCONEAU Acta 621\nAcreditación favorable de la Comisión Nacional de Evaluación y Acreditación Universitaria (25/11/2024).\nDisposición SSPU N° 490/25\nReconocimiento Oficial y Validez Nacional del título otorgado por la Subsecretaría de Políticas Universitarias.\nEl título de Magíster en Ciencia de Datos tiene validez en todo el territorio nacional y habilita para ejercer la disciplina en los ámbitos académico, profesional y de investigación.",
+   "id": "S21"
+  },
+  {
+   "titulo": "Modalidad de cursada",
+   "url": "/maestria-ciencia-datos/",
+   "ancla": "modalidad",
+   "tipo": "texto",
+   "texto": "Dos encuentros semanales sincrónicos, en forma remota o en el aula\nRégimen de cursada De 18 a 21 h\nSe dictan dos encuentros semanales sincrónicos de tres horas, que pueden seguirse en forma remota o en el aula, en bloques de seis semanas por curso, ocho en el caso de Aprendizaje Automático, con una semana libre entre cursos.\nCarga horaria\nLos encuentros sincrónicos comprenden el 60% de la carga horaria de cada curso, y el resto de las actividades se organiza según la propuesta de cada docente.\nTesis de maestría\nLa cursada concluye con el Taller de Formulación de Tesis, que acompaña la elaboración del plan de tesis. El desarrollo de la tesis se inicia en noviembre de 2028.\nPrimera cohorte 2027 Inscripción abierta\nInscripción dic 2026 – abr 2027\nNivelación abr 2027\nPrimer año may – dic 2027\nSegundo año feb – oct 2028\nTesis desde nov 2028\nVer el cronograma de la primera cohorte\nRecorrido de la cursada Primera cohorte 2027\nRecorrido de la cursada de la primera cohorte, en trámite: horas y semanas de cada curso y avance acumulado del plan de 776 horas.\nTécnicas de Análisis para Ciencia de Datos - Horas: 64; Semanas: 6; Avance acumulado: 8,2 %; a cargo de: FCyT, UADER.",
+   "id": "S22"
+  },
+  {
+   "titulo": "Modalidad de cursada (2)",
+   "url": "/maestria-ciencia-datos/",
+   "ancla": "modalidad",
+   "tipo": "texto",
+   "texto": "Fundamentos de Ciencia de Datos - Horas: 64; Semanas: 6; Avance acumulado: 16,5 %; a cargo de: UNLu.\nAprendizaje Automático - Horas: 96; Semanas: 8; Avance acumulado: 28,9 %; a cargo de: UNLu.\nVisualización de Información - Horas: 64; Semanas: 6; Avance acumulado: 37,1 %; a cargo de: FCyT, UADER.\nOptativa I - Horas: 48; Semanas: 5; Avance acumulado: 43,3 %.\nCiencia de Datos Aplicada I - Horas: 64; Semanas: 6; Avance acumulado: 51,5 %; a cargo de: UNLu.\nCiencia de Datos Aplicada II - Horas: 64; Semanas: 6; Avance acumulado: 59,8 %; a cargo de: UNLu.\nAspectos Legales y Éticos del Uso de la Información - Horas: 32; Semanas: 4; Avance acumulado: 63,9 %; a cargo de: UNLu.\nOptativa II - Horas: 48; Semanas: 5; Avance acumulado: 70,1 %.\nTaller de Formulación de Tesis - Horas: 32; Semanas: 4; Avance acumulado: 74,2 %; a cargo de: UNLu.\nTesis - Horas: 200; Semanas: —; Avance acumulado: 100 %.\nHoras según el plan de estudios (Res. HCS 789/23). Orden y semanas según el cronograma de la primera cohorte, en trámite: cursos de a uno, con una semana libre entre cursos; no se muestran los recesos.",
+   "id": "S23"
+  },
+  {
+   "titulo": "Salida académica y profesional",
+   "url": "/maestria-ciencia-datos/",
+   "ancla": "salida-profesional",
+   "tipo": "texto",
+   "texto": "Dónde se desempeñan quienes egresan: organismos públicos, empresas y centros de investigación\nCiencia de datos\nDiseño y puesta en producción de modelos de aprendizaje automático en organizaciones públicas y privadas.\nAnálisis e inteligencia de negocios\nExtracción, limpieza y análisis de datos para apoyar decisiones estratégicas.\nInvestigación\nContinuidad en un doctorado o en grupos de investigación de la UNLu, la UADER y el CONICET.\nSector público\nAplicación de ciencia de datos en organismos del Estado nacional, provincial y municipal.\nIngeniería de datos\nDiseño de flujos de datos, gestión de grandes volúmenes e infraestructura para análisis y modelado.\nAuditoría y ética de datos\nAspectos legales, éticos y de gobernanza del uso de información en grandes organizaciones.\nEl título es además antecedente para doctorados en informática, estadística y áreas afines.",
+   "id": "S24"
+  },
+  {
+   "titulo": "Plan de estudios: Técnicas de Análisis para Ciencia de Datos",
+   "url": "/maestria-ciencia-datos/plan-de-estudios/",
+   "ancla": "collapse1",
+   "tipo": "texto",
+   "texto": "Técnicas de Análisis para Ciencia de Datos\nAnálisis exploratorio de datos y sus etapas. Revisión de modelos de probabilidad. Test de hipótesis e intervalos de confianza. Regresión: métodos lineales. Estimación puntual, máxima verosimilitud y optimización básica: ajuste de modelos estadísticos genéricos. Reducción de dimensionalidad: Análisis en componentes principales y análisis factorial de correspondencias y exploratorio. Explicación de la variabilidad.\nCarga horaria: 64 h · Institución: FCyT – UADER",
+   "id": "S25"
+  },
+  {
+   "titulo": "Plan de estudios: Fundamentos de Ciencia de Datos",
+   "url": "/maestria-ciencia-datos/plan-de-estudios/",
+   "ancla": "collapse2",
+   "tipo": "texto",
+   "texto": "Fundamentos de Ciencia de Datos\nNociones básicas de ciencia de datos. Metodologías relacionadas con la generación de conocimiento a partir de datos. Conceptualización del problema y los objetivos de descubrimiento de conocimiento. Selección de técnicas de aprendizaje adecuadas. Adquisición (crawling, scraping, consultas). Preprocesamiento (limpieza, integración). Transformación (normalización, discretización, binning). Interpretación de las relaciones en el conjunto de datos resultante. Datos Faltantes.\nCarga horaria: 64 h · Institución: UNLu",
+   "id": "S26"
+  },
+  {
+   "titulo": "Plan de estudios: Aprendizaje Automático",
+   "url": "/maestria-ciencia-datos/plan-de-estudios/",
+   "ancla": "collapse3",
+   "tipo": "texto",
+   "texto": "Aprendizaje Automático\nParadigmas de aprendizaje automático. Diseño de sistemas de aprendizaje. Aprendizaje Estadístico. Regresión lineal. Clasificación. Regresión logística. Cross-validation. Regularización. Métricas de performance y error. Árboles de decisión. División en entrenamiento y prueba. Métodos de combinación de modelos: Votación, Bagging y Boosting. Support Vector Machines. Aprendizaje no supervisado. Clustering jerárquico y por densidad. K-means, DBSCAN. Conceptos básicos de Redes Neuronales. Métodos para evaluar la incertidumbre. Análisis Discriminante Lineal.\nCarga horaria: 96 h · Institución: UNLu",
+   "id": "S27"
+  },
+  {
+   "titulo": "Plan de estudios: Visualización de Información",
+   "url": "/maestria-ciencia-datos/plan-de-estudios/",
+   "ancla": "collapse4",
+   "tipo": "texto",
+   "texto": "Visualización de Información\nEl proceso de visualización de datos: Objetivos y dinámica. Formulación de preguntas a responder con los datos. Representaciones de datos altamente dimensionales, temporales y geoespaciales. Transformación de datos. Marcas y canales: expresividad y efectividad. Análisis visual de grandes volúmenes de datos. Evaluación de la visualización: expresividad y efectividad.\nCarga horaria: 64 h · Institución: FCyT – UADER",
+   "id": "S28"
+  },
+  {
+   "titulo": "Plan de estudios: Ciencia de Datos Aplicada I",
+   "url": "/maestria-ciencia-datos/plan-de-estudios/",
+   "ancla": "collapse5",
+   "tipo": "texto",
+   "texto": "Ciencia de Datos Aplicada I\nProcesamiento y análisis de flujos de datos. Algoritmos de aprendizaje para modelado de flujos. Casos de aplicación. Técnicas de manejo de datos no estructurados (imágenes, texto). Representaciones de datos textuales en espacios multidimensionales (matrices, embeddings). Introducción a la estadística geoespacial.\nCarga horaria: 64 h · Institución: UNLu",
+   "id": "S29"
+  },
+  {
+   "titulo": "Plan de estudios: Ciencia de Datos Aplicada II",
+   "url": "/maestria-ciencia-datos/plan-de-estudios/",
+   "ancla": "collapse6",
+   "tipo": "texto",
+   "texto": "Ciencia de Datos Aplicada II\nDiseño de proyectos con un enfoque basado en datos (data-driven, data-informed). Análisis de objetivos, datos y modelos. Criterios para selección de herramientas. Conceptos sobre la generación de productos basados en datos.\nCarga horaria: 64 h · Institución: UNLu",
+   "id": "S30"
+  },
+  {
+   "titulo": "Plan de estudios: Aspectos Legales y Éticos del Uso de la Información",
+   "url": "/maestria-ciencia-datos/plan-de-estudios/",
+   "ancla": "collapse7",
+   "tipo": "texto",
+   "texto": "Aspectos Legales y Éticos del Uso de la Información\nConceptualización de datos personales. Legislación sobre la obtención, almacenamiento, distribución y explotación de datos personales. Cuestiones de propiedad de los datos y privacidad de los usuarios. Casos paradigmáticos. Aspectos éticos asociados a todo el proceso de manejo de datos.\nCarga horaria: 32 h · Institución: UNLu",
+   "id": "S31"
+  },
+  {
+   "titulo": "Plan de estudios: Taller de Formulación de Tesis",
+   "url": "/maestria-ciencia-datos/plan-de-estudios/",
+   "ancla": "collapse8",
+   "tipo": "texto",
+   "texto": "Taller de Formulación de Tesis\nEl curso brinda conocimientos y apoyo para la formulación del proyecto personal de tesis profesional. Durante su desarrollo, las/los estudiantes deberán atender los criterios y pautas metodológicas en relación a: definición del problema, objetivo de la investigación, marco teórico, estrategia metodológica, descripción y sistematización de las fuentes de información, análisis de los resultados y elaboración de conclusiones.\nCarga horaria: 32 h · Institución: UNLu",
+   "id": "S32"
+  },
+  {
+   "titulo": "Plan de estudios: Cursos optativos I y II",
+   "url": "/maestria-ciencia-datos/plan-de-estudios/",
+   "ancla": "collapse9",
+   "tipo": "texto",
+   "texto": "Cursos optativos I y II\nLos cursos optativos podrán ir ofertándose a propuesta del Comité Académico de la Carrera en función de temáticas de interés. A su vez, se señalan una serie de cursos pre-existentes en ambas Universidades que podrían ofrecerse en el Marco de la Maestría en Ciencia de Datos.\nIntroducción general a la bioinformática\nAnálisis y preprocesamiento de datos biológicos\nProcesamiento masivo de datos\nHerramientas para la creación de empresas innovadoras\nMétodos de análisis de secuencias\nAnálisis exploratorio de datos\nOptimización combinatoria e investigación operativa\nBioestadística espacial\nAgrupamiento y clasificación de datos textuales\nDespliegue automatizado y procesamiento cloud\nProcesamiento y análisis digital de imágenes satelitales\nSistemas de información geográfica\nAplicaciones teóricas y prácticas de la teledetección ambiental\nGeneración de series temporales y su aplicación en estudios a macroescala\nAnálisis espacial: técnicas cuantitativas aplicadas\nInfraestructura de datos espaciales y mapas interactivos en línea\nGeoestadística\nIntroducción a la econometría\nDiseño y análisis de experimentos\nGestión de datos para modelados de distribución de especies en escenarios de cambio climático\nLa oferta de cursos optativos se renueva según los temas de mayor interés.\nCarga horaria: 48 h cada uno",
+   "id": "S33"
+  },
+  {
+   "titulo": "Plan de estudios: Cursos de nivelación",
+   "url": "/maestria-ciencia-datos/plan-de-estudios/",
+   "ancla": "collapse10",
+   "tipo": "texto",
+   "texto": "Cursos de nivelación\nBases de Datos, Estadística y Probabilidad e Introducción a la Programación. Son autoasistidos, con clases de consulta virtuales, y se cursan en abril, antes del primer curso del plan. El Comité Académico asigna a cada admitido los que correspondan según sus antecedentes; su aprobación es condición para iniciar la cursada.\nEstadística y Probabilidad (48 h). Estadística: estadística descriptiva, estadística frecuentista, correlación, análisis de normalidad, estadística bayesiana, test de hipótesis, regresión lineal simple. Probabilidad: teoría de probabilidad, probabilidad condicional, variables aleatorias y continuas. Distribuciones principales. Esperanza matemática. Teoremas del límite, cadenas de Markov.\nIntroducción a la Programación (48 h). Fundamentos de programación. Resolución de problemas y algoritmos en lenguaje de alto nivel. Estructuras de control: secuencial, alternativa e iterativa. Funciones. Estructuras de datos fundamentales. Algoritmos elementales: ordenamiento y búsqueda. Manejo de archivos secuenciales.\nBases de Datos (32 h). Tipos y fuentes de datos. El concepto de base de datos. Modelo Entidad/Relación. Modelo relacional. Lenguaje de consulta SQL. Conceptos sobre bases de datos no relacionales.\nCarga horaria: 128 h en total · Institución: UNLu",
+   "id": "S34"
+  },
+  {
+   "titulo": "Plan de estudios",
+   "url": "/maestria-ciencia-datos/plan-de-estudios/",
+   "ancla": "",
+   "tipo": "texto",
+   "texto": "La carrera de un vistazo\nLa Maestría en Ciencia de Datos es una carrera de posgrado de la Universidad Nacional de Luján y la Facultad de Ciencia y Tecnología de la UADER. Dura 2 años, en régimen semestral, y su cursada es sincrónica, en forma remota o en el aula. Comprende 8 cursos obligatorios, 2 optativos y la tesis, con un total de 776 horas. Los cursos se dictan de a uno, en bloques de seis semanas, que son ocho en Aprendizaje Automático, cinco en las optativas y cuatro en los cursos de 32 horas. Cada semana hay dos encuentros de 18 a 21 h, que cubren el 60% de la carga horaria.\nContenidos mínimos según el Anexo III de la Resolución HCS 789/23 de la Universidad Nacional de Luján.\nEstructura del plan\nEl plan articula fundamentos y aplicación en cuatro áreas: análisis de datos, aprendizaje automático, visualización de información y aspectos legales y éticos del uso de la información. Se completa con 2 cursos optativos y la tesis, hasta sumar las 776 horas que conducen al título de Magíster en Ciencia de Datos.",
+   "id": "S35"
+  },
+  {
+   "titulo": "Plan de estudios: Cronograma de la primera cohorte",
+   "url": "/maestria-ciencia-datos/plan-de-estudios/",
+   "ancla": "cronograma",
+   "tipo": "texto",
+   "texto": "Estado: en trámite.\nLos cursos se dictan de forma consecutiva, uno a la vez, con dos encuentros semanales sincrónicos de 18 a 21 h y una semana libre entre cursos.\nFechas sujetas a la aprobación de la apertura de cohorte y al calendario académico de cada año.\nPrimera cohorte 2027 Inscripción abierta\nInscripción dic 2026 – abr 2027\nNivelación abr 2027\nPrimer año may – dic 2027\nSegundo año feb – oct 2028\nTesis desde nov 2028\nEtapas de la primera cohorte\nInscripción de diciembre de 2026 a abril de 2027 · Cursada de mayo de 2027 a octubre de 2028 · Tesis desde noviembre de 2028\nInscripción - Período: Diciembre de 2026 a abril de 2027; Detalle: Admisión continua a cargo del Comité Académico.\nCursos de nivelación - Período: Abril de 2027; Detalle: Autoasistidos, con consultas virtuales, para quienes los tengan asignados.\nPrimer año: cursos 1 a 4 - Período: Mayo a diciembre de 2027; Detalle: Técnicas de Análisis, Fundamentos, Aprendizaje Automático y Visualización, con receso invernal en julio y jornada de integración en diciembre.\nSegundo año: cursos 5 a 10 - Período: Febrero a octubre de 2028; Detalle: Optativa I, Ciencia de Datos Aplicada I y II, Aspectos Legales y Éticos, Optativa II y Taller de Formulación de Tesis.\nTesis - Período: Desde noviembre de 2028; Detalle: 200 h; plazo de defensa de 36 meses desde el fin de la cursada.",
+   "id": "S36"
+  },
+  {
+   "titulo": "Aranceles: Estructura de aranceles",
+   "url": "/maestria-ciencia-datos/aranceles/",
+   "ancla": "informacionAran",
+   "tipo": "texto",
+   "texto": "Estado: en trámite.\nLos importes corresponden a la primera cohorte (2027), se expresan en pesos a octubre de 2026 y se encuentran en trámite de aprobación. La cuota se revisa de forma semestral conforme a la variación del Índice de Precios al Consumidor (INDEC).\nCuota mensual\nArancel general\n$400.000\npor mes\nGraduados UNLu\n$300.000\npor mes\nBeca del 25%\nDocentes y nodocentes UNLu\n$200.000\npor mes\nBeca del 50%\n16 cuotas en los meses con cursada, del 1 al 10 de cada mes. Las becas son automáticas.",
+   "id": "S37"
+  },
+  {
+   "titulo": "Aranceles: Cuotas y total del programa",
+   "url": "/maestria-ciencia-datos/aranceles/",
+   "ancla": "informacionAran",
+   "tipo": "texto",
+   "texto": "Cuota mensual (× 16) Meses con cursada: mayo a noviembre de 2027 y febrero a octubre de 2028, del 1 al 10 de cada mes - General: $400.000; Graduados UNLu 25%: $300.000; Docentes y nodocentes UNLu 50%: $200.000.\nTotal del programa 16 cuotas, matrícula y derecho de defensa de tesis - General: $7.200.000; Graduados UNLu 25%: $5.400.000; Docentes y nodocentes UNLu 50%: $3.600.000.\nLa matrícula de inscripción equivale a una cuota y se abona al inscribirse. No es reembolsable, salvo que la cohorte no abra, y confirma el cupo.\nEl derecho de defensa de tesis equivale a una cuota y se abona al solicitar la defensa, actualizado con el mismo criterio que la cuota.\nQuienes deban cursar uno o más cursos de nivelación abonan un único derecho de nivelación de una cuota en abril de 2027, que no está incluido en el total.\nLas becas se aplican también a estos conceptos.",
+   "id": "S38"
+  },
+  {
+   "titulo": "Aranceles: Cursos individuales",
+   "url": "/maestria-ciencia-datos/aranceles/",
+   "ancla": "informacionAran",
+   "tipo": "texto",
+   "texto": "Los cursos de la Maestría también pueden cursarse de manera individual, sin inscripción al programa completo, por profesionales que los requieran en el marco de planes doctorales o maestrías semi-estructuradas que los reconozcan como créditos académicos.\nPara estos cursantes externos a la carrera, el arancel equivale a 1,5 cuotas mensuales por curso ($600.000), abonadas al inicio del dictado. Las becas aplican en los mismos términos: 50% para docentes y nodocentes y 25% para graduados de la UNLu.\nFacturación\nLa factura se solicita por correo electrónico a arancelesposgrado@unlu.edu.ar con los siguientes datos:\nNombre y apellido\nCUIT / CUIL\nCondición IVA\nDirección\nLa factura se emite una vez registrado el pago. La de la matrícula se solicita sola, con los datos que se cargan al subir el comprobante desde el enlace personal.",
+   "id": "S39"
+  },
+  {
+   "titulo": "Aranceles: Cómo pagar",
+   "url": "/maestria-ciencia-datos/aranceles/",
+   "ancla": "pagos",
+   "tipo": "texto",
+   "texto": "Cuota: del 1 al 10 de cada mes Ver resolución\nEl pago se realiza por transferencia bancaria a la cuenta de la Universidad, con los datos que figuran a continuación.\nDatos para transferencia\nUNIVERSIDAD NACIONAL DE LUJÁN\nCTA CTE 3227770/64 – Banco Nación Sucursal N.º 2300\nCUIT 30-58676240-7\nCBU 0110032720003227770644\nImportante: el comprobante de la matrícula se sube desde el enlace personal que llega con la admisión, y desde ahí se envía a Aranceles de Posgrado con los datos para la factura. Los comprobantes de las cuotas se envían a arancelesposgrado@unlu.edu.ar, con copia a licdia@unlu.edu.ar, indicando nombre, apellido, N.º de documento y carrera/curso.",
+   "id": "S40"
+  },
+  {
+   "titulo": "Aranceles: Consultas y preinscripción",
+   "url": "/maestria-ciencia-datos/aranceles/",
+   "ancla": "",
+   "tipo": "texto",
+   "texto": "Las consultas se reciben a través del formulario de la página principal.",
+   "id": "S41"
+  },
+  {
+   "titulo": "Requisitos",
+   "url": "/maestria-ciencia-datos/requisitos/",
+   "ancla": "",
+   "tipo": "texto",
+   "texto": "Datos de la carrera\nTítulo\nMagíster en Ciencia de Datos\nCursada\nSincrónica\nDuración\n2 años, régimen semestral\nCarga horaria\n776 h\nReconocimiento Oficial y Validez Nacional\nDisposición SSPU N° 490/25 · Acreditada por CONEAU (Acta 621, 25/11/2024) · Res. HCS UNLu N° 789/23 · Res. CS UADER N° 1487/23. Carrera interinstitucional entre la Universidad Nacional de Luján (UNLu) y la Facultad de Ciencia y Tecnología – UADER.\nRequisitos de ingreso\nRequisito principal\nPoseer título de grado universitario. El Comité Académico evalúa los antecedentes de cada aspirante con admisión continua durante el período de inscripción.\nTítulo de grado universitario\nEs requisito contar con título de grado universitario. Las orientaciones afines (sistemas e informática, estadística, ingeniería, ciencias económicas, ciencias exactas) facilitan el ingreso. La pertinencia del título es evaluada por el Comité Académico.\nEvaluación del Comité Académico Admisión\nEl Comité Académico evalúa los antecedentes a medida que se reciben las inscripciones (admisión continua) y asigna, cuando corresponde, uno o más cursos de nivelación: Bases de Datos, Estadística y Probabilidad y Programación. Su aprobación es condición para iniciar la cursada.\nCupo por cohorte\nCupo limitado: 40 vacantes por cohorte\nLa admisión es continua y la matrícula confirma la vacante.\nPrimera cohorte 2027 Inscripción abierta Cupos limitados · 40 vacantes",
+   "id": "S42"
+  },
+  {
+   "titulo": "Requisitos (2)",
+   "url": "/maestria-ciencia-datos/requisitos/",
+   "ancla": "",
+   "tipo": "texto",
+   "texto": "Inscripción de diciembre de 2026 a abril de 2027, con admisión continua. Cursos de nivelación en abril y cursada desde mayo de 2027. Ver el cronograma.\nConsultas sobre el perfil o la documentación\nLa Comisión Académica revisa la documentación cada semana y el resultado se comunica por correo los viernes. Las consultas sobre el perfil de cada aspirante se reciben por WhatsApp.",
+   "id": "S43"
+  },
+  {
+   "titulo": "Destinatarios: Perfiles de ingreso",
+   "url": "/maestria-ciencia-datos/destinatarios/",
+   "ancla": "",
+   "tipo": "texto",
+   "texto": "La Maestría está dirigida a graduados universitarios que trabajan con datos, o necesitan hacerlo, y buscan formación de posgrado en análisis de datos, aprendizaje automático, visualización de información y aspectos legales y éticos del uso de la información. Los perfiles más frecuentes son estos:\nProfesionales de sistemas e informática\nDesarrolladores, analistas y profesionales de TI que requieren incorporar ciencia de datos, aprendizaje automático y visualización a su práctica profesional.\nEstadística y ciencias exactas\nGraduados en estadística, matemática y ciencias exactas que buscan profundizar en métodos de análisis y modelado de datos a escala.\nIngeniería y áreas afines\nIngenieros y profesionales de disciplinas técnicas que necesitan interpretar datos para la toma de decisiones en entornos organizacionales complejos.\nCiencias económicas\nProfesionales de ciencias económicas y de la gestión que requieren ciencia de datos para el análisis del negocio y la generación de valor a partir de la información.\nCursos individuales como créditos académicos: también está abierta a quienes cursan planes doctorales o maestrías semi-estructuradas que reconozcan estos cursos como créditos académicos. Los cursos pueden tomarse de manera individual, sin inscripción al programa completo.\nBecas automáticas en todos los aranceles: 50% para docentes y nodocentes de la UNLu y 25% para graduados de la UNLu.\nLas formaciones afines facilitan el ingreso. El Comité Académico evalúa los antecedentes de cada aspirante.\nPrimera cohorte 2027\nLa inscripción está prevista desde diciembre de 2026. Quienes completen la solicitud de información reciben el aviso de apertura y los pasos del proceso de admisión. Solicitar información",
+   "id": "S44"
+  },
+  {
+   "titulo": "Enfoque",
+   "url": "/maestria-ciencia-datos/enfoque/",
+   "ancla": "",
+   "tipo": "texto",
+   "texto": "La Maestría en Ciencia de Datos es una propuesta de posgrado interinstitucional entre la Universidad Nacional de Luján (UNLu) y la Facultad de Ciencia y Tecnología de la Universidad Autónoma de Entre Ríos (FCyT – UADER). Cada curso parte de los fundamentos y los lleva a problemas con datos reales de organizaciones públicas y privadas.\nLa formación se organiza en torno a cuatro ejes de trabajo que estructuran cada curso de la Maestría:\nAnálisis de datos\nMétodos para procesar e interpretar datos en organizaciones.\nAprendizaje automático\nModelos de aprendizaje automático aplicados a problemas del sector productivo y del Estado.\nVisualización de información\nComunicación efectiva de resultados mediante representaciones visuales claras y rigurosas.\nAspectos legales y éticos\nMarco normativo y ético del uso responsable de la información y los datos.\nLa cursada es sincrónica, con dos encuentros semanales de tres horas, desde las 18 h, que pueden seguirse en forma remota o en el aula, en bloques de seis semanas por curso, lo que concentra cada tema en un mes y medio sin generar una carga excesiva para los cursantes. Los encuentros cubren el 60% de la carga horaria.",
+   "id": "S45"
+  },
+  {
+   "titulo": "Por qué elegirnos: Preguntas frecuentes: ¿Qué respaldo tiene el título?",
+   "url": "/maestria-ciencia-datos/por-que-elegirnos/",
+   "ancla": "fort1",
+   "tipo": "texto",
+   "texto": "¿Qué respaldo tiene el título?\nEs una maestría de gestión estatal, dictada en forma conjunta por dos universidades nacionales. El título de Magíster en Ciencia de Datos cuenta con acreditación CONEAU (Acta 621, 25/11/2024) y Reconocimiento Oficial y Validez Nacional mediante la Disposición SSPU N° 490/25.",
+   "id": "S46"
+  },
+  {
+   "titulo": "Por qué elegirnos: Preguntas frecuentes: ¿Para qué perfil profesional está pensada?",
+   "url": "/maestria-ciencia-datos/por-que-elegirnos/",
+   "ancla": "fort2",
+   "tipo": "texto",
+   "texto": "¿Para qué perfil profesional está pensada?\nLa Maestría se dirige a profesionales con título de grado universitario interesados en formarse en ciencia de datos con fundamentos y trabajo aplicado.\nResulta especialmente adecuada para perfiles provenientes de sistemas e informática, estadística, ingeniería, ciencias económicas y administrativas, ciencias exactas y naturales, así como para investigadores y docentes que buscan incorporar herramientas avanzadas de análisis y modelado de datos a su práctica. El Comité Académico evalúa los requisitos de ingreso durante el período de admisión.",
+   "id": "S47"
+  },
+  {
+   "titulo": "Por qué elegirnos: Preguntas frecuentes: ¿Cómo se cursa?",
+   "url": "/maestria-ciencia-datos/por-que-elegirnos/",
+   "ancla": "fort3",
+   "tipo": "texto",
+   "texto": "¿Cómo se cursa?\nLa cursada es sincrónica, con régimen semestral y una duración total de dos años. Comprende 8 cursos obligatorios, 2 optativos y la tesis, con un total de 776 horas.\nLos cursos se dictan de forma consecutiva, en bloques de seis semanas, con dos encuentros semanales sincrónicos de 18 a 21 h, que pueden seguirse en forma remota o en el aula y cubren el 60% de la carga horaria. La evaluación es continua y combina trabajos prácticos, proyectos integradores por curso y la elaboración progresiva del plan de tesis.",
+   "id": "S48"
+  },
+  {
+   "titulo": "Por qué elegirnos: Preguntas frecuentes: ¿Cuándo abre la primera cohorte?",
+   "url": "/maestria-ciencia-datos/por-que-elegirnos/",
+   "ancla": "fort4",
+   "tipo": "texto",
+   "texto": "¿Cuándo abre la primera cohorte?\nLa inscripción a la primera cohorte 2027 está abierta Inscripción abierta: de diciembre de 2026 a abril de 2027, con admisión continua y cupos limitados a 40 vacantes. La cursada va de mayo de 2027 a octubre de 2028.\nVer el cronograma de la primera cohorte.",
+   "id": "S49"
+  },
+  {
+   "titulo": "Por qué elegirnos: Preguntas frecuentes: ¿Qué pasa con la tesis?",
+   "url": "/maestria-ciencia-datos/por-que-elegirnos/",
+   "ancla": "fort5",
+   "tipo": "texto",
+   "texto": "¿Qué pasa con la tesis?\nLa elaboración de la tesis se acompaña institucionalmente desde el plan de estudios. Al cierre de la cursada se dicta el Taller de Formulación de Tesis (32 h), que provee el marco metodológico para definir el problema, el estado del arte y el diseño de la investigación.\nLa defensa de la tesis se realiza al final del recorrido formativo, ante un jurado evaluador conformado según la normativa vigente de los posgrados de la UNLu y UADER. La aprobación de la defensa habilita la emisión del título de Magíster en Ciencia de Datos.",
+   "id": "S50"
+  },
+  {
+   "titulo": "Por qué elegirnos: Aspectos distintivos",
+   "url": "/maestria-ciencia-datos/por-que-elegirnos/",
+   "ancla": "informacionFort",
+   "tipo": "texto",
+   "texto": "La Maestría en Ciencia de Datos forma profesionales capaces de diseñar, implementar e interpretar soluciones basadas en datos, con criterio ético y legal sobre el uso de la información.\nEs una carrera con doble respaldo institucional, la Universidad Nacional de Luján (UNLu) y la Facultad de Ciencia y Tecnología de la Universidad Autónoma de Entre Ríos (FCyT–UADER). Cuenta con acreditación favorable de CONEAU (Acta 621, 25/11/2024) y Reconocimiento Oficial y Validez Nacional del título mediante la Disposición SSPU N° 490/25.\nSu equipo docente combina trayectoria académica e investigación aplicada en estadística, aprendizaje automático, visualización de información y aspectos legales y éticos del uso de la información. La cursada es sincrónica, con régimen semestral y una duración de dos años, articulada con un Taller de Formulación de Tesis y la defensa del trabajo final.\nTítulo oficial\nValidez nacional\nDisposición SSPU N° 490/25\nAcreditación\nCONEAU\nDictamen favorable, Acta 621 del 25/11/2024\nDuración\n2 años · 776 h\n8 cursos obligatorios, 2 optativos y tesis",
+   "id": "S51"
+  },
+  {
+   "titulo": "Por qué elegirnos: Características principales",
+   "url": "/maestria-ciencia-datos/por-que-elegirnos/",
+   "ancla": "informacionFort",
+   "tipo": "texto",
+   "texto": "Título oficial con validez nacional\nMagíster en Ciencia de Datos con Reconocimiento Oficial otorgado por la Disposición SSPU N° 490/25.\nAcreditación CONEAU favorable\nAcreditada mediante Acta CONEAU 621 del 25 de noviembre de 2024, con evaluación integral del plan, el plantel y la propuesta institucional.\nPropuesta interinstitucional\nRespaldo académico de la UNLu y la FCyT–UADER, con docentes e investigadores de ambas instituciones.\nEquipo docente con trayectoria en investigación y en la industria\nDoctores y magísteres con trayectoria en estadística, aprendizaje automático, ingeniería de datos y áreas afines.\nCursada sincrónica y remota\nEncuentros en vivo dos veces por semana, de 18 a 21 h, que pueden seguirse en forma remota o en el aula, sin necesidad de viajar.\nVínculo con la investigación\nLa maestría se articula con el LICDIA, laboratorio de la UNLu con proyectos en curso en aprendizaje automático, procesamiento del lenguaje natural y cómputo de alto desempeño.",
+   "id": "S52"
+  },
+  {
+   "titulo": "Por qué elegirnos: Acreditación y respaldo normativo",
+   "url": "/maestria-ciencia-datos/por-que-elegirnos/",
+   "ancla": "normativa-heading",
+   "tipo": "texto",
+   "texto": "La Maestría cuenta con todos los avales institucionales y regulatorios que la habilitan como posgrado de gestión pública con validez nacional.\nResolución HCS UNLu - Número / Fecha: 789/23; Alcance: Aprobación del plan de estudios 80.01 y su reglamento..\nResolución CS UADER - Número / Fecha: 1487/23; Alcance: Aprobación institucional por parte de UADER..\nDictamen CONEAU - Número / Fecha: Acta 621, 25/11/2024; Alcance: Acreditación favorable de la carrera..\nDisposición SSPU - Número / Fecha: N° 490/25; Alcance: Reconocimiento Oficial y Validez Nacional del título de Magíster en Ciencia de Datos..\nPropuesta académica conjunta de la Universidad Nacional de Luján (UNLu) y la Facultad de Ciencia y Tecnología de la Universidad Autónoma de Entre Ríos (FCyT–UADER), bajo el marco normativo y los procesos de acreditación detallados en esta página.",
+   "id": "S53"
+  },
+  {
+   "titulo": "Inscripción",
+   "url": "/maestria-ciencia-datos/inscripcion-maestria-ciencia-datos/",
+   "ancla": "",
+   "tipo": "texto",
+   "texto": "Registro a la primera cohorte 2027 de la Maestría en Ciencia de Datos Inscripción abierta Cupos limitados - 40 vacantes\n1\nVerificar el requisito de ingreso\nEl ingreso a la Maestría requiere contar con título de grado universitario. La Comisión Académica evalúa los antecedentes de cada aspirante.\n2\nReunir la documentación digital\nFotografía tipo 4x4, reciente y con fondo claro.\nCurrículum vitae en PDF o DOCX.\nTítulo de grado, o la constancia si está en trámite.\nDNI de frente y dorso, o pasaporte.\nSi se tiene, el certificado analítico. No hace falta presentar originales ni copias legalizadas.\n3\nCompletar la inscripción en línea\nLos datos y la documentación se cargan en el formulario de esta página. Al enviarlo llega un correo con el número de inscripción y un enlace personal para seguir el trámite.\n4\nEvaluación semanal\nLa Comisión Académica evalúa las inscripciones de cada semana y el resultado se comunica por correo los viernes. Si falta algún documento, se pide por el mismo enlace personal.\n5\nPago de la matrícula",
+   "id": "S54"
+  },
+  {
+   "titulo": "Inscripción (2)",
+   "url": "/maestria-ciencia-datos/inscripcion-maestria-ciencia-datos/",
+   "ancla": "",
+   "tipo": "texto",
+   "texto": "Con la admisión llegan los datos de la cuenta de la Universidad y el importe de la matrícula, que equivale a una cuota. Los graduados de la UNLu tienen una beca del 25 % y los docentes y nodocentes, del 50 % (ver aranceles). El comprobante se sube desde el enlace personal.\n6\nConfirmación de la vacante\nLa vacante queda confirmada cuando se acredita el pago de la matrícula, por orden de acreditación, hasta completar las 40 vacantes de la cohorte.\nCronograma: inscripción de diciembre de 2026 a abril de 2027, con evaluación semanal. Cursos de nivelación en abril y cursada desde mayo de 2027. Ver el cronograma de la primera cohorte.\nInscripción abierta Cupos limitados - 40 vacantes",
+   "id": "S55"
+  },
+  {
+   "titulo": "Inscripción: Formulario de inscripción",
+   "url": "/maestria-ciencia-datos/inscripcion-maestria-ciencia-datos/",
+   "ancla": "inscripcion",
+   "tipo": "texto",
+   "texto": "Primera cohorte 2027. Completarlo lleva unos diez minutos: conviene tener a mano la documentación en PDF o en fotos legibles.\n¿Ya te inscribiste? Consultá tu inscripción",
+   "id": "S56"
+  }
+ ],
+ "videos": []
+}

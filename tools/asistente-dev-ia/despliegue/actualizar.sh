@@ -10,7 +10,7 @@ RAIZ="$(cd "$(dirname "$0")/.." && pwd)"
 # reindexado diario con los del repo.
 rsync -rlt \
     --exclude .venv --exclude .env --exclude .cache --exclude datos --exclude __pycache__ --exclude .DS_Store \
-    --exclude /indice --exclude /indice-licdia \
+    --exclude /indice --exclude /indice-licdia --exclude /indice-mcd \
     "$RAIZ"/ licdia:/opt/asistente-dev-ia/
 # Reindexa con el código nuevo y reinicia el servicio aunque los índices no cambien
 ssh licdia 'bash /opt/asistente-dev-ia/despliegue/reindexar.sh --reiniciar'

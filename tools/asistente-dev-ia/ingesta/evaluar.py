@@ -2,7 +2,7 @@
 recibe el modelo, con la lógica del backend importada de backend/recuperacion.py (casi duplicados y cupos por parte
 en preguntas compuestas).
 
-Uso: .venv/bin/python ingesta/evaluar.py [carpeta]   (indice, por defecto; indice-licdia usa ingesta/licdia/pruebas.json)
+Uso: .venv/bin/python ingesta/evaluar.py [carpeta]   (indice, por defecto; indice-<sitio> usa ingesta/<sitio>/pruebas.json)
 """
 
 import json
@@ -52,8 +52,9 @@ PRUEBAS = [
 def main():
     indice = RAIZ / (sys.argv[1] if len(sys.argv) > 1 else "indice")
     pruebas = PRUEBAS
-    if indice.name == "indice-licdia":
-        pruebas = json.loads((RAIZ / "ingesta" / "licdia" / "pruebas.json").read_text(encoding="utf-8"))["pruebas"]
+    if indice.name.startswith("indice-"):   # indice-licdia → ingesta/licdia/pruebas.json, indice-mcd → ingesta/mcd/
+        f = RAIZ / "ingesta" / indice.name.removeprefix("indice-") / "pruebas.json"
+        pruebas = json.loads(f.read_text(encoding="utf-8"))["pruebas"]
     S = json.loads((indice / "secciones.json").read_text(encoding="utf-8"))["secciones"]
     E = np.load(indice / "embeddings.npy")
     conf = json.loads((indice / "modelo.json").read_text(encoding="utf-8"))

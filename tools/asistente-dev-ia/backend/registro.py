@@ -1,7 +1,8 @@
 """Topes de uso y registro anónimo de preguntas, en un SQLite local.
 
-Topes (backend/topes.json): preguntas por día por dirección de origen, y gasto en dólares por día para todo el
-asistente. Al llegar a cualquiera de los dos la pregunta no llega al modelo y la persona ve un mensaje con el contacto;
+Topes (backend/topes.json): preguntas por día por dirección de origen, y gasto en dólares por día. El gasto se cuenta
+para todos los sitios juntos, salvo los que tienen tope propio en usd_por_dia_por_sitio (la maestría): esos cuentan
+aparte y no consumen el de los demás. Al llegar a cualquiera de los dos la pregunta no llega al modelo y la persona ve un mensaje con el contacto;
 el tope global además deja un aviso en el registro del servicio (journalctl) una vez por día.
 
 Registro: cada pregunta queda con la fecha, las secciones recuperadas, si la respuesta derivó al contacto (el indicio
@@ -90,23 +91,32 @@ class Registro:
             sal = fila[0]
         return "ip:" + hashlib.sha256((sal + origen).encode()).hexdigest()[:24]
 
-    def admitir(self, origen: str) -> str | None:
+    @staticmethod
+    def _gasto(sitio: str | None) -> tuple[str, float]:
+        """Fila del contador de gasto y tope en dólares por día: los sitios con tope propio cuentan aparte."""
+        propios = CONF.get("usd_por_dia_por_sitio", {})
+        if sitio in propios:
+            return f"global:{sitio}", float(propios[sitio])
+        return "global", float(CONF["usd_por_dia"])
+
+    def admitir(self, origen: str, sitio: str | None = None) -> str | None:
         """Cuenta la pregunta si está dentro de los topes. Devuelve None, o el tope alcanzado ("persona" o "global")."""
         dia = hoy()
+        fila, tope = self._gasto(sitio)
         with self.cerrojo:
             self._purgar(dia)
             clave = self._clave(dia, origen)
-            g = self.db.execute("SELECT usd, avisado FROM uso WHERE dia = ? AND clave = 'global'", (dia,)).fetchone()
-            if g and g[0] >= CONF["usd_por_dia"]:
+            g = self.db.execute("SELECT usd, avisado FROM uso WHERE dia = ? AND clave = ?", (dia, fila)).fetchone()
+            if g and g[0] >= tope:
                 if not g[1]:
-                    print(f"AVISO: el asistente llegó al tope de gasto diario (USD {g[0]:.2f} de "
-                          f"{CONF['usd_por_dia']}); hasta mañana no responde preguntas.", flush=True)
-                    self.db.execute("UPDATE uso SET avisado = 1 WHERE dia = ? AND clave = 'global'", (dia,))
+                    print(f"AVISO: el asistente ({fila}) llegó al tope de gasto diario (USD {g[0]:.2f} de "
+                          f"{tope}); hasta mañana no responde preguntas.", flush=True)
+                    self.db.execute("UPDATE uso SET avisado = 1 WHERE dia = ? AND clave = ?", (dia, fila))
                 return "global"
             p = self.db.execute("SELECT preguntas FROM uso WHERE dia = ? AND clave = ?", (dia, clave)).fetchone()
             if p and p[0] >= CONF["preguntas_por_persona_por_dia"]:
                 return "persona"
-            for c in (clave, "global"):
+            for c in (clave, fila):
                 self.db.execute("INSERT INTO uso (dia, clave, preguntas) VALUES (?, ?, 1) ON CONFLICT (dia, clave) "
                                 "DO UPDATE SET preguntas = preguntas + 1", (dia, c))
             return None
@@ -128,8 +138,8 @@ class Registro:
                  uso.get("entrada"), uso.get("cache_lectura"), uso.get("cache_escritura"), uso.get("salida"),
                  uso.get("usd"), ms_primer_token, ms_total, clave, sitio))
             if uso.get("usd"):
-                self.db.execute("INSERT INTO uso (dia, clave, usd) VALUES (?, 'global', ?) ON CONFLICT (dia, clave) "
-                                "DO UPDATE SET usd = usd + excluded.usd", (dia, uso["usd"]))
+                self.db.execute("INSERT INTO uso (dia, clave, usd) VALUES (?, ?, ?) ON CONFLICT (dia, clave) "
+                                "DO UPDATE SET usd = usd + excluded.usd", (dia, self._gasto(sitio)[0], uso["usd"]))
 
     def opinar(self, clave: str, voto: int, comentario: str = "") -> bool:
         """Útil (1) o no (-1) y comentario opcional sobre una respuesta de las últimas 24 horas. Se puede cambiar."""

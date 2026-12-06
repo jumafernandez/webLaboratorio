@@ -1,14 +1,18 @@
-# Asistentes del LICDIA: la Diplomatura en IA Generativa (dev-ia) y el laboratorio
+# Asistentes del LICDIA: la Diplomatura en IA Generativa (dev-ia), el laboratorio y la Maestría en Ciencia de Datos
 
 Backend de los asistentes conversacionales de https://licdia.unlu.edu.ar/dev-ia/ (abre por defecto en la portada) y
-de https://licdia.unlu.edu.ar/ (se abre desde la pregunta del encabezado o el ítem "Asistente" del menú). Vive en
-`tools/` del repositorio del sitio, que no se publica; la interfaz de los dos es `js/devia-asistente.js` y
-`css/devia-asistente.css` (el laboratorio la configura con `window.ASISTENTE` en `index.html`).
+de https://licdia.unlu.edu.ar/ (se abre desde la pregunta del encabezado o el ítem "Asistente" del menú), y del panel
+lateral de https://licdia.unlu.edu.ar/maestria-ciencia-datos/. Vive en `tools/` del repositorio del sitio, que no se
+publica. La interfaz inmersiva de los dos primeros es `js/devia-asistente.js` y `css/devia-asistente.css` (el
+laboratorio la configura con `window.ASISTENTE` en `index.html`); la de la maestría es un panel a la derecha que sigue
+abierto mientras se navega (`js/mcd-asistente.js`, que carga `js/mcd-asistente-panel.js` y `css/mcd-asistente.css` al
+abrirlo por primera vez).
 
-Un solo servicio sirve a los dos sitios: cada uno tiene su índice (`indice/` y `indice-licdia/`), su ficha y sus
-reglas, y comparten el modelo de embeddings (cargado una vez), los topes y el registro, que anota de qué sitio vino
-cada pregunta. Las rutas son las de la diplomatura, que nginx ya publica: el laboratorio usa `?sitio=licdia` en el mapa
-y `"sitio": "licdia"` en el pedido.
+Un solo servicio sirve a los tres sitios: cada uno tiene su índice (`indice/`, `indice-licdia/` e `indice-mcd/`), su
+ficha y sus reglas, y comparten el modelo de embeddings (cargado una vez), los topes y el registro, que anota de qué
+sitio vino cada pregunta. La maestría tiene además su propio tope de gasto diario (`usd_por_dia_por_sitio` en
+`backend/topes.json`), que no consume el de los otros dos. Las rutas son las de la diplomatura, que nginx ya publica:
+el laboratorio usa `?sitio=licdia` en el mapa y `"sitio": "licdia"` en el pedido, y la maestría, `mcd`.
 
 Es un RAG chico de punta a punta: el texto del sitio estático se parte en secciones citables, cada sección tiene su
 embedding, y ante cada pregunta se calcula el embedding de la pregunta, se recuperan las 6 secciones más parecidas
@@ -24,6 +28,10 @@ No se guardan conversaciones: solo cada pregunta suelta, anónima (ver "Topes y 
   trabajos, proyectos, desarrollos, cursos, carreras, equipo, «Sumate» y contacto; las publicaciones desde
   `tools/publicaciones`; las entradas de `tools/blog`, con cada póster de las Jornadas como sección; las páginas de
   proyectos, Liminar, LidIA y su instructivo, Normativa, director y maestría) a `indice-licdia/secciones.json`. Su ficha, expansiones y preguntas de prueba están en `ingesta/licdia/`.
+- `ingesta/mcd/extraer.py`: lo mismo para la maestría (cada curso del plan con sus contenidos mínimos, cada pregunta
+  frecuente, las tablas fila por fila con el nombre de cada columna y el resto de cada página partido por títulos; sin
+  la página personal, las de agradecimiento ni los formularios) a `indice-mcd/secciones.json`. Su ficha, expansiones y
+  preguntas de prueba están en `ingesta/mcd/`.
 - `ingesta/indexar.py [carpeta]`: embeddings de las secciones (`intfloat/multilingual-e5-base`), `modelo.json` y la
   proyección 3D por PCA que dibuja la interfaz.
 - `backend/app.py`: FastAPI con `/dev-ia/api/mapa` y `/dev-ia/api/chat`. Llama a Claude con el SDK oficial de
@@ -100,12 +108,20 @@ Para el laboratorio (también cuando hay una entrada nueva en el blog o una publ
 .venv/bin/python ingesta/evaluar.py indice-licdia
 ```
 
+Para la maestría:
+
+```
+.venv/bin/python ingesta/mcd/extraer.py ../..
+.venv/bin/python ingesta/indexar.py indice-mcd
+.venv/bin/python ingesta/evaluar.py indice-mcd
+```
+
 Así se prueban los cambios en la Mac. Los índices que usa el servicio no viajan con el código: los arma la VM (ver
 «Reindexado automático»).
 
 ## Reindexado automático
 
-`despliegue/reindexar.sh` rearma los dos índices en la VM desde el sitio publicado (`/var/www/html`, más la
+`despliegue/reindexar.sh` rearma los tres índices en la VM desde el sitio publicado (`/var/www/html`, más la
 documentación de Liminar por el proxy de la UNLu), sin sudo. Lo corre:
 
 - el cron del usuario administrador, todos los días a las 4:30

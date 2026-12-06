@@ -1,5 +1,5 @@
 #!/bin/bash
-# Rearma los índices de los dos asistentes (diplomatura y laboratorio) desde el sitio publicado, en la VM, sin sudo.
+# Rearma los índices de los asistentes (diplomatura, laboratorio y maestría) desde el sitio publicado, en la VM, sin sudo.
 # Lo corre el cron del usuario administrador todos los días (ver README, "Reindexado automático"):
 #   30 4 * * * bash /opt/asistente-dev-ia/despliegue/reindexar.sh >> /home/administrador/reindexar.log 2>&1
 # y actualizar.sh al final de cada despliegue, con --reiniciar.
@@ -34,12 +34,15 @@ procesar() {
 "$PY" ingesta/extraer_sitio.py "$SITIO/dev-ia" && procesar indice diplomatura || ok=0
 # 2. Laboratorio: sitio, subsitios y la documentación de Liminar (por el proxy)
 "$PY" ingesta/licdia/extraer.py "$SITIO" && procesar indice-licdia laboratorio || ok=0
+# 3. Maestría en Ciencia de Datos
+"$PY" ingesta/mcd/extraer.py "$SITIO" && procesar indice-mcd maestría || ok=0
 
 cambio=0
 if [ "$ok" = 1 ]; then
-    for d in indice indice-licdia; do
+    for d in indice indice-licdia indice-mcd; do
         cmp -s "$TRABAJO/$d/secciones.json" "$APP/$d/secciones.json" && cmp -s "$TRABAJO/$d/embeddings.npy" "$APP/$d/embeddings.npy" && continue
         cambio=1
+        mkdir -p "$APP/$d"
         for f in secciones.json embeddings.npy pca.npz modelo.json cache-vectores.npz; do   # copia y renombra: el servicio nunca lee uno a medias
             cp "$TRABAJO/$d/$f" "$APP/$d/.$f.nuevo" && mv -f "$APP/$d/.$f.nuevo" "$APP/$d/$f"
         done

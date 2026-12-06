@@ -30,6 +30,19 @@ def test_tope_global_por_gasto(reg, capsys):
     assert capsys.readouterr().out.count("AVISO") == 1      # el aviso sale una sola vez por día
 
 
+def test_tope_propio_de_un_sitio_cuenta_aparte(reg, monkeypatch):
+    monkeypatch.setitem(registro.CONF, "usd_por_dia_por_sitio", {"mcd": 0.05})
+    # El gasto de la maestría llega a su tope y no toca el de los demás sitios
+    reg.anotar("¿Qué título otorga?", 1, ["S1"], respuesta="Magíster [S1].", uso={"usd": 0.06}, sitio="mcd")
+    assert reg.admitir("5.5.5.5", "mcd") == "global"
+    assert reg.admitir("5.5.5.5", "dev-ia") is None
+    # y el gasto de los demás no consume el de la maestría
+    reg.anotar("¿Cuánto cuesta?", 1, ["S1"], respuesta="Cuesta X [S1].", uso={"usd": 0.06}, sitio="licdia")
+    assert reg.admitir("6.6.6.6", "dev-ia") == "global"
+    monkeypatch.setitem(registro.CONF, "usd_por_dia_por_sitio", {"mcd": 1.0})
+    assert reg.admitir("6.6.6.6", "mcd") is None
+
+
 def test_no_guarda_la_direccion_ni_datos_personales(reg, tmp_path):
     reg.admitir("10.20.30.40")
     reg.anotar("Soy ana@mail.com, DNI 30.123.456, cel +54 11 2345-6789", 1, [])

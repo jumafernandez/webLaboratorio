@@ -1,0 +1,12 @@
+{
+ "_nota": "Secciones del índice de la maestría que van siempre en el contexto del asistente (por título, por ancla o por el comienzo del texto). Ver ingesta/ficha.json, el de la diplomatura.",
+ "secciones": [
+  {"titulo": "Datos generales"},
+  {"texto": "La carrera de un vistazo"},
+  {"titulo": "Aranceles: Estructura de aranceles"},
+  {"titulo": "Aranceles: Cuotas y total del programa"},
+  {"titulo": "Requisitos"},
+  {"titulo": "Inscripción"},
+  {"titulo": "Inscripción (2)"}
+ ]
+}

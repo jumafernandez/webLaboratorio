@@ -5,9 +5,9 @@ Modelo por defecto: intfloat/multilingual-e5-base (768 dimensiones, ~1,1 GB en m
 (~2,5 GB) por la memoria de la VM; con 20 preguntas de prueba ambos traen la sección correcta entre las 6 recuperadas
 en las 20. Los modelos e5 esperan los prefijos "query: " y "passage: ".
 Uso: .venv/bin/python ingesta/indexar.py [carpeta]   (otro modelo: EMB_MODEL, EMB_PREFIJO_CONSULTA, EMB_PREFIJO_PASAJE)
-La carpeta es la del índice: indice (la diplomatura, por defecto) o indice-licdia (el laboratorio); las expansiones
-salen de ingesta/expansiones.json o de ingesta/licdia/expansiones.json. Los dos índices tienen que usar el mismo
-modelo, porque el backend lo carga una sola vez.
+La carpeta es la del índice: indice (la diplomatura, por defecto), indice-licdia (el laboratorio) o indice-mcd (la
+maestría); las expansiones salen de ingesta/expansiones.json o de ingesta/<sitio>/expansiones.json. Todos los índices
+tienen que usar el mismo modelo, porque el backend lo carga una sola vez.
 Escribe <carpeta>/embeddings.npy (float32, una fila por sección, en el orden del JSON), modelo.json y pca.npz.
 Guarda además <carpeta>/cache-vectores.npz (texto → vector) y en la corrida siguiente solo calcula las secciones nuevas
 o cambiadas: en la CPU de la VM cada sección tarda unos 2,5 s, y el reindexado diario casi no cambia nada.
@@ -34,7 +34,9 @@ def main():
     indice = RAIZ / (sys.argv[1] if len(sys.argv) > 1 else "indice")
     datos = json.loads((indice / "secciones.json").read_text(encoding="utf-8"))
     # Expansión de documentos: sinónimos que el sitio no usa ("precio" donde dice "aranceles"), solo para el embedding
-    f_exp = RAIZ / "ingesta" / ("licdia/expansiones.json" if indice.name == "indice-licdia" else "expansiones.json")
+    # indice-licdia → ingesta/licdia/, indice-mcd → ingesta/mcd/
+    sub = indice.name.removeprefix("indice-") + "/" if indice.name.startswith("indice-") else ""
+    f_exp = RAIZ / "ingesta" / f"{sub}expansiones.json"
     exp = {k: v for k, v in (json.loads(f_exp.read_text(encoding="utf-8")) if f_exp.exists() else {}).items()
            if not k.startswith("_")}
 
