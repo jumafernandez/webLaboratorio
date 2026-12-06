@@ -121,6 +121,8 @@ Versioning policy for this project:
 - Home y Publicaciones: "Remembering the Flow" (Fernández, Errecalde, Burdisso) figura como trabajo distinguido del Workshop de Bases de Datos y Minería de Datos de CACIC 2026. En Publicaciones el cambio va en `tools/publicaciones/gen_pubs_data.py` y la página se regeneró.
 
 ### Fixed
+
+- Maestría en Ciencia de Datos, inscripción: los botones «Ir al formulario de inscripción» y «Ver el estado de mi inscripción» (pantalla final) se veían vacíos, porque `css/mcd-style2.css` fuerza el bordó con `!important` en todo enlace sin `.btn` ni `.text-white`. Llevan `text-white`; `js/mcd-inscripcion.js` pasa a `?v=2026-12-06`.
 - Blog: en pantallas angostas el número de cada ecuación va a continuación de la fórmula y se desplaza con ella, en lugar de taparla (`css/blog.css`).
 - Blog: en los cuatro artículos técnicos en inglés el recuadro final ("Want to go deeper?" y el enlace a la diplomatura) se mostraba como código, con el HTML a la vista, porque estaba con sangría en el Markdown; se quitó la sangría (`tools/blog/entradas/2026-05-27-*.md`). Cambia la huella SHA-256 de esas entradas.
 - Blog: en las entradas con fórmulas la página ya no se corre de costado en los celulares; la copia MathML oculta de KaTeX se salía del texto (`.bl-texto .katex { position: relative; }` en `css/blog.css`).

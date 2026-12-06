@@ -732,7 +732,7 @@
       paso_('', '4', 'Pago de la matrícula', 'Con la admisión te mandamos los datos de la cuenta.') +
       paso_('', '5', 'Vacante confirmada', 'Por orden de acreditación del pago, hasta completar las 40 vacantes.') +
       '</ol>' +
-      (enlace ? '<div class="mt-4"><a class="mcdi-btn mcdi-btn-primario" href="' + enlace + '"><i class="fas fa-route"></i>Ver el estado de mi inscripción</a></div>' : '') +
+      (enlace ? '<div class="mt-4"><a class="mcdi-btn mcdi-btn-primario text-white" href="' + enlace + '"><i class="fas fa-route"></i>Ver el estado de mi inscripción</a></div>' : '') +
       '</div>';
     var listo = $('#mcdiListo');
     var arriba = $('#mcdiTarjeta').getBoundingClientRect().top + window.pageYOffset - 90;
