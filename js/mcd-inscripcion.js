@@ -321,10 +321,10 @@
       '<div class="mcdi-doc-cab"><span class="mcdi-doc-icono"><i class="fas ' + d.icono + '"></i></span>' +
       '<div><div class="mcdi-doc-nombre">' + M.esc(d.nombre) + '</div><span class="mcdi-doc-pista">' + M.esc(d.pista) + '</span></div>' +
       '<span class="mcdi-insignia"></span></div>' +
-      '<div class="mcdi-doc-lista"></div>' +
+      '<div class="mcdi-doc-cuerpo"><div class="mcdi-doc-lista"></div>' +
       '<label class="mcdi-zona"><input type="file" accept="' + accept + '"' + (d.varios || d.paginas ? ' multiple' : '') + ' aria-label="' + M.esc(d.nombre) + '">' +
       '<i class="fas fa-cloud-arrow-up"></i><span>Arrastrá el archivo acá o <u>elegilo</u></span></label>' +
-      '<div class="mcdi-error"></div>';
+      '<div class="mcdi-error"></div></div>';
     var zona = $('.mcdi-zona', el);
     var input = $('input', zona);
     input.addEventListener('change', function () { agregar(d, input.files); input.value = ''; });

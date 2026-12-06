@@ -90,6 +90,11 @@
 .mcdi-subtitulo::after { content: ''; flex: 1; height: 1px; background: var(--mcd-borde); }
 
 /* ---------- Campos ---------- */
+/* mcd-styles.css le pone margin-top: 50px a toda .col-md-6 (desde 768 px): en el formulario y en la página personal
+   vuelve el espaciado de la grilla, si no esos campos quedan más abajo que sus vecinos */
+.mcdi-tarjeta .row > *, .mcdi-mia .row > * { margin-top: var(--bs-gutter-y); }
+/* y a .col-sm-6 le sacó el ancho: sin esto ocupa el renglón entero en vez de la mitad */
+@media (min-width: 576px) { .mcdi-tarjeta .row > .col-sm-6, .mcdi-mia .row > .col-sm-6 { width: 50%; } }
 .mcdi-campo label, .mcdi-etiqueta { display: block; font-weight: 600; font-size: .92rem; color: var(--mcdi-texto); margin-bottom: .35rem; }
 .mcdi-req { color: var(--mcd-bordo); margin-left: .15rem; }
 .mcdi-opc { color: var(--mcdi-suave); font-weight: 400; font-size: .82rem; margin-left: .3rem; }
@@ -152,6 +157,11 @@
     transition: border-color .2s ease, box-shadow .2s ease;
 }
 .mcdi-doc.ancho { grid-column: 1 / -1; }
+/* Las tarjetas de un mismo renglón comparten el alto del encabezado: las zonas de carga quedan a la misma altura aunque
+   la pista de una ocupe dos líneas. Sin subgrid queda como antes. */
+@supports (grid-template-rows: subgrid) {
+    .mcdi-doc { display: grid; grid-row: span 2; grid-template-rows: subgrid; row-gap: 0; }
+}
 .mcdi-doc.listo { border-color: #a9dbbf; background: linear-gradient(180deg, #fff 0%, #f5fbf8 100%); }
 .mcdi-doc.invalido { border-color: var(--mcdi-rojo); }
 .mcdi-doc-cab { display: flex; align-items: flex-start; gap: .75rem; margin-bottom: .8rem; }
