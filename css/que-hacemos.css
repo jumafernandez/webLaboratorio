@@ -100,6 +100,10 @@
 .qh-proy .qh-rotulo { color: var(--lv-acento, #0b7f99); }
 .qh-proy-titulo { flex: 1; margin-bottom: .8rem; color: var(--lv-tinta, #0e1626); font: 600 1rem/1.4 var(--lv-titulo, sans-serif); }
 .qh-mas { color: var(--lv-acento, #0b7f99); font-size: .85rem; font-weight: 600; }
+/* Cada proyecto con el color de su primera línea de I+D (data-linea lo escribe tools/proyectos/generar.py) */
+.qh-proy[data-linea] { border-left-color: var(--qh-l); background: color-mix(in srgb, var(--qh-l) 7%, #fff); }
+.qh-proy[data-linea]:hover { border-color: var(--qh-l); }
+.qh-proy[data-linea] .qh-rotulo, .qh-proy[data-linea] .qh-mas { color: var(--qh-l); }
 
 /* ---------- Línea de tiempo: ítem que agrupa varios trabajos (licdia-secciones.js cuenta cada uno) ---------- */
 #acercaDe .timeline-lista { margin: .7rem 0 .8rem; padding: 0; list-style: none; }
@@ -116,6 +120,7 @@
 /* ---------- Modo oscuro (enhancements.css fuerza colores con !important) ---------- */
 html[data-theme="dark"] body.home .qh-cifras a, html[data-theme="dark"] body.home .qh-linea, html[data-theme="dark"] body.home .qh-proy { background: #0f1829; border-color: #1d2a40; }
 html[data-theme="dark"] body.home .qh-proy { border-left-color: #3fd2f2; }
+html[data-theme="dark"] body.home .qh-proy[data-linea] { border-left-color: var(--qh-l); background: color-mix(in srgb, var(--qh-l) 12%, #0f1829); }
 html[data-theme="dark"] body.home .qh-cifras b, html[data-theme="dark"] body.home #portfolio .qh-linea h4, html[data-theme="dark"] body.home .qh-proy-titulo,
 html[data-theme="dark"] body.home #portfolio .qh-linea li a { color: #f0f5fc !important; }
 html[data-theme="dark"] body.home #portfolio .qh-linea p, html[data-theme="dark"] body.home #portfolio .qh-linea li, html[data-theme="dark"] body.home .qh-bajada { color: #c9d5e6 !important; }

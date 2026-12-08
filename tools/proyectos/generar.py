@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Genera /proyectos/<slug>/index.html para cada proyecto de proyectos.py, las redirecciones de las páginas
-viejas de proyectos y el bloque de proyectos de sitemap.xml.
+viejas de proyectos, el bloque de proyectos de sitemap.xml y el color de las tarjetas de proyectos de la portada
+(data-linea, la primera línea de I+D de cada proyecto).
 
 Uso:  python3 tools/proyectos/generar.py
 
@@ -245,6 +246,19 @@ def reemplazar_bloque(ruta, bloque):
     ruta.write_text(texto[:m.start()] + bloque + texto[m.end():], encoding="utf-8")
 
 
+def colorear_tarjetas(ruta):
+    """Pone en cada tarjeta de proyecto de la portada data-linea con su primera línea de I+D (el color lo da
+    css/que-hacemos.css); sin línea, la tarjeta queda con el color general. Corta si falta la tarjeta de un proyecto."""
+    texto = ruta.read_text(encoding="utf-8")
+    for p in PROYECTOS:
+        patron = re.compile(r'<a class="qh-proy"(?: data-linea="[a-z]+")? href="/proyectos/' + re.escape(p["slug"]) + '/"')
+        if len(patron.findall(texto)) != 1:
+            raise SystemExit(f"{ruta}: no hay una (y solo una) tarjeta para /proyectos/{p['slug']}/")
+        linea = f' data-linea="{p["lineas"][0]}"' if p.get("lineas") else ""
+        texto = patron.sub(f'<a class="qh-proy"{linea} href="/proyectos/{p["slug"]}/"', texto)
+    ruta.write_text(texto, encoding="utf-8")
+
+
 def main():
     validar()
     por_slug = {p["slug"]: p for p in PROYECTOS}
@@ -261,7 +275,8 @@ def main():
                f"<lastmod>{ACTUALIZADO}</lastmod></url>" for p in PROYECTOS]
     lineas.append("  <!-- PROYECTOS:FIN -->")
     reemplazar_bloque(RAIZ / "sitemap.xml", "\n".join(lineas))
-    print(f"{len(PROYECTOS)} páginas, {len(REDIRECCIONES)} redirecciones y sitemap.xml")
+    colorear_tarjetas(RAIZ / "index.html")
+    print(f"{len(PROYECTOS)} páginas, {len(REDIRECCIONES)} redirecciones, sitemap.xml y colores de las tarjetas")
 
 
 if __name__ == "__main__":
