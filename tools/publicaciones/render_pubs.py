@@ -14,7 +14,7 @@ from collections import Counter
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 
 import enriquecer as E  # noqa: E402
-from gen_pubs_data import PROXIMAS, PUBS, buscar_citas, buscar_link  # noqa: E402
+from gen_pubs_data import LINEAS, PROXIMAS, PUBS, buscar_citas, buscar_link  # noqa: E402
 
 REPO = pathlib.Path(__file__).resolve().parents[2]
 TIPO_LABEL = {
@@ -47,6 +47,10 @@ for p in PUBS:
     p["autores_lista"] = E.autores_lista(p["autores"])
     p["link"] = buscar_link(p["titulo"], p.get("venue", ""))
     p["citas"] = buscar_citas(p["titulo"])
+    p["lineas"] = p.get("lineas", [])
+    for clave_linea in p["lineas"]:
+        if clave_linea not in LINEAS:
+            raise SystemExit(f"línea desconocida «{clave_linea}»: {p['titulo'][:60]}")
 
 for p in PROXIMAS:
     area, idioma, tags = E.buscar_meta(p["titulo"], E.META_PROXIMAS)
@@ -65,6 +69,7 @@ for p in PUBS:
         autores[a] += 1
 autores_orden = sorted(autores.items(), key=lambda kv: (-kv[1], E.apellido(kv[0])))
 tags_todos = sorted({t for p in PUBS for t in p["tags"]})
+cuenta_linea = Counter(l for p in PUBS for l in p["lineas"])
 
 total = len(PUBS)
 n_congreso = sum(1 for p in PUBS if p["tipo"] == "congreso")
@@ -135,6 +140,7 @@ def card(p):
                     data-citas="{p.get("citas", 0)}"
                     data-autores="{attr("|".join(p["autores_lista"]))}"
                     data-tags="{attr("|".join(p["tags"]))}"
+                    data-lineas="{"|".join(p["lineas"])}"
                     data-titulo="{attr(p["titulo"][:120].lower())}"
                     data-buscar="{attr(haystack)}">
                     <div class="pub-meta">
@@ -214,6 +220,9 @@ chips_idioma = chips(
 opciones_area = "\n                        ".join(
     f'<option value="{attr(a)}">{esc(a)} ({c})</option>' for a, c in areas
 )
+opciones_linea = "\n                        ".join(
+    f'<option value="{c}">{esc(n)} ({cuenta_linea[c]})</option>' for c, n in LINEAS.items()
+)
 opciones_sede = "\n                        ".join(
     f'<option value="{attr(s)}">{esc(s)} ({c})</option>' for s, c in sedes
 )
@@ -256,6 +265,21 @@ jsonld = json.dumps({
     "itemListElement": [jsonld_item(p, i) for i, p in enumerate(PUBS, 1)],
 }, ensure_ascii=False)
 proximas_html = "".join(card_proxima(p) for p in PROXIMAS)
+# la sección de próximas solo aparece si hay alguna
+seccion_proximas = (
+    f"""
+    <section class="page-section bg-light" id="proximas">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-heading text-uppercase">Próximas presentaciones</h2>
+                <p class="text-muted">Trabajos en preparación, pendientes de confirmación de sede y fecha.</p>
+            </div>
+{proximas_html}        </div>
+    </section>
+"""
+    if PROXIMAS
+    else ""
+)
 
 HTML = f"""<!DOCTYPE html>
 <html lang="es">
@@ -455,6 +479,13 @@ HTML = f"""<!DOCTYPE html>
 
                 <div class="pub-selects">
                     <div class="pub-campo">
+                        <label for="pubLinea">Línea de I+D</label>
+                        <select id="pubLinea" data-filtro="linea">
+                            <option value="">Todas las líneas</option>
+                        {opciones_linea}
+                        </select>
+                    </div>
+                    <div class="pub-campo">
                         <label for="pubArea">Área</label>
                         <select id="pubArea" data-filtro="area">
                             <option value="">Todas las áreas</option>
@@ -534,6 +565,7 @@ HTML = f"""<!DOCTYPE html>
                   data-acceso  si | no  (si tiene enlace o PDF)
                   data-autores autores separados por |, en el mismo formato que #pubAutor
                   data-tags    palabras clave separadas por |
+                  data-lineas  claves de las líneas de I+D separadas por | (ver LINEAS en gen_pubs_data.py)
                   data-titulo  titulo en minusculas, lo usa el orden alfabetico
                   data-buscar  todo lo anterior junto en minusculas, lo usa el buscador
                 Si sumas un area, sede, autor o palabra clave nuevos, agregar tambien la <option>
@@ -545,16 +577,7 @@ HTML = f"""<!DOCTYPE html>
                 No hay publicaciones que coincidan con los filtros aplicados.</p>
         </div>
     </section>
-
-    <section class="page-section bg-light" id="proximas">
-        <div class="container">
-            <div class="text-center">
-                <h2 class="section-heading text-uppercase">Próximas presentaciones</h2>
-                <p class="text-muted">Trabajos en preparación, pendientes de confirmación de sede y fecha.</p>
-            </div>
-{proximas_html}        </div>
-    </section>
-
+{seccion_proximas}
     <footer class="footer bg-dark text-white py-4 mt-2">
         <div class="container text-center small">
             <p class="mb-2">
@@ -588,7 +611,7 @@ HTML = f"""<!DOCTYPE html>
 
             var estado = {{
                 texto: '', tipo: '', anio: '', idioma: '', acceso: '',
-                area: '', autor: '', sede: '', tag: '', orden: 'anio-desc'
+                area: '', autor: '', sede: '', tag: '', linea: '', orden: 'anio-desc'
             }};
 
             // ---- orden -------------------------------------------------------
@@ -637,6 +660,7 @@ HTML = f"""<!DOCTYPE html>
                 if (estado.sede && it.dataset.sede !== estado.sede) return false;
                 if (estado.autor && it.dataset.autores.split('|').indexOf(estado.autor) === -1) return false;
                 if (estado.tag && it.dataset.tags.split('|').indexOf(estado.tag) === -1) return false;
+                if (estado.linea && it.dataset.lineas.split('|').indexOf(estado.linea) === -1) return false;
                 if (estado.texto) {{
                     // todas las palabras tienen que aparecer, en cualquier orden
                     var partes = estado.texto.split(/\\s+/);
@@ -649,7 +673,7 @@ HTML = f"""<!DOCTYPE html>
 
             function hayFiltros() {{
                 return estado.texto || estado.tipo || estado.anio || estado.idioma ||
-                       estado.acceso || estado.area || estado.autor || estado.sede || estado.tag;
+                       estado.acceso || estado.area || estado.autor || estado.sede || estado.tag || estado.linea;
             }}
 
             function aplicar(guardarUrl) {{
@@ -817,6 +841,33 @@ dest = REPO / "publicaciones"
 dest.mkdir(exist_ok=True)
 (dest / "index.html").write_text(HTML, encoding="utf-8")
 print(f"escrito: {dest / 'index.html'}")
+
+# ------------------------------------------------- cifras de la portada
+# El total de «Investigación» y el pie de cada tarjeta de línea (<a class="qh-pubs" href="/publicaciones/?linea=…">)
+# salen de este dataset.
+import re  # noqa: E402
+
+portada = REPO / "index.html"
+texto = portada.read_text(encoding="utf-8")
+texto, n_total = re.subn(
+    r'(<a href="/publicaciones/"><b>)\d+(</b><span>publicaciones)', rf"\g<1>{total}\g<2>", texto
+)
+if n_total != 1:
+    raise SystemExit("portada: no encontré la cifra de publicaciones")
+
+
+def _pie(m):
+    n = cuenta_linea[m.group(2)]
+    return f'{m.group(1)}{n} {"publicación" if n == 1 else "publicaciones"}{m.group(3)}'
+
+
+texto, n_pies = re.subn(
+    r'(<a class="qh-pubs" href="/publicaciones/\?linea=(\w+)">)\d+ publicaci(?:ón|ones)(</a>)', _pie, texto
+)
+if n_pies != len(LINEAS):
+    raise SystemExit(f"portada: {n_pies} tarjetas de línea con pie, se esperaban {len(LINEAS)}")
+portada.write_text(texto, encoding="utf-8")
+print("portada: " + ", ".join(f"{c} {cuenta_linea[c]}" for c in LINEAS))
 print(
     f"publicaciones: {total} | autores: {len(autores)} | areas: {len(areas)} | sedes: {len(sedes)} | tags: {len(tags_todos)}"
 )

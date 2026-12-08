@@ -7,6 +7,80 @@ duplicar el dataset que ya vive en gen_pubs.py.
 
 # area | idioma | sede corta | palabras clave
 META = {
+    # Pósters de las Jornadas 2026 y ponencias de Chapingo: van primero porque algunos títulos
+    # contienen la clave de un trabajo anterior ("Contabilidad Digital", "modelos fundacionales geoespaciales").
+    "PEFT vs. FFT": (
+        "LLM y PLN",
+        "es",
+        "Jornadas UNLu",
+        ["PEFT", "DoRA", "fine-tuning", "eficiencia", "LLaMA"],
+    ),
+    "Certificación de logros académicos con blockchain": (
+        "Blockchain",
+        "es",
+        "Jornadas UNLu",
+        ["blockchain", "tokens soulbound", "credenciales académicas", "verificación"],
+    ),
+    "Consulta conversacional de normativa universitaria sobre SUDOCU": (
+        "LLM y PLN",
+        "es",
+        "Jornadas UNLu",
+        ["RAG", "normativa universitaria", "SUDOCU", "procedencia"],
+    ),
+    "dinámicos de turnos para memoria conversacional": (
+        "LLM y PLN",
+        "es",
+        "Jornadas UNLu",
+        ["memoria conversacional", "embeddings", "diálogo orientado a tareas"],
+    ),
+    "LidIA: retroalimentación formativa": (
+        "Educación superior",
+        "es",
+        "Jornadas UNLu",
+        ["retroalimentación formativa", "evaluación", "LLM", "revisión docente"],
+    ),
+    "Restauración de fachadas patrimoniales": (
+        "Visión por computadora",
+        "es",
+        "Jornadas UNLu",
+        ["modelos de difusión", "restauración de imágenes", "patrimonio", "transformers multimodales"],
+    ),
+    "Contabilidad digital en PyMEs": (
+        "IA aplicada",
+        "es",
+        "Jornadas UNLu",
+        ["automatización", "PyMEs", "contabilidad", "procesos contables"],
+    ),
+    "Impacto de los sistemas automáticos para la toma de reclamos": (
+        "IA aplicada",
+        "es",
+        "Jornadas UNLu",
+        ["automatización", "atención de reclamos", "distribuidoras eléctricas", "servicios públicos"],
+    ),
+    "InferHive": (
+        "HPC y cloud",
+        "es",
+        "Jornadas UNLu",
+        ["GPU", "cómputo compartido", "planificación", "LLM"],
+    ),
+    "Adaptación de modelos fundacionales geoespaciales": (
+        "Ambiente y territorio",
+        "es",
+        "Jornadas UNLu",
+        ["observación de la Tierra", "suelos", "modelos fundacionales", "transferencia de aprendizaje"],
+    ),
+    "Large Language Models actuales": (
+        "LLM y PLN",
+        "es",
+        "IA e Interdisciplina (Chapingo)",
+        ["Transformers", "modelos recurrentes", "IA generativa", "arquitecturas de IA"],
+    ),
+    "Modelos fundacionales geoespaciales: arquitectura": (
+        "Ambiente y territorio",
+        "es",
+        "IA e Interdisciplina (Chapingo)",
+        ["observación de la Tierra", "transferencia de aprendizaje", "suelos", "Prithvi", "TerraMind"],
+    ),
     "Contabilidad Digital": (
         "IA aplicada",
         "es",
@@ -217,24 +291,7 @@ META = {
     ),
 }
 
-META_PROXIMAS = {
-    "Large Language Models actuales": (
-        "LLM y PLN",
-        "es",
-        ["Transformers", "modelos recurrentes", "IA generativa", "arquitecturas de IA"],
-    ),
-    "Modelos fundacionales geoespaciales": (
-        "Ambiente y territorio",
-        "es",
-        [
-            "observación de la Tierra",
-            "transferencia de aprendizaje",
-            "suelos",
-            "Prithvi",
-            "TerraMind",
-        ],
-    ),
-}
+META_PROXIMAS = {}
 
 
 def _norm(x):

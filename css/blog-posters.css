@@ -38,6 +38,7 @@
 .px [data-linea="blockchain"], .px-visor[data-linea="blockchain"], .px-filtro[data-linea="blockchain"] { --px-l: #f5b942; }
 .px [data-linea="imagenes"], .px-visor[data-linea="imagenes"], .px-filtro[data-linea="imagenes"] { --px-l: #ff8f6b; }
 .px [data-linea="gobernanza"], .px-visor[data-linea="gobernanza"], .px-filtro[data-linea="gobernanza"] { --px-l: #f17bb7; }
+.px [data-linea="hpc"], .px-visor[data-linea="hpc"], .px-filtro[data-linea="hpc"] { --px-l: #6ea0ff; }
 
 /* ---------- Barra y filtros ---------- */
 .px-barra { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem 1rem; margin-bottom: .9rem; }

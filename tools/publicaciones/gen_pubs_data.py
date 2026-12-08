@@ -6,6 +6,19 @@ import pathlib
 
 REPO = pathlib.Path("/home/dp-note/code/teacher/diplomatura/site/webLaboratorio")
 
+# Líneas de I+D del laboratorio, en el orden de las tarjetas de la portada (index.html, #lineas).
+# Cada publicación lleva en `lineas` una o más de estas claves (o ninguna). El filtro de la página
+# y la cuenta de cada tarjeta de la portada salen de acá.
+LINEAS = {
+    "blockchain": "Blockchain y credenciales",
+    "dialogo": "Diálogo y RAG",
+    "gobernanza": "Gobernanza y transformación digital",
+    "hpc": "HPC y seguridad para IA",
+    "educacion": "IA en educación",
+    "imagenes": "Imágenes y datos geoespaciales",
+    "lenguaje": "Modelos de lenguaje abiertos",
+}
+
 # tipo: congreso | revista | poster | libro
 PUBS = [
     dict(
@@ -15,6 +28,7 @@ PUBS = [
         titulo="Parameter Efficiency or Efficient Full Fine-Tuning? PEFT vs. GaLore",
         autores="Camilo, M.; Fernández, J. M.; Errecalde, M.",
         venue="Second South American NLP School. JAIIO, Jornadas Argentinas de Informática, vol. 12, núm. 5, pp. 1-16",
+        lineas=['lenguaje', 'hpc'],
     ),
     dict(
         anio=2026,
@@ -24,6 +38,107 @@ PUBS = [
         titulo="Contabilidad Digital: propuesta y validación de un modelo metodológico para integrar automatización, analítica de datos e inteligencia artificial en PyMEs",
         autores="Meretta, F.; Fernández, J. M.",
         venue="VI Congreso Internacional de Investigación en Contabilidad y Empresa (CIICE 2026), Barcelona, España, 2 al 4 de noviembre",
+        lineas=['gobernanza'],
+    ),
+    dict(
+        anio=2026,
+        fecha="Noviembre 2026",
+        tipo="poster",
+        titulo="PEFT vs. FFT: ¿entrenar menos parámetros es entrenar más rápido?",
+        autores="Camilo, M.; Fernández, J. M.; Errecalde, M.",
+        venue="Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján",
+        pdf="../assets/posters/jornadas-2026/peft-vs-fft.pdf",
+        lineas=['lenguaje', 'hpc'],
+    ),
+    dict(
+        anio=2026,
+        fecha="Noviembre 2026",
+        tipo="poster",
+        titulo="Certificación de logros académicos con blockchain: diseño y evaluación de un prototipo basado en tokens soulbound",
+        autores="Duville, L.; Petrocelli, D.",
+        venue="Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján",
+        pdf="../assets/posters/jornadas-2026/credenciales-soulbound.pdf",
+        lineas=['blockchain'],
+    ),
+    dict(
+        anio=2026,
+        fecha="Noviembre 2026",
+        tipo="poster",
+        titulo="Consulta conversacional de normativa universitaria sobre SUDOCU: un sistema RAG para las universidades nacionales",
+        autores="Fernández, J. M.; Tamasi, F.; Marchetti, S.; Oloriz, M. G.; Errecalde, M.",
+        venue="Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján",
+        pdf="../assets/posters/jornadas-2026/rag-sudocu.pdf",
+        lineas=['dialogo', 'gobernanza'],
+    ),
+    dict(
+        anio=2026,
+        fecha="Noviembre 2026",
+        tipo="poster",
+        titulo="Embeddings dinámicos de turnos para memoria conversacional en diálogo orientado a tareas",
+        autores="Fernández, J. M.; Errecalde, M.; Burdisso, S.",
+        venue="Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján",
+        pdf="../assets/posters/jornadas-2026/embeddings-turnos.pdf",
+        lineas=['dialogo'],
+    ),
+    dict(
+        anio=2026,
+        fecha="Noviembre 2026",
+        tipo="poster",
+        titulo="LidIA: retroalimentación formativa asistida por inteligencia artificial con revisión docente",
+        autores="Fernández, J. M.; Petrocelli, D.; Tamasi, F.; Marchetti, S.; Ormella, D.; Dellepiane, P.; Ficcardi, M.",
+        venue="Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján",
+        pdf="../assets/posters/jornadas-2026/lidia.pdf",
+        lineas=['educacion'],
+    ),
+    dict(
+        anio=2026,
+        fecha="Noviembre 2026",
+        tipo="poster",
+        titulo="Restauración de fachadas patrimoniales mediante modelos generativos de difusión y transformers multimodales",
+        autores="Marina, L.; Camilo, M.; Fernández, J. M.",
+        venue="Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján",
+        pdf="../assets/posters/jornadas-2026/restauracion-fachadas.pdf",
+        lineas=['imagenes', 'gobernanza'],
+    ),
+    dict(
+        anio=2026,
+        fecha="Noviembre 2026",
+        tipo="poster",
+        titulo="Contabilidad digital en PyMEs: un modelo metodológico para incorporar automatización e inteligencia artificial a los procesos contables",
+        autores="Meretta, F.; Fernández, J. M.",
+        venue="Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján",
+        pdf="../assets/posters/jornadas-2026/contabilidad-pymes.pdf",
+        lineas=['gobernanza'],
+    ),
+    dict(
+        anio=2026,
+        fecha="Noviembre 2026",
+        tipo="poster",
+        titulo="Impacto de los sistemas automáticos para la toma de reclamos en las distribuidoras eléctricas",
+        autores="Perelló, M.; Fernández, J. M.",
+        venue="Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján",
+        pdf="../assets/posters/jornadas-2026/reclamos-distribuidoras.pdf",
+        lineas=['gobernanza'],
+    ),
+    dict(
+        anio=2026,
+        fecha="Noviembre 2026",
+        tipo="poster",
+        titulo="InferHive: préstamo colaborativo de GPU de consumo para cargas de LLM con planificación por reservas y créditos de uso verificable",
+        autores="Petrocelli, D.; Hernando, A.; Fernández, J. M.",
+        venue="Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján",
+        pdf="../assets/posters/jornadas-2026/inferhive.pdf",
+        lineas=['hpc', 'lenguaje'],
+    ),
+    dict(
+        anio=2026,
+        fecha="Noviembre 2026",
+        tipo="poster",
+        titulo="Adaptación de modelos fundacionales geoespaciales para la estimación de propiedades de suelos agrícolas bonaerenses",
+        autores="Vazquez, J. M.; Fernández, J. M.",
+        venue="Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján",
+        pdf="../assets/posters/jornadas-2026/suelos-geoespaciales.pdf",
+        lineas=['imagenes'],
     ),
     dict(
         anio=2026,
@@ -34,6 +149,7 @@ PUBS = [
         autores="Fernández, J. M.; Errecalde, M.; Burdisso, S.",
         venue="XXXII Congreso Argentino de Ciencias de la Computación (CACIC 2026), Concepción del Uruguay, 5 al 9 de octubre",
         pdf="pdf/remembering-the-flow-cacic2026.pdf",
+        lineas=['dialogo'],
     ),
     dict(
         anio=2026,
@@ -44,6 +160,7 @@ PUBS = [
         autores="Fernández, J. M.; Tamasi, F.; Marchetti, S.; Oloriz, M.; Errecalde, M.",
         venue="XXXII Congreso Argentino de Ciencias de la Computación (CACIC 2026), Concepción del Uruguay",
         pdf="pdf/rag-sudocu-cacic2026.pdf",
+        lineas=['dialogo', 'gobernanza'],
     ),
     dict(
         anio=2026,
@@ -54,6 +171,7 @@ PUBS = [
         autores="Pighin, M. E.; Fernández, J. M.",
         venue="XXXII Congreso Argentino de Ciencias de la Computación (CACIC 2026), Concepción del Uruguay",
         pdf="pdf/rag-gmp-cacic2026.pdf",
+        lineas=['dialogo', 'gobernanza'],
     ),
     dict(
         anio=2026,
@@ -64,6 +182,26 @@ PUBS = [
         autores="Baez, S.; Fernández, J. M.",
         venue="XXXII Congreso Argentino de Ciencias de la Computación (CACIC 2026), Concepción del Uruguay",
         pdf="pdf/dm-ai-cacic2026.pdf",
+        lineas=['dialogo', 'lenguaje'],
+    ),
+    dict(
+        anio=2026,
+        fecha="Septiembre 2026",
+        tipo="congreso",
+        estado="Conferencia magistral",
+        titulo="Large Language Models actuales: arquitectura, limitaciones y perspectivas de evolución",
+        autores="Fernández, J. M.; Oloriz, M.; Petrocelli, D.",
+        venue="I Congreso Internacional de Inteligencia Artificial e Interdisciplina, Universidad Autónoma Chapingo, México, 24 y 25 de septiembre",
+        lineas=['lenguaje'],
+    ),
+    dict(
+        anio=2026,
+        fecha="Septiembre 2026",
+        tipo="congreso",
+        titulo="Modelos fundacionales geoespaciales: arquitectura y perspectivas de adaptación para el análisis de propiedades del suelo",
+        autores="Vazquez, J. M.; Fernández, J. M.",
+        venue="I Congreso Internacional de Inteligencia Artificial e Interdisciplina, Universidad Autónoma Chapingo, México, 24 y 25 de septiembre",
+        lineas=['imagenes'],
     ),
     dict(
         anio=2026,
@@ -74,6 +212,7 @@ PUBS = [
         autores="Camilo, M.; Fernández, J. M.; Errecalde, M.",
         venue="Second South American NLP School, Buenos Aires, 3 y 4 de agosto",
         pdf="../assets/poster-peft-vs-galore-nlp-school-2026.pdf",
+        lineas=['lenguaje', 'hpc'],
     ),
     dict(
         anio=2026,
@@ -82,6 +221,7 @@ PUBS = [
         titulo="Performance vs. Efficiency in Domain-Specific LLM Adaptation: A Comparative Study of Full Fine-Tuning and LoRA on Real-World Data",
         autores="Camilo, M.; Fernández, J. M.; Errecalde, M.",
         venue="XIV Jornadas de Cloud Computing, Big Data &amp; Emerging Topics (JCC-BD&amp;ET 2026), La Plata",
+        lineas=['lenguaje', 'hpc'],
     ),
     dict(
         anio=2026,
@@ -91,6 +231,7 @@ PUBS = [
         autores="Petrocelli, D.; Fernández, J. M.",
         venue="XIV Jornadas de Cloud Computing, Big Data &amp; Emerging Topics (JCC-BD&amp;ET 2026), La Plata",
         pdf="pdf/defense-in-depth-jcc2026.pdf",
+        lineas=['hpc'],
     ),
     dict(
         anio=2025,
@@ -99,6 +240,7 @@ PUBS = [
         titulo="Agente basado en LLM para la ejecución de comandos CLI a partir de lenguaje natural: caso de estudio con Docker",
         autores="Robles, R.; Fernández, J. M.",
         venue="XXXI Congreso Argentino de Ciencias de la Computación (CACIC 2025)",
+        lineas=['lenguaje', 'dialogo'],
     ),
     dict(
         anio=2025,
@@ -107,6 +249,7 @@ PUBS = [
         titulo="Sistema de generación aumentada por recuperación (RAG) para el acceso a información académica",
         autores="Guerra, F.; Monti, K.; Fernández, J. M.",
         venue="XXXI Congreso Argentino de Ciencias de la Computación (CACIC 2025)",
+        lineas=['dialogo'],
     ),
     dict(
         anio=2025,
@@ -115,6 +258,7 @@ PUBS = [
         titulo="Fine-tuning y adaptación de modelos de lenguaje abiertos en infraestructura HPC para aplicaciones de dominio específico",
         autores="Fernández, J. M.; Petrocelli, D. M.; Matuk, R.; Lanson, D.; Zamudio, E.; Cagnina, L. C.; Errecalde, M. L.",
         venue="XXVII Workshop de Investigadores en Ciencias de la Computación (WICC 2025), Mendoza, 10 y 11 de abril",
+        lineas=['lenguaje', 'hpc'],
     ),
     dict(
         anio=2024,
@@ -123,6 +267,7 @@ PUBS = [
         titulo="Generación de herramientas de explotación de información ambiental desde bases de datos textuales a partir de técnicas de inteligencia artificial",
         autores="Fernández, J. M.; Lanson, D.; Iglesias, A. N.; Cagnina, L. C.; Errecalde, M. L.",
         venue="XXVI Workshop de Investigadores en Ciencias de la Computación (WICC 2024), Puerto Madryn, 18 y 19 de abril",
+        lineas=['imagenes', 'lenguaje'],
     ),
     dict(
         anio=2024,
@@ -132,6 +277,7 @@ PUBS = [
         autores="Fernández, J. M.; Oloriz, M. G.",
         venue="Razón Crítica, (17), 1-18",
         nota="Estudio de las cohortes 2018 a 2022",
+        lineas=['educacion'],
     ),
     dict(
         anio=2024,
@@ -140,6 +286,7 @@ PUBS = [
         titulo="Computer Science — CACIC 2023 (libro de actas del XXIX Congreso Argentino de Ciencias de la Computación)",
         autores="Pesado, P.; Fernández, J. M.; Panessi, W. (eds.)",
         venue="Cham: Springer, 2024. ISBN 978-3-031-62245-8",
+        lineas=[],
     ),
     dict(
         anio=2024,
@@ -148,6 +295,7 @@ PUBS = [
         titulo="Sistemas de Información Ambiental como herramientas para la gestión pública de escala local: el caso del Sistema de Información Ambiental Integral (SIAI) del Partido de Luján, Provincia de Buenos Aires",
         autores="Lanson, D. E.; Iglesias, A. N.; Fernández, J. M.; Rosenfeld, A.",
         venue="Anuario de la División Geografía, (18), 1-10",
+        lineas=['imagenes'],
     ),
     dict(
         anio=2024,
@@ -156,6 +304,7 @@ PUBS = [
         titulo="Productos y procesos de la extensión universitaria en el campo de la gestión ambiental. El Sistema de Información Ambiental Integrada (SIAI) del partido de Luján, Provincia de Buenos Aires",
         autores="Lanson, D.; Iglesias, A. N.; Fernández, J. M.",
         venue="Cuadernos de Extensión Universitaria de la UNLPam, Vol. 8, N.º 2, julio-diciembre 2024, Dossier. ISSN 2451-5930, e-ISSN 2718-7500",
+        lineas=['imagenes'],
     ),
     dict(
         anio=2023,
@@ -164,6 +313,7 @@ PUBS = [
         titulo="Instance retrieval from non-labeled data as a strategy for automatic classification of imbalanced e-mail datasets",
         autores="Fernández, J. M.; Errecalde, M. L.",
         venue="XXVIII Congreso Argentino de Ciencias de la Computación (CACIC 2022)",
+        lineas=['lenguaje'],
     ),
     dict(
         anio=2023,
@@ -173,6 +323,7 @@ PUBS = [
         autores="Oloriz, M.; Fernández, J. M.; Jara, C.; Martínez, C.; Baquel, R.; Bertoglio, S.; Delfino, H.",
         venue="XXV Workshop de Investigadores en Ciencias de la Computación, Universidad Nacional del Noroeste, abril de 2023",
         pdf="pdf/abandono-unlu-wicc2023.pdf",
+        lineas=['educacion'],
     ),
     dict(
         anio=2023,
@@ -181,6 +332,7 @@ PUBS = [
         titulo="Agrupamiento de Universidades Nacionales en función de sus características",
         autores="Martínez, C.; Delfino, H.; Bertoglio, S.; Oloriz, M.; Fernández, J. M.",
         venue="L Coloquio Argentino de Estadística 2023, Argentina",
+        lineas=['educacion', 'gobernanza'],
     ),
     dict(
         anio=2023,
@@ -189,6 +341,7 @@ PUBS = [
         titulo="Herramientas de gestión ambiental sustentable y ordenamiento territorial del ámbito transicional ciudad-campo en gobiernos locales. El caso del Sistema de Información Ambiental Integrada del Municipio-Partido de Luján, Provincia de Buenos Aires, Argentina",
         autores="Iglesias, A. N.; Lanson, D.; Fernández, J. M.; Martínez, A.",
         venue="4th Polish-Colombian International Symposium",
+        lineas=['imagenes'],
     ),
     dict(
         anio=2022,
@@ -197,6 +350,7 @@ PUBS = [
         titulo="La automatización de la certificación de títulos universitarios en Argentina como garantía del derecho al acceso a la información pública y la mejora en el uso de recursos",
         autores="Oloriz, M.; Rissi, M.; Fernández, J. M.; Masón, M. R.",
         venue="RAN — Revista Academia &amp; Negocios, 8(2)",
+        lineas=['blockchain', 'gobernanza'],
     ),
     dict(
         anio=2022,
@@ -205,6 +359,7 @@ PUBS = [
         titulo="Multi-class e-mail classification with a semi-supervised approach based on automatic feature selection and information retrieval",
         autores="Fernández, J. M.; Errecalde, M.",
         venue="Conference on Cloud Computing, Big Data &amp; Emerging Topics (pp. 75-90). Cham: Springer International Publishing",
+        lineas=['lenguaje'],
     ),
     dict(
         anio=2021,
@@ -213,6 +368,7 @@ PUBS = [
         titulo="Clasificación automática de correos electrónicos",
         autores="Fernández, J. M.; Cavasín, N.; Rodríguez, A.; Errecalde, M.",
         venue="XXIII Workshop de Investigadores en Ciencias de la Computación, Universidad Nacional de Chilecito, abril de 2021. ISBN 978-987-24611-3-3",
+        lineas=['lenguaje'],
     ),
     dict(
         anio=2021,
@@ -221,6 +377,7 @@ PUBS = [
         titulo="Classic and recent (neural) approaches to automatic text classification: a comparative study with e-mails in the Spanish language",
         autores="Fernández, J. M.; Cavasin, N.; Errecalde, M.",
         venue="Short Papers of the 9th Conference on Cloud Computing, Big Data &amp; Emerging Topics (p. 20). Facultad de Informática (UNLP). ISBN 978-950-34-2016-4",
+        lineas=['lenguaje'],
     ),
     dict(
         anio=2021,
@@ -229,6 +386,7 @@ PUBS = [
         titulo="Collaborative, distributed, scalable and low-cost platform based on microservices, containers, mobile devices and Cloud services to solve compute-intensive tasks",
         autores="Petrocelli, D.; De Giusti, A. E.; Naiouf, M.",
         venue="Euro-Par 2021 PhD Symposium (Parallel and Distributed Processing), Lisboa, Portugal",
+        lineas=['hpc'],
     ),
     dict(
         anio=2020,
@@ -237,6 +395,7 @@ PUBS = [
         titulo="Plataforma colaborativa, elástica, de bajo costo y consumo basada en recursos de la Nube, contenedores y móviles para HPC",
         autores="Petrocelli, D.; De Giusti, A. E.; Naiouf, M.",
         venue="7.ª Conferencia Iberoamericana de Computação Aplicada, Lisboa, Portugal",
+        lineas=['hpc'],
     ),
     dict(
         anio=2020,
@@ -245,6 +404,7 @@ PUBS = [
         titulo="Collaborative, distributed and scalable platform based on mobile, cloud, micro services and containers for intensive computing tasks",
         autores="Petrocelli, D.; De Giusti, A. E.; Naiouf, M.",
         venue="Short Papers of the 8th Conference on Cloud Computing, Big Data &amp; Emerging Topics (JCC-BD&amp;ET 2020)",
+        lineas=['hpc'],
     ),
     dict(
         anio=2020,
@@ -253,6 +413,7 @@ PUBS = [
         titulo="El rendimiento académico de los estudiantes en situación de discapacidad",
         autores="Oloriz, M.; Fernández, J. M.",
         venue="Revista RETOS XXI, 4(1)",
+        lineas=['educacion'],
     ),
     dict(
         anio=2020,
@@ -261,6 +422,7 @@ PUBS = [
         titulo="Unconstrained Text Detection in Manga: a New Dataset and Baseline",
         autores="Del Gobbo, J.; Matuk Herrera, R.",
         venue="Advances in Image Manipulation (AIM) Workshop, ECCV 2020",
+        lineas=['imagenes'],
     ),
     dict(
         anio=2019,
@@ -269,6 +431,7 @@ PUBS = [
         titulo="Hybrid Elastic ARM&amp;Cloud HPC Collaborative Platform for Generic Tasks",
         autores="Petrocelli, D.; De Giusti, A. E.; Naiouf, M.",
         venue="VII Conference Cloud Computing &amp; Big Data, La Plata. ISBN 978-3-030-27713-0, pp. 16-27",
+        lineas=['hpc'],
     ),
     dict(
         anio=2018,
@@ -277,6 +440,7 @@ PUBS = [
         titulo="A tool for modeling computational maps of the visual cortex in PyTorch (PyLissom)",
         autores="Barijhoff, H.; Matuk Herrera, R.",
         venue="Machine Learning Open Source Software Workshop, NIPS, Montreal, Canadá, 2018",
+        lineas=['imagenes'],
     ),
     dict(
         anio=2017,
@@ -285,6 +449,7 @@ PUBS = [
         titulo="Bioinspired self organizing neural networks for expression recognition",
         autores="Barijhoff, H.; Matuk Herrera, R.",
         venue="Women in Machine Learning Workshop, NIPS, Long Beach, EE. UU., 2017",
+        lineas=['imagenes'],
     ),
     dict(
         anio=2017,
@@ -293,28 +458,12 @@ PUBS = [
         titulo="Procesamiento distribuido y paralelo de bajo costo basado en Cloud &amp; móvil",
         autores="Petrocelli, D.; De Giusti, A. E.; Naiouf, M.",
         venue="CACIC 2017 — XXIII Congreso Argentino de Ciencias de la Computación, XVIII Workshop de Procesamiento Distribuido y Paralelo (WPDP), pp. 216-225",
+        lineas=['hpc'],
     ),
 ]
 
 # Trabajos enviados / a presentar: sede y fecha todavia sin confirmar.
-PROXIMAS = [
-    dict(
-        tipo="congreso",
-        titulo="Large Language Models actuales: arquitectura, limitaciones y perspectivas de evolución",
-        autores="Fernández, J. M.; Oloriz, M.",
-        eje="Tecnologías emergentes",
-        resumen="Revisión narrativa de la evolución arquitectónica de los LLM y sus perspectivas de desarrollo, desde las redes recurrentes y los modelos secuencia a secuencia con atención hasta el Transformer y los modelos autorregresivos contemporáneos. Examina los aportes de la autoatención al modelado contextual y al escalamiento, las restricciones de memoria, contexto y costo computacional, y las limitaciones para generar información veraz. Explora modelos de espacio de estados selectivos, arquitecturas híbridas, Transformers de profundidad recurrente, memorias neuronales actualizables en inferencia y enfoques de predicción en espacios latentes como JEPA.",
-        claves="modelos de lenguaje a gran escala; Transformers; modelos recurrentes; inteligencia artificial generativa; arquitecturas de IA",
-    ),
-    dict(
-        tipo="congreso",
-        titulo="Modelos fundacionales geoespaciales: arquitectura y perspectivas de adaptación para el análisis de propiedades del suelo",
-        autores="Vazquez, J. M.; Fernández, J. M.",
-        eje="IA en agricultura y sistemas agroalimentarios",
-        resumen="Revisión técnica de los modelos fundacionales para observación de la Tierra y sus estrategias de adaptación, tomando como referencia Prithvi-EO-2.0 y TerraMind. Analiza objetivos de preentrenamiento, requisitos de entrada y alternativas de transferencia, con imágenes satelitales y perfiles edafológicos de fuentes públicas para estimar propiedades como pH, carbono orgánico y textura. Propone un esquema de evaluación que contempla la comparación con métodos convencionales, la validación espacial y los costos de adaptación.",
-        claves="modelos fundacionales geoespaciales; observación de la Tierra; transferencia de aprendizaje; mapeo digital de suelos; adaptación de modelos",
-    ),
-]
+PROXIMAS = []
 
 
 # Enlaces verificados uno por uno (repositorio institucional, DOI o sitio de la revista).
