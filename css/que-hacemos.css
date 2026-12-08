@@ -101,6 +101,18 @@
 .qh-proy-titulo { flex: 1; margin-bottom: .8rem; color: var(--lv-tinta, #0e1626); font: 600 1rem/1.4 var(--lv-titulo, sans-serif); }
 .qh-mas { color: var(--lv-acento, #0b7f99); font-size: .85rem; font-weight: 600; }
 
+/* ---------- Línea de tiempo: ítem que agrupa varios trabajos (licdia-secciones.js cuenta cada uno) ---------- */
+#acercaDe .timeline-lista { margin: .7rem 0 .8rem; padding: 0; list-style: none; }
+#acercaDe .timeline-lista li { margin-bottom: .55rem; font-size: .86rem; line-height: 1.4; }
+#acercaDe .timeline-lista a { color: var(--lv-tinta, #0e1626); font-weight: 600; text-decoration: none; }
+#acercaDe .timeline-lista a:hover { color: var(--lv-acento, #0b7f99); text-decoration: underline; }
+#acercaDe .timeline-lista span { display: block; color: var(--lv-tenue, #66758a); font-size: .8rem; }
+/* styles.css achica el texto de la línea de tiempo (.text-muted a 10px) hasta 1399px: la lista acompaña */
+@media (max-width: 1399px) {
+    #acercaDe .timeline-lista li { font-size: .78rem; }
+    #acercaDe .timeline-lista span { font-size: .68rem; }
+}
+
 /* ---------- Modo oscuro (enhancements.css fuerza colores con !important) ---------- */
 html[data-theme="dark"] body.home .qh-cifras a, html[data-theme="dark"] body.home .qh-linea, html[data-theme="dark"] body.home .qh-proy { background: #0f1829; border-color: #1d2a40; }
 html[data-theme="dark"] body.home .qh-proy { border-left-color: #3fd2f2; }

@@ -70,6 +70,8 @@ for p in PUBS:
 autores_orden = sorted(autores.items(), key=lambda kv: (-kv[1], E.apellido(kv[0])))
 tags_todos = sorted({t for p in PUBS for t in p["tags"]})
 cuenta_linea = Counter(l for p in PUBS for l in p["lineas"])
+# De mayor a menor cantidad de publicaciones, como áreas y sedes; también ordena las tarjetas de la portada
+orden_lineas = sorted(LINEAS, key=lambda c: (-cuenta_linea[c], LINEAS[c]))
 
 total = len(PUBS)
 n_congreso = sum(1 for p in PUBS if p["tipo"] == "congreso")
@@ -221,7 +223,7 @@ opciones_area = "\n                        ".join(
     f'<option value="{attr(a)}">{esc(a)} ({c})</option>' for a, c in areas
 )
 opciones_linea = "\n                        ".join(
-    f'<option value="{c}">{esc(n)} ({cuenta_linea[c]})</option>' for c, n in LINEAS.items()
+    f'<option value="{c}">{esc(LINEAS[c])} ({cuenta_linea[c]})</option>' for c in orden_lineas
 )
 opciones_sede = "\n                        ".join(
     f'<option value="{attr(s)}">{esc(s)} ({c})</option>' for s, c in sedes
@@ -866,8 +868,17 @@ texto, n_pies = re.subn(
 )
 if n_pies != len(LINEAS):
     raise SystemExit(f"portada: {n_pies} tarjetas de línea con pie, se esperaban {len(LINEAS)}")
+
+# Tarjetas de línea (una por renglón) en orden_lineas
+m = re.search(r'<div class="qh-lineas">\n((?:[ \t]*<article class="qh-linea" data-linea="\w+">.*</article>\n)+)', texto)
+if not m:
+    raise SystemExit("portada: no encontré las tarjetas de línea")
+tarjetas = {re.search(r'data-linea="(\w+)"', t).group(1): t for t in m.group(1).splitlines(keepends=True)}
+if set(tarjetas) != set(LINEAS):
+    raise SystemExit(f"portada: tarjetas {sorted(tarjetas)} y LINEAS {sorted(LINEAS)} no coinciden")
+texto = texto[: m.start(1)] + "".join(tarjetas[c] for c in orden_lineas) + texto[m.end(1):]
 portada.write_text(texto, encoding="utf-8")
-print("portada: " + ", ".join(f"{c} {cuenta_linea[c]}" for c in LINEAS))
+print("portada: " + ", ".join(f"{c} {cuenta_linea[c]}" for c in orden_lineas))
 print(
     f"publicaciones: {total} | autores: {len(autores)} | areas: {len(areas)} | sedes: {len(sedes)} | tags: {len(tags_todos)}"
 )

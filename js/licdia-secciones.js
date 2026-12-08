@@ -29,7 +29,11 @@
     // Publicaciones: entradas de la línea de tiempo y el rango de años
     var pubs = document.getElementById('acercaDe');
     if (pubs) {
-        var trabajos = pubs.querySelectorAll('.timeline > li .timeline-panel').length;
+        // Un ítem que agrupa varios trabajos (.timeline-lista, como los pósters de las Jornadas) cuenta cada uno
+        var trabajos = 0;
+        Array.prototype.forEach.call(pubs.querySelectorAll('.timeline > li .timeline-panel'), function (p) {
+            trabajos += p.querySelectorAll('.timeline-lista > li').length || 1;
+        });
         var anios = (pubs.querySelector('.timeline') || pubs).textContent.match(/\b20\d\d\b/g) || [];
         anios = anios.map(Number).sort();
         var rango = anios.length ? (anios[0] === anios[anios.length - 1] ? String(anios[0]) : anios[0] + '–' + anios[anios.length - 1]) : '';
