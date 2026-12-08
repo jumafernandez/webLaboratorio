@@ -19,12 +19,12 @@
         var lineas = portfolio.querySelectorAll('.qh-linea').length;
         var proyectos = portfolio.querySelectorAll('.qh-proy').length;
         var desarrollos = portfolio.querySelectorAll('.portfolio-item').length;
-        rotulo(titulo(portfolio), plural(lineas, 'línea de I+D', 'líneas de I+D') + ' · ' + plural(proyectos, 'proyecto', 'proyectos') +
-            ' · ' + plural(desarrollos, 'desarrollo', 'desarrollos'));
+        rotulo(titulo(portfolio), plural(lineas, 'línea de I+D', 'líneas de I+D') + ' - ' + plural(proyectos, 'proyecto', 'proyectos') +
+            ' - ' + plural(desarrollos, 'desarrollo', 'desarrollos'));
     }
 
     var novedades = document.getElementById('noticias');
-    if (novedades) rotulo(titulo(novedades), 'desde el blog · ' + plural(novedades.querySelectorAll('.bl-nov').length, 'entrada reciente', 'entradas recientes'));
+    if (novedades) rotulo(titulo(novedades), 'desde el blog - ' + plural(novedades.querySelectorAll('.bl-nov').length, 'entrada reciente', 'entradas recientes'));
 
     // Publicaciones: entradas de la línea de tiempo y el rango de años
     var pubs = document.getElementById('acercaDe');
@@ -37,7 +37,7 @@
         var anios = (pubs.querySelector('.timeline') || pubs).textContent.match(/\b20\d\d\b/g) || [];
         anios = anios.map(Number).sort();
         var rango = anios.length ? (anios[0] === anios[anios.length - 1] ? String(anios[0]) : anios[0] + '–' + anios[anios.length - 1]) : '';
-        rotulo(titulo(pubs), plural(trabajos, 'trabajo', 'trabajos') + (rango ? ' · ' + rango : ''));
+        rotulo(titulo(pubs), plural(trabajos, 'trabajo', 'trabajos') + (rango ? ' - ' + rango : ''));
     }
 
     // Cursos y carreras: dos títulos en la misma sección
@@ -47,7 +47,7 @@
         Array.prototype.forEach.call(cursos.querySelectorAll('.portfolio-item'), function (e) { if (!e.closest('.diplo-card')) actividades++; });
         rotulo(titulo(cursos, 0), plural(actividades, 'actividad', 'actividades'));
         var diplos = cursos.querySelectorAll('.diplo-card').length, otras = cursos.querySelectorAll('.carrera-mini').length;
-        rotulo(titulo(cursos, 1), plural(diplos, 'diplomatura del laboratorio', 'diplomaturas del laboratorio') + ' · ' +
+        rotulo(titulo(cursos, 1), plural(diplos, 'diplomatura del laboratorio', 'diplomaturas del laboratorio') + ' - ' +
             plural(otras, 'carrera en la que participa', 'carreras en las que participa'));
     }
 
@@ -67,9 +67,9 @@
         if (cuenta.colaboradores) partes.push(plural(cuenta.colaboradores, 'colaborador externo', 'colaboradores externos'));
         if (cuenta.tesistas) partes.push(plural(cuenta.tesistas, 'tesista', 'tesistas'));
         if (cuenta.pasantes) partes.push(plural(cuenta.pasantes, 'pasante', 'pasantes'));
-        rotulo(titulo(equipo), partes.join(' · '));
+        rotulo(titulo(equipo), partes.join(' - '));
     }
 
     var contacto = document.getElementById('contact');
-    if (contacto) rotulo(titulo(contacto), 'sede Luján · pabellón de laboratorios de informática');
+    if (contacto) rotulo(titulo(contacto), 'sede Luján - pabellón de laboratorios de informática');
 })();

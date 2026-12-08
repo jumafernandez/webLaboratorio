@@ -46,7 +46,7 @@ Daniel Lanson no aparece con afiliación UNLu en OpenAlex (el único Lanson afil
 
 - **Categorización de los tipos de abandono en la educación superior. el caso de la universidad nacional de LUJÁN**  
   Mario Guillermo Oloriz, Juan Manuel Fernández  
-  Congresos CLABES Conferencia Latinoamericana sobre el ABandono de la Educación Superior (Universidad Tecnológica de Panamá) · 1 citas  
+  Congresos CLABES Conferencia Latinoamericana sobre el ABandono de la Educación Superior (Universidad Tecnológica de Panamá) - 1 citas  
   http://revistas.utp.ac.pa/index.php/clabes/article/view/1665
 - **La expansión del sistema universitario argentino: ¿modificó el abandono interanual del sistema?**  
   Juan Manuel Fernández, Mario Guillermo Oloriz, Emma Ferrero  
@@ -81,7 +81,7 @@ Daniel Lanson no aparece con afiliación UNLu en OpenAlex (el único Lanson afil
   http://revistas.utp.ac.pa/index.php/clabes/article/view/1020
 - **Relación entre las características del estudiante al momento de iniciar estudios superiores y el abandono en la Universidad Nacional de Luján durante el período 2000-2010**  
   Mario Guillermo Oloriz, Juan Manuel Fernández  
-  Congresos CLABES Conferencia Latinoamericana sobre el ABandono de la Educación Superior (Universidad Tecnológica de Panamá) · 3 citas  
+  Congresos CLABES Conferencia Latinoamericana sobre el ABandono de la Educación Superior (Universidad Tecnológica de Panamá) - 3 citas  
   http://revistas.utp.ac.pa/index.php/clabes/article/view/864
 - **Superior Impacto Del Programa De “Respaldo A Estudiantes Argentinos” En La Disminución Del Abandono En La Universidad Nacional De Luján**  
   Mario Guillermo Oloriz, Juan Manuel Fernández, R. Rodrı́guez  
@@ -136,7 +136,7 @@ Daniel Lanson no aparece con afiliación UNLu en OpenAlex (el único Lanson afil
   http://repositorio.ufsc.br/xmlui/handle/123456789/89213
 - **RELACIÓN ENTRE EL RENDIMIENTO ACADÉMICO DE LOS INGRESANTES EN CARRERAS DE INGENIERÍA Y EL ABANDONO DE LOS ESTUDIOS UNIVERSITARIOS**  
   Mario Guillermo Oloriz, María Laura Lucchini, Emma Ferrero  
-  LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas) · 2 citas  
+  LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas) - 2 citas  
   http://repositorio.ufsc.br/xmlui/handle/123456789/89199
 
 ### 2005

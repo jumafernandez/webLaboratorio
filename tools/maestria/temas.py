@@ -118,13 +118,13 @@ def main():
     temas_li = "\n".join(
         f'                        <li data-c="{t["curso"]}" data-x="{t["x"]}" data-y="{t["y"]}" data-t="{html.escape(t["tema"])}"'
         f'{" data-ctx=" + chr(34) + html.escape(t["contexto"]) + chr(34) if t["contexto"] else ""}>{html.escape(t["tema"])}'
-        f'{" (" + html.escape(t["contexto"]) + ")" if t["contexto"] else ""} · {html.escape(CORTOS[t["curso"] - 1])}</li>'
+        f'{" (" + html.escape(t["contexto"]) + ")" if t["contexto"] else ""} - {html.escape(CORTOS[t["curso"] - 1])}</li>'
         for t in res["temas"])
     botones = "\n".join(f'                        <button type="button" data-c="{i + 1}" aria-pressed="false">{html.escape(c)}</button>'
                         for i, c in enumerate(CORTOS))
     bloque = f"""{INICIO} (generado por tools/maestria/temas.py; no editar a mano) -->
             <div class="mcd-temas" data-aos="fade-up">
-                <p class="mcd-recorrido-cab">Temas de la maestría <span>{len(res["temas"])} temas · contenidos mínimos · BGE-M3</span></p>
+                <p class="mcd-recorrido-cab">Temas de la maestría <span>{len(res["temas"])} temas - contenidos mínimos - BGE-M3</span></p>
                 <div class="mcd-temas-filtro" role="group" aria-label="Resaltar los temas de un curso">
                     <button type="button" data-c="todos" aria-pressed="true">Todos</button>
 {botones}

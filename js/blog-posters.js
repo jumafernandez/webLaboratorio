@@ -22,7 +22,7 @@
     var visor = el('div', { 'class': 'px-visor', role: 'dialog', 'aria-modal': 'true', 'aria-labelledby': 'px-v-titulo', hidden: '' });
     var lienzo = el('div', { 'class': 'px-v-lienzo' });
     var img = el('img', { alt: '', draggable: 'false' });
-    var ayuda = el('div', { 'class': 'px-v-ayuda' }, 'clic para ampliar · arrastrar para mover · ← → para recorrer');
+    var ayuda = el('div', { 'class': 'px-v-ayuda' }, 'clic para ampliar - arrastrar para mover - ← → para recorrer');
     lienzo.appendChild(img);
     lienzo.appendChild(ayuda);
     var panel = el('div', { 'class': 'px-v-panel' });

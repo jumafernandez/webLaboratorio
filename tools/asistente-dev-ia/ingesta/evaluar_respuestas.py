@@ -190,11 +190,11 @@ def main():
         for p in problemas:
             print(f"        - {p}")
         for p in avisos:
-            print(f"        · aviso: {p}")
+            print(f"        - aviso: {p}")
         if a.verbose or problemas:
             print("        > " + r["texto"].replace("\n", "\n        > "))
     print(f"\n{len(PRUEBAS) - fallas}/{len(PRUEBAS)} respuestas pasan los chequeos"
-          f" · {cache / entrada if entrada else 0:.0%} de los tokens de entrada desde la caché")
+          f" - {cache / entrada if entrada else 0:.0%} de los tokens de entrada desde la caché")
     sys.exit(1 if fallas else 0)
 
 

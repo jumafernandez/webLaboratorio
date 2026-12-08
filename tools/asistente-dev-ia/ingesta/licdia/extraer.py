@@ -115,7 +115,7 @@ def portada(sitio, salida):
         for d in cur.select("a.diplo-card"):
             agregar(salida, "Carrera: " + limpio(d.find(class_="diplo-card-titulo").get_text(" ")),
                     "Diplomatura de posgrado del laboratorio. " + texto_de(d) + "\nSitio: " + d.get("href", ""), "/", "cursosYcarreras")
-        otras = [texto_de(c).replace("\n", " · ") + " (" + c.get("href", "") + ")" for c in cur.select("a.carrera-mini")]
+        otras = [texto_de(c).replace("\n", " - ") + " (" + c.get("href", "") + ")" for c in cur.select("a.carrera-mini")]
         agregar(salida, "Otras carreras en las que participa el laboratorio", "\n".join(otras), "/", "cursosYcarreras")
     eq = s.find(id="team")
     if eq:
@@ -126,7 +126,7 @@ def portada(sitio, salida):
                 grupo = ("Tesistas actuales del laboratorio" if "Tesista" in t else "Pasantes del laboratorio" if "Pasante" in t
                          else "Colaboradores externos del laboratorio" if "Colaborador" in t else "Integrantes del laboratorio (UNLu)")
                 continue
-            personas.setdefault(grupo, []).append(texto_de(e).replace("\n", " · "))
+            personas.setdefault(grupo, []).append(texto_de(e).replace("\n", " - "))
         for g, lista in personas.items():
             agregar(salida, "Equipo: " + g, "\n".join(lista), "/", "team")
     sm = s.find(id="sumate")
@@ -228,7 +228,7 @@ def doc_liminar(salida):
         actual, ancla, partes = h1, "", []
         def cerrar():
             if partes:
-                agregar(salida, "Liminar (documentación): " + (h1 if actual == h1 else h1 + " · " + actual),
+                agregar(salida, "Liminar (documentación): " + (h1 if actual == h1 else h1 + " - " + actual),
                         "\n".join(partes), u, ancla)
         for el in art.find_all(["h2", "p", "li", "td", "pre", "h3"], recursive=True):
             if el.name == "h2":

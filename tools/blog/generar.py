@@ -120,7 +120,7 @@ def tarjeta(e, nivel="h2"):
                         <div class="bl-tarjeta-meta"><span class="bl-chip">{esc(cat_es)}</span>{idioma}<span>{e['fecha'].isoformat()}</span></div>
                         <{nivel}>{esc(e['titulo'])}</{nivel}>
                         <p>{esc(e['resumen'])}</p>
-                        <div class="bl-tarjeta-pie">{esc(e['autores'])} · {e['minutos']} min</div>
+                        <div class="bl-tarjeta-pie">{esc(e['autores'])} - {e['minutos']} min</div>
                     </div>
                 </a>
             </div>"""
@@ -172,7 +172,7 @@ def pagina_entrada(e, todas):
         cat=e["categoria"], cat_nombre=esc(cat), tema=esc(tema),
         idioma_marca='<span class="bl-idioma">EN</span>' if en else "",
         volver="Back to the blog" if en else "Volver al blog",
-        meta=f'{esc(e["autores"])} · {fecha_larga(e)} · {e["minutos"]} {"min read" if en else "min de lectura"}',
+        meta=f'{esc(e["autores"])} - {fecha_larga(e)} - {e["minutos"]} {"min read" if en else "min de lectura"}',
         huella=huella(e), hash_corto=e["hash"][:16],
         huella_nota=("Fingerprint: the 32 bytes of the SHA-256 of this text" if en
                      else "Huella: los 32 bytes del SHA-256 de este texto"),
@@ -223,7 +223,7 @@ def portada(todas):
     elegidas = [e for e in todas if e["categoria"] != "tecnicos"][:EN_PORTADA]
     tarjetas = "\n".join(f"""                <a class="bl-nov" href="/blog/{e['slug']}/">
                     <span class="bl-nov-huella" title="Huella de la entrada: el SHA-256 de su texto">{huella(e)}</span>
-                    <span class="bl-nov-meta">{esc(CATEGORIAS[e['categoria']][0])} · {fecha_larga(e)}</span>
+                    <span class="bl-nov-meta">{esc(CATEGORIAS[e['categoria']][0])} - {fecha_larga(e)}</span>
                     <span class="bl-nov-titulo">{esc(e['titulo'])}</span>
                     <span class="bl-nov-resumen">{esc(e['resumen'])}</span>
                 </a>""" for e in elegidas)

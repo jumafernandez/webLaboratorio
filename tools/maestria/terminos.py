@@ -137,9 +137,9 @@ def main():
         p = (peso[t] - lo) / (hi - lo) if hi > lo else 1
         en = [i + 1 for i, c in enumerate(cursos) if t in c]
         c = en[0] if len(en) == 1 else 0
-        tip = f"{' · '.join(nombres[i - 1] for i in en)} · {df[t]} de {miles} documentos del digesto"
+        tip = f"{' - '.join(nombres[i - 1] for i in en)} - {df[t]} de {miles} documentos del digesto"
         items.append(f'                        <li data-p="{p:.3f}" data-c="{c}" data-df="{df[t]}" '
-                     f'data-cursos="{html.escape(" · ".join(nombres[i - 1] for i in en))}" '
+                     f'data-cursos="{html.escape(" - ".join(nombres[i - 1] for i in en))}" '
                      f'title="{html.escape(tip)}">{html.escape(mostrar(t))}</li>')
     leyenda = "\n".join(f'                        <li data-c="{i}">{html.escape(corto)}</li>'
                         for i, corto in enumerate(CORTOS))

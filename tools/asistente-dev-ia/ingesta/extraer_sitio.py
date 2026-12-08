@@ -89,15 +89,15 @@ def portada(html, secciones):
     for q in sopa.find_all(QUITAR):
         q.decompose()
     url = BASE_URL
-    # Además de section/article/header, los div sueltos del cuerpo: ahí está, por ejemplo, la fila "Inicio · Cursado ·
-    # Días y horarios · Duración", que antes no entraba al índice.
+    # Además de section/article/header, los div sueltos del cuerpo: ahí está, por ejemplo, la fila "Inicio - Cursado -
+    # Días y horarios - Duración", que antes no entraba al índice.
     bloques = [b for b in sopa.find_all(["section", "article", "header", "div"])
                if b.name != "div" or b.parent is sopa.body]
     for bloque in bloques:
         bid = bloque.get("id", "")
         if bid in OMITIR_IDS or bloque.find_parent(["section", "article"]):
             continue
-        titulo = titulo_de(bloque, solo_principales=True) or " · ".join(
+        titulo = titulo_de(bloque, solo_principales=True) or " - ".join(
             limpio(h.get_text(" ")) for h in bloque.find_all(["h3", "h4"], limit=4)) or \
             "Diplomatura de Posgrado en IA Generativa en la Nube"
         # Acordeones: cada ítem es una sección propia (preguntas frecuentes y módulos del plan)

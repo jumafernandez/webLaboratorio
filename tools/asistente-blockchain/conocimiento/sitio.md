@@ -631,7 +631,7 @@ Diplomatura de posgrado · LICDIA · UNLu
  $850.000
  matrícula + 4 cuotas
  ¿Necesitás factura?
- Solicitala por mail a arancelesposgrado@mail.unlu.edu.ar con los siguientes datos:
+ Solicitala por mail a arancelesposgrado@unlu.edu.ar con los siguientes datos:
  Nombre y Apellido 
  CUIT / CUIL 
  Condición IVA 
@@ -657,7 +657,7 @@ Diplomatura de posgrado · LICDIA · UNLu
  CBU 
  0110032720003227770644 
  Importante: enviá el comprobante a
- arancelesposgrado@mail.unlu.edu.ar 
+ arancelesposgrado@unlu.edu.ar 
  indicando nombre, apellido, N.º de documento y carrera/curso .
  Volver
  ¿Querés entrar en 2027?

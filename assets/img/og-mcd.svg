@@ -37,10 +37,10 @@
   <!-- línea separadora -->
   <line x1="80" y1="360" x2="280" y2="360" stroke="#ffd2dc" stroke-width="3" stroke-linecap="round"/>
   <!-- subtítulo -->
-  <text x="80" y="410" font-family="Montserrat, sans-serif" font-weight="600" font-size="28" fill="#ffd2dc">UNLu · FCyT — UADER</text>
+  <text x="80" y="410" font-family="Montserrat, sans-serif" font-weight="600" font-size="28" fill="#ffd2dc">UNLu - FCyT — UADER</text>
   <text x="80" y="445" font-family="Montserrat, sans-serif" font-weight="400" font-size="22" fill="#ffb3c1" fill-opacity="0.85">Posgrado público con validez nacional</text>
-  <text x="80" y="475" font-family="Montserrat, sans-serif" font-weight="400" font-size="22" fill="#ffb3c1" fill-opacity="0.85">Primera cohorte · 2do semestre 2026</text>
+  <text x="80" y="475" font-family="Montserrat, sans-serif" font-weight="400" font-size="22" fill="#ffb3c1" fill-opacity="0.85">Primera cohorte - 2do semestre 2026</text>
   <!-- pildora LICDIA -->
   <rect x="80" y="540" width="200" height="40" rx="20" fill="none" stroke="#ffd2dc" stroke-opacity="0.5" stroke-width="1.5"/>
-  <text x="180" y="567" font-family="Montserrat, sans-serif" font-weight="700" font-size="16" fill="#ffd2dc" text-anchor="middle" letter-spacing="2">LICDIA · UNLu</text>
+  <text x="180" y="567" font-family="Montserrat, sans-serif" font-weight="700" font-size="16" fill="#ffd2dc" text-anchor="middle" letter-spacing="2">LICDIA - UNLu</text>
 </svg>

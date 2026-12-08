@@ -72,7 +72,7 @@
             el('path', { d: 'M' + x0 + ',' + (yb - 4) + 'V' + yb + 'H' + x1 + 'V' + (yb - 4), 'class': 'mcd-rec-tramo' }, ejes);
             var t = el('text', { x: (x0 + x1) / 2, y: yb + 15, 'text-anchor': 'middle', 'class': 'mcd-rec-anio' }, ejes);
             t.textContent = a[1];
-            if (!chico) { var s = el('tspan', { 'class': 'mcd-rec-anio-fecha' }, t); s.textContent = ' · ' + a[2]; }
+            if (!chico) { var s = el('tspan', { 'class': 'mcd-rec-anio-fecha' }, t); s.textContent = ' - ' + a[2]; }
         });
 
         // Barras: ancho = semanas, alto = horas; la tesis es un tramo rayado sin escala de horas
@@ -126,7 +126,7 @@
         filas.forEach(function (o) { o.g.classList.toggle('activo', o === f); o.punto.classList.toggle('activo', o === f); });
         caja.classList.add('enfocado');
         var sub = f.c === 'tesis' ? 'Plazo de defensa: 36 meses desde el fin de la cursada'
-                                  : f.semanas + ' semanas' + (f.inst ? ' · ' + f.inst : '');
+                                  : f.semanas + ' semanas' + (f.inst ? ' - ' + f.inst : '');
         tip.innerHTML = '<span></span><strong></strong><span></span><span></span>';
         tip.children[0].textContent = f.nombre;
         tip.children[1].textContent = f.horas + ' h';

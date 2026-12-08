@@ -93,7 +93,7 @@
             '<canvas class="da-lienzo" aria-hidden="true"></canvas>' +
             '<div class="da-barra">' +
             '  <div class="da-marca"><a class="da-logo" href="/" title="Ir al sitio de LICDIA" aria-label="Ir al sitio de LICDIA"><i class="da-logo-anillo"></i><i class="da-logo-centro"></i></a><span class="da-marca-txt">' +
-            '    <strong>' + esc(T.titulo) + '</strong><span>Asistente · <a class="da-marca-labo" href="/" title="Ir al sitio de LICDIA">LICDIA</a> · UNLu</span></span></div>' +
+            '    <strong>' + esc(T.titulo) + '</strong><span>Asistente - <a class="da-marca-labo" href="/" title="Ir al sitio de LICDIA">LICDIA</a> - UNLu</span></span></div>' +
             '  <div class="da-acciones">' +
             '    <button type="button" class="da-boton-dentro" aria-pressed="false"><span class="da-ojo"></span><span class="da-dentro-txt">Ver por dentro</span></button>' +
             '    <div class="da-selector" role="group" aria-label="Vista de la página">' +
@@ -106,15 +106,15 @@
             '  <p>Es un RAG (generación aumentada por recuperación), ' + esc(T.rag) + '. ' +
             '     Cada paso se actualiza con tu pregunta.</p>' +
             '  <div class="da-paso" data-n="1" data-paso="emb"><h3>Embedding de la pregunta</h3>' +
-            '    <div><span class="da-dato" data-c="emb-modelo"></span> · <span class="da-dato" data-c="dims"></span> dimensiones · <span class="da-dato" data-c="emb-ms">–</span> ms</div>' +
+            '    <div><span class="da-dato" data-c="emb-modelo"></span> - <span class="da-dato" data-c="dims"></span> dimensiones - <span class="da-dato" data-c="emb-ms">–</span> ms</div>' +
             '    <div class="da-vector"></div><div class="da-vector-num">Hacé una pregunta para ver su vector.</div></div>' +
             '  <div class="da-paso" data-n="2" data-paso="rec"><h3>Recuperación</h3>' +
             '    <div>Similitud coseno contra las <span class="da-dato" data-c="n-sec"></span> secciones del sitio; pasan las <span class="da-dato" data-c="k"></span> más cercanas, junto con ' + esc(T.ficha) + '.</div>' +
             '    <table class="da-tabla"></table><div class="da-leyenda"></div></div>' +
             '  <div class="da-paso" data-n="3" data-paso="gen"><h3>Generación</h3>' +
             '    <div>Modelo <span class="da-dato" data-c="llm"></span></div>' +
-            '    <div>Prompt: reglas + ficha + secciones + conversación · <span class="da-dato" data-c="tok-in">–</span> tokens, <span class="da-dato" data-c="tok-cache">–</span> desde la caché</div>' +
-            '    <div>Primer token <span class="da-dato" data-c="ttft">–</span> ms · respuesta <span class="da-dato" data-c="tok-out">–</span> tokens · <span class="da-dato" data-c="tps">–</span> tokens/s</div></div>' +
+            '    <div>Prompt: reglas + ficha + secciones + conversación - <span class="da-dato" data-c="tok-in">–</span> tokens, <span class="da-dato" data-c="tok-cache">–</span> desde la caché</div>' +
+            '    <div>Primer token <span class="da-dato" data-c="ttft">–</span> ms - respuesta <span class="da-dato" data-c="tok-out">–</span> tokens - <span class="da-dato" data-c="tps">–</span> tokens/s</div></div>' +
             '  <div class="da-paso" data-n="4" data-paso="cit"><h3>Citas</h3>' +
             '    <div>Cada afirmación lleva el número de la sección de la que sale. Al tocarlo vas a esa parte del sitio.</div></div>' +
             '</aside>' +
@@ -780,7 +780,7 @@
                     ctx.beginPath(); ctx.moveTo(Q.x, Q.y); ctx.lineTo(x, y); ctx.stroke(); ctx.lineWidth = 1;
                     if (f >= 1 && esc3.k > 0.7) {
                         var lado = p.x >= esc3.cx ? 1 : -1;
-                        etiqueta(id + ' · ' + corto(NODOS[i].titulo, 30) + ' · ' + sims[i].toFixed(2), p.x + lado * 10, p.y - 10 + (k % 2 ? 12 : 0),
+                        etiqueta(id + ' - ' + corto(NODOS[i].titulo, 30) + ' - ' + sims[i].toFixed(2), p.x + lado * 10, p.y - 10 + (k % 2 ? 12 : 0),
                             'rgba(' + NODOS[i].col + ',.95)', lado > 0 ? 'left' : 'right');
                     }
                     // contexto que fluye de la sección al orbe
@@ -817,7 +817,7 @@
         nucleo.addColorStop(1, 'rgba(255,255,255,0)');
         ctx.fillStyle = nucleo; ctx.beginPath(); ctx.arc(esc3.cx, esc3.cy, Rorbe * 0.6, 0, 6.283); ctx.fill();
         var rotulo = estado === 'pensando' ? (t_sec ? 'recuperando contexto' : pregunta ? 'embedding listo' : 'calculando embedding')
-            : estado === 'hablando' ? 'generando · ' + (MAPA.modelo || 'LLM') : MAPA.modelo_embeddings.split('/').pop() + ' · ' + MAPA.dimensiones + ' d';
+            : estado === 'hablando' ? 'generando - ' + (MAPA.modelo || 'LLM') : MAPA.modelo_embeddings.split('/').pop() + ' - ' + MAPA.dimensiones + ' d';
         etiqueta(rotulo, esc3.cx, esc3.cy + Rorbe * 1.9, 'rgba(160,220,255,.75)', 'center');
 
         // 5. Los números del embedding de la pregunta vuelan hacia su lugar en el mapa
