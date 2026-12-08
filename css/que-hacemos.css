@@ -65,9 +65,9 @@
 
 /* ---------- Líneas de I+D ---------- */
 .qh-bajada { max-width: 680px; margin: 0 auto 1.8rem; color: var(--lv-tenue, #66758a); font-size: 1rem; }
-/* Flex y no grilla: si la última fila queda incompleta, sus tarjetas se centran */
+/* Líneas y proyectos van con flex y no con grilla: si la última fila queda incompleta, sus tarjetas se centran */
 .qh-lineas { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.2rem; margin-bottom: 3.4rem; }
-.qh-lineas > .qh-linea { flex: 0 0 calc((100% - 2 * 1.2rem) / 3); min-width: 0; }
+.qh-lineas > .qh-linea, .qh-proyectos > .qh-proy { flex: 0 0 calc((100% - 2 * 1.2rem) / 3); min-width: 0; }
 .qh-linea {
     position: relative; padding: 1.4rem 1.4rem 1.2rem; overflow: hidden;
     border: 1px solid var(--lv-borde, #e3e8ef); border-radius: 16px; background: #fff;
@@ -90,7 +90,7 @@
 #portfolio .qh-pubs:hover { text-decoration: underline; }
 
 /* ---------- Proyectos de I+D+E ---------- */
-.qh-proyectos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; margin-bottom: 3rem; text-align: left; }
+.qh-proyectos { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.2rem; margin-bottom: 3rem; text-align: left; }
 .qh-proy {
     display: flex; flex-direction: column; min-height: 100%; padding: 1.3rem 1.4rem;
     border: 1px solid var(--lv-borde, #e3e8ef); border-left: 4px solid var(--lv-acento, #0b7f99); border-radius: 14px; background: #fff;
@@ -112,13 +112,11 @@ html[data-theme="dark"] body.home .qh-rotulo, html[data-theme="dark"] body.home 
 html[data-theme="dark"] body.home .qh-pieza span { color: #e8f1ff !important; }
 
 @media (max-width: 991.98px) {
-    .qh-proyectos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .qh-lineas > .qh-linea { flex-basis: calc((100% - 1.2rem) / 2); }
+    .qh-lineas > .qh-linea, .qh-proyectos > .qh-proy { flex-basis: calc((100% - 1.2rem) / 2); }
     .qh-cifras { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 575.98px) {
-    .qh-proyectos { grid-template-columns: 1fr; }
-    .qh-lineas > .qh-linea { flex-basis: 100%; }
+    .qh-lineas > .qh-linea, .qh-proyectos > .qh-proy { flex-basis: 100%; }
     .qh-pieza { height: 120px; }
     .qh-pieza.vertical { height: 165px; }
     .qh-cifras b { font-size: 1.8rem; }
