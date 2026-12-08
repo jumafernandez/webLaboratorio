@@ -10,6 +10,14 @@ REPO = pathlib.Path("/home/dp-note/code/teacher/diplomatura/site/webLaboratorio"
 PUBS = [
     dict(
         anio=2026,
+        fecha="Diciembre 2026",
+        tipo="congreso",
+        titulo="Parameter Efficiency or Efficient Full Fine-Tuning? PEFT vs. GaLore",
+        autores="Camilo, M.; Fernández, J. M.; Errecalde, M.",
+        venue="Second South American NLP School. JAIIO, Jornadas Argentinas de Informática, vol. 12, núm. 5, pp. 1-16",
+    ),
+    dict(
+        anio=2026,
         fecha="Noviembre 2026",
         tipo="congreso",
         estado="Comunicación aceptada",
@@ -334,6 +342,7 @@ LINKS = {
     "Plataforma colaborativa, elastica": ("https://doi.org/10.33965/ciawi_ciaca2020_202015l006", "DOI"),
     "Multi-class e-mail classification": ("https://doi.org/10.1007/978-3-031-14599-5_6", "DOI"),
     "Classic and recent (neural) approaches": ("https://sedici.unlp.edu.ar/handle/10915/125140", "SEDICI"),
+    "Parameter Efficiency or Efficient Full Fine-Tuning": ("https://revistas.unlp.edu.ar/JAIIO/article/view/22845", "JAIIO", "JAIIO"),
 }
 
 
