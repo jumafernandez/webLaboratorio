@@ -48,6 +48,22 @@
   <url><loc>https://licdia.unlu.edu.ar/blog/ethereum-mainnet-vs-l2-when-to-use-each-in-2026/</loc><priority>0.6</priority><lastmod>2026-05-27</lastmod></url>
   <url><loc>https://licdia.unlu.edu.ar/blog/supercomputadora-clementina-xxi/</loc><priority>0.6</priority><lastmod>2025-06-18</lastmod></url>
   <!-- BLOG:FIN -->
+  <!-- PROYECTOS:INICIO (lo escribe tools/proyectos/generar.py) -->
+  <url><loc>https://licdia.unlu.edu.ar/proyectos/llm-nube/</loc><priority>0.6</priority><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://licdia.unlu.edu.ar/proyectos/ipac-clementina/</loc><priority>0.6</priority><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://licdia.unlu.edu.ar/proyectos/agentes-neurosimbolicos/</loc><priority>0.6</priority><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://licdia.unlu.edu.ar/proyectos/infraestructura-reproducible/</loc><priority>0.6</priority><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://licdia.unlu.edu.ar/proyectos/extraccion-informacion-ambiental/</loc><priority>0.6</priority><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://licdia.unlu.edu.ar/proyectos/alerta-temprana-mercedes/</loc><priority>0.6</priority><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://licdia.unlu.edu.ar/proyectos/app-asperger/</loc><priority>0.6</priority><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://licdia.unlu.edu.ar/proyectos/sistema-informacion-ambiental-ia/</loc><priority>0.6</priority><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://licdia.unlu.edu.ar/proyectos/clasificacion-correos/</loc><priority>0.6</priority><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://licdia.unlu.edu.ar/proyectos/abandono-unlu/</loc><priority>0.6</priority><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://licdia.unlu.edu.ar/proyectos/sistema-informacion-ambiental/</loc><priority>0.6</priority><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://licdia.unlu.edu.ar/proyectos/base-datos-espaciales-lujan/</loc><priority>0.6</priority><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://licdia.unlu.edu.ar/proyectos/ipc/</loc><priority>0.6</priority><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://licdia.unlu.edu.ar/proyectos/ensenanza-programacion/</loc><priority>0.6</priority><lastmod>2026-12-08</lastmod></url>
+  <!-- PROYECTOS:FIN -->
   <url><loc>https://licdia.unlu.edu.ar/dev-ia/docentes/petrocelli/</loc><priority>0.6</priority><lastmod>2026-06-02</lastmod></url>
   <url><loc>https://licdia.unlu.edu.ar/dev-ia/docentes/fernandez/</loc><priority>0.6</priority><lastmod>2026-06-02</lastmod></url>
   <url><loc>https://licdia.unlu.edu.ar/dev-ia/docentes/matuk/</loc><priority>0.6</priority><lastmod>2026-06-02</lastmod></url>

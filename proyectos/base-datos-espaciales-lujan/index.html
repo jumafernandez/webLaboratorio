@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Base de datos espaciales del Municipio de Luján — Proyectos del LICDIA</title>
+    <meta name="description" content="Diseño e implementación de una Base de datos espaciales con PostgreSQL + PostGIS para el soporte a la operatoria en diferentes áreas del Municipio de Luján y un visor de mapas con Geoserver + Leaflet para el despliegue y visualización interactiva de la información." />
+    <link rel="canonical" href="https://licdia.unlu.edu.ar/proyectos/base-datos-espaciales-lujan/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Base de datos espaciales del Municipio de Luján" />
+    <meta property="og:description" content="Diseño e implementación de una Base de datos espaciales con PostgreSQL + PostGIS para el soporte a la operatoria en diferentes áreas del Municipio de Luján y un visor de mapas con Geoserver + Leaflet para el despliegue y visualización interactiva de la información." />
+    <meta property="og:url" content="https://licdia.unlu.edu.ar/proyectos/base-datos-espaciales-lujan/" />
+    <meta property="og:image" content="https://licdia.unlu.edu.ar/assets/img/licdia-logo-circulo.webp" />
+    <meta name="twitter:card" content="summary" />
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ResearchProject",
+ "name": "Base de datos espaciales del Municipio de Luján",
+ "url": "https://licdia.unlu.edu.ar/proyectos/base-datos-espaciales-lujan/",
+ "description": "Diseño e implementación de una Base de datos espaciales con PostgreSQL + PostGIS para el soporte a la operatoria en diferentes áreas del Municipio de Luján y un visor de mapas con Geoserver + Leaflet para el despliegue y visualización interactiva de la información.",
+ "startDate": "2023",
+ "endDate": "2024",
+ "funder": {
+  "@type": "Organization",
+  "name": "Universidad Nacional de Luján (institución beneficiaria)"
+ },
+ "parentOrganization": {
+  "@type": "Organization",
+  "name": "LICDIA - Universidad Nacional de Luján",
+  "url": "https://licdia.unlu.edu.ar/"
+ },
+ "member": [
+  {
+   "@type": "Person",
+   "name": "Mg. Juan Manuel Fernández"
+  },
+  {
+   "@type": "Person",
+   "name": "Dr. Daniel Lanson"
+  },
+  {
+   "@type": "Person",
+   "name": "Ángel Gallozo"
+  }
+ ]
+}
+    </script>
+    <link rel="icon" type="image/x-icon" href="/assets/img/logo.ico" />
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('licdia-theme');
+                if (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) t = 'dark';
+                if (t === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+            } catch (e) { }
+        })();
+    </script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Montserrat:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="/css/enhancements.css" rel="stylesheet" />
+    <link href="/css/blog.css" rel="stylesheet" />
+    <link href="/css/proyectos.css?v=2026-12-08b" rel="stylesheet" />
+    <script src="/js/enhancements.min.js" defer></script>
+</head>
+<body class="blog proyecto">
+    <nav class="navbar navbar-expand-lg navbar-dark bl-nav" lang="es">
+        <div class="container">
+            <a class="navbar-brand" href="/"><span class="bl-logo" aria-hidden="true"><i class="bl-logo-anillo"></i><i class="bl-logo-centro"></i></span>LICDIA<small>UNLu</small></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navBlog" aria-controls="navBlog" aria-expanded="false" aria-label="Abrir el menú">Menú</button>
+            <div class="collapse navbar-collapse" id="navBlog">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="/">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/publicaciones/">Publicaciones</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/blog/">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/dev-ia/">IA Generativa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/blockchain-dev/">Blockchain</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/maestria-ciencia-datos/">Maestría</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <article>
+        <header class="bl-cabecera bl-cabecera-entrada" data-cat="transferencia">
+            <div class="container bl-angosto">
+                <a class="bl-volver" href="/#proyectos">← Proyectos del laboratorio</a>
+                <p class="bl-rotulo"><span class="bl-chip">Proyecto de transferencia</span><span>Finalizado - 2023-2024</span></p>
+                <h1>Base de datos espaciales del Municipio de Luján</h1>
+                <p class="bl-bajada">Fondo de Innovación Tecnológica de Buenos Aires (FITBA) 2023, línea temática Gobiernos locales, proyecto 13C</p>
+                <p class="bl-meta">Director: Mg. Juan Manuel Fernández</p>
+            </div>
+        </header>
+
+        <main class="bl-entrada" data-cat="transferencia">
+            <div class="container bl-angosto">
+                <dl class="pr-ficha">
+                    <div><dt>Tipo</dt><dd>Proyecto de transferencia</dd></div>
+                    <div><dt>Convocatoria</dt><dd>Fondo de Innovación Tecnológica de Buenos Aires (FITBA) 2023, línea temática Gobiernos locales, proyecto 13C</dd></div>
+                    <div><dt>Acto administrativo</dt><dd>RESO-2023-506-GDEBA-MPCEITGP</dd></div>
+                    <div><dt>Institución</dt><dd>Universidad Nacional de Luján (institución beneficiaria)</dd></div>
+                    <div><dt>Articulación</dt><dd>Municipio de Luján (adoptante)</dd></div>
+                    <div><dt>Vigencia</dt><dd>2023 – 2024</dd></div>
+                    <div><dt>Código</dt><dd>FITBA-13C</dd></div>
+                    <div><dt>Inicio efectivo</dt><dd>26 de enero de 2024</dd></div>
+                    <div><dt>Líneas de I+D</dt><dd><a href="/publicaciones/?linea=imagenes">Imágenes y datos geoespaciales</a></dd></div>
+                </dl>
+                <div class="bl-texto">
+                    <h2>El proyecto</h2>
+                    <p>Diseño e implementación de una Base de datos espaciales con PostgreSQL + PostGIS para el soporte a la operatoria en diferentes áreas del Municipio de Luján y un visor de mapas con Geoserver + Leaflet para el despliegue y visualización interactiva de la información.</p>
+                    <h2>Objetivos</h2>
+                    <p>El proyecto se propone desarrollar e integrar múltiples herramientas existentes para desarrollar una solución tecnológica a medida del Municipio de Luján: una base de datos espaciales disponible para su uso en los diferentes procedimientos de la gestión pública municipal.</p>
+                    <p>Dicha base de datos espacial tiene como requerimiento principal la posibilidad de:</p>
+                    <ul><li>Consultar sus datos por parte de los usuarios a través de las herramientas que permitan realizar las tareas requeridas por los procedimientos de cada área;</li><li>Editar los datos por parte de los usuarios habilitados para ello (responsables de los mismos)</li><li>Publicar los datos ordenados en el portal de datos abiertos, con protocolo de consulta estandarizado para el uso de terceros (API).</li></ul>
+                    <h2>Etapas del proyecto</h2>
+                    <ol><li>Relevamiento de requisitos puntuales para el desarrollo del sistema.</li><li>Diseño y puesta en marcha en CIDETIC de la base de datos espaciales. (Tecnologías PostgreSQL y PostGIS, entre otras).</li><li>Integración y personalización de soluciones referentes a SIG pre-existentes. (Tecnologías QGIS, GeoServer, Leaflet, CMS, OpenLayers, entre otras).</li><li>Pruebas y puesta a punto del software en CIDETIC.</li><li>Instalación en la infraestructura municipal.</li><li>Capacitación al personal del Municipio que utilizará el sistema.</li><li>Adaptación del software en función de potenciales requisitos tardíos que pudieran surgir en las capacitaciones.</li></ol>
+                    <h2 id="visor">Visor de mapas</h2><div class="pr-embed pr-embed-mapa"><iframe src="https://visor-mapas-lujan-89eed1.gitlab.io/" title="Visor de mapas del Municipio de Luján" loading="lazy"></iframe></div>
+                </div>
+                <section class="pr-seccion" id="equipo"><h2>Equipo</h2><h3>Dirección</h3><ul class="pr-personas"><li class="pr-persona"><img src="/assets/img/team/1.jpg" alt="" loading="lazy"><span class="pr-nombre">Mg. Juan Manuel Fernández</span><span class="pr-rol">Director</span></li></ul><h3>Integrantes</h3><ul class="pr-personas"><li class="pr-persona"><img src="/assets/img/team/5.jpg" alt="" loading="lazy"><span class="pr-nombre">Dr. Daniel Lanson</span></li><li class="pr-persona"><img src="/assets/img/team/19.jpg" alt="" loading="lazy"><span class="pr-nombre">Ángel Gallozo</span></li></ul></section>
+
+            </div>
+        </main>
+    </article>
+
+    <footer class="bl-pie" lang="es">
+        <div class="container text-center">
+            <p>LICDIA - Laboratorio de Investigación en Ciencia de Datos e Inteligencia Artificial</p>
+            <p>Departamento de Ciencias Básicas - Universidad Nacional de Luján</p>
+            <p class="mt-3 mb-0"><a href="/">Inicio</a> - <a href="/publicaciones/">Publicaciones</a> - <a href="/blog/">Blog</a> - <a href="/blog/feed.xml">RSS</a></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

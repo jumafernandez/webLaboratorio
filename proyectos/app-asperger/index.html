@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sistema de Información y Acompañamiento para Personas con Síndrome de Asperger — Proyectos del LICDIA</title>
+    <meta name="description" content="El presente proyecto se desarrolla en articulación con la Asociación Asperger Argentina, con el objetivo de mejorar el acceso a información confiable, actualizada y organizada sobre tratamientos, centros de atención, profesionales especializados y espacios adaptados para personas con Síndrome de…" />
+    <link rel="canonical" href="https://licdia.unlu.edu.ar/proyectos/app-asperger/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Sistema de Información y Acompañamiento para Personas con Síndrome de Asperger: desarrollo de una aplicación móvil en articulación con la Asociación Asperger Argentina" />
+    <meta property="og:description" content="El presente proyecto se desarrolla en articulación con la Asociación Asperger Argentina, con el objetivo de mejorar el acceso a información confiable, actualizada y organizada sobre tratamientos, centros de atención, profesionales especializados y espacios adaptados para personas con Síndrome de…" />
+    <meta property="og:url" content="https://licdia.unlu.edu.ar/proyectos/app-asperger/" />
+    <meta property="og:image" content="https://licdia.unlu.edu.ar/assets/img/licdia-logo-circulo.webp" />
+    <meta name="twitter:card" content="summary" />
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ResearchProject",
+ "name": "Sistema de Información y Acompañamiento para Personas con Síndrome de Asperger: desarrollo de una aplicación móvil en articulación con la Asociación Asperger Argentina",
+ "url": "https://licdia.unlu.edu.ar/proyectos/app-asperger/",
+ "description": "El presente proyecto se desarrolla en articulación con la Asociación Asperger Argentina, con el objetivo de mejorar el acceso a información confiable, actualizada y organizada sobre tratamientos, centros de atención, profesionales especializados y espacios adaptados para personas con Síndrome de…",
+ "startDate": "2026-09",
+ "endDate": "2029-09",
+ "funder": {
+  "@type": "Organization",
+  "name": "Universidad Nacional de Luján"
+ },
+ "parentOrganization": {
+  "@type": "Organization",
+  "name": "LICDIA - Universidad Nacional de Luján",
+  "url": "https://licdia.unlu.edu.ar/"
+ },
+ "member": [
+  {
+   "@type": "Person",
+   "name": "APU José Racker"
+  },
+  {
+   "@type": "Person",
+   "name": "Mg. Juan Manuel Fernández"
+  },
+  {
+   "@type": "Person",
+   "name": "Gustavo José Croch"
+  },
+  {
+   "@type": "Person",
+   "name": "Julián Gerardo Elsesser"
+  },
+  {
+   "@type": "Person",
+   "name": "Ignacio Mova"
+  },
+  {
+   "@type": "Person",
+   "name": "Dr. David Petrocelli"
+  },
+  {
+   "@type": "Person",
+   "name": "Valentín Giaccone"
+  },
+  {
+   "@type": "Person",
+   "name": "David Ezequiel Ken"
+  },
+  {
+   "@type": "Person",
+   "name": "Carla Sofía Ludovico"
+  },
+  {
+   "@type": "Person",
+   "name": "Federico Sebastián Rizzo"
+  },
+  {
+   "@type": "Person",
+   "name": "Priscila Redondo"
+  },
+  {
+   "@type": "Person",
+   "name": "Jesús Ressia"
+  },
+  {
+   "@type": "Person",
+   "name": "Pilar Tejeda"
+  }
+ ]
+}
+    </script>
+    <link rel="icon" type="image/x-icon" href="/assets/img/logo.ico" />
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('licdia-theme');
+                if (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) t = 'dark';
+                if (t === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+            } catch (e) { }
+        })();
+    </script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Montserrat:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="/css/enhancements.css" rel="stylesheet" />
+    <link href="/css/blog.css" rel="stylesheet" />
+    <link href="/css/proyectos.css?v=2026-12-08b" rel="stylesheet" />
+    <script src="/js/enhancements.min.js" defer></script>
+</head>
+<body class="blog proyecto">
+    <nav class="navbar navbar-expand-lg navbar-dark bl-nav" lang="es">
+        <div class="container">
+            <a class="navbar-brand" href="/"><span class="bl-logo" aria-hidden="true"><i class="bl-logo-anillo"></i><i class="bl-logo-centro"></i></span>LICDIA<small>UNLu</small></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navBlog" aria-controls="navBlog" aria-expanded="false" aria-label="Abrir el menú">Menú</button>
+            <div class="collapse navbar-collapse" id="navBlog">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="/">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/publicaciones/">Publicaciones</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/blog/">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/dev-ia/">IA Generativa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/blockchain-dev/">Blockchain</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/maestria-ciencia-datos/">Maestría</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <article>
+        <header class="bl-cabecera bl-cabecera-entrada" data-cat="extension">
+            <div class="container bl-angosto">
+                <a class="bl-volver" href="/#proyectos">← Proyectos del laboratorio</a>
+                <p class="bl-rotulo"><span class="bl-chip">Proyecto de extensión</span><span>Vigente - 2026-2029</span></p>
+                <h1>Sistema de Información y Acompañamiento para Personas con Síndrome de Asperger: desarrollo de una aplicación móvil en articulación con la Asociación Asperger Argentina</h1>
+                <p class="bl-bajada">Convocatoria General 2026 a Proyectos y Acciones de Extensión (Disposición DSECEXT 6/26)</p>
+                <p class="bl-meta">Director: APU José Racker - Codirector: Mg. Juan Manuel Fernández</p>
+            </div>
+        </header>
+
+        <main class="bl-entrada" data-cat="extension">
+            <div class="container bl-angosto">
+                <dl class="pr-ficha">
+                    <div><dt>Tipo</dt><dd>Proyecto de extensión</dd></div>
+                    <div><dt>Convocatoria</dt><dd>Convocatoria General 2026 a Proyectos y Acciones de Extensión (Disposición DSECEXT 6/26)</dd></div>
+                    <div><dt>Aval departamental</dt><dd>Disposición DISPPCD-T 78/2026, ratificada por Disposición DISPCD-T 147/2026</dd></div>
+                    <div><dt>Institución</dt><dd>Universidad Nacional de Luján</dd></div>
+                    <div><dt>Articulación</dt><dd>Asociación Asperger Argentina</dd></div>
+                    <div><dt>Vigencia</dt><dd>Septiembre 2026 – Septiembre 2029</dd></div>
+                </dl>
+                <div class="bl-texto">
+                    <h2>Resumen</h2>
+                    <p>El presente proyecto se desarrolla en articulación con la Asociación Asperger Argentina, con el objetivo de mejorar el acceso a información confiable, actualizada y organizada sobre tratamientos, centros de atención, profesionales especializados y espacios adaptados para personas con Síndrome de Asperger.</p>
+                    <p>En la actualidad, gran parte de esta información se encuentra dispersa, desactualizada o de difícil acceso, lo que dificulta la toma de decisiones por parte de las personas dentro del espectro autista, sus familias y su entorno. En este contexto, el proyecto propone el diseño y desarrollo de una aplicación móvil que centralice y facilite el acceso a recursos relevantes, incorporando criterios de usabilidad, accesibilidad y organización de la información.</p>
+                    <p>La iniciativa será llevada adelante por un equipo de docentes y estudiantes de la Licenciatura en Sistemas de Información, en conjunto con la Asociación Asperger Argentina, que participará activamente en la definición de contenidos, validación de la información y orientación sobre las necesidades específicas de la población destinataria. De este modo, el proyecto articula el desarrollo tecnológico con el conocimiento especializado de la organización, garantizando la pertinencia y calidad de la información ofrecida.</p>
+                    <p>Se prevé una metodología de trabajo iterativa, con instancias de relevamiento, diseño, desarrollo y validación progresiva con usuarios, lo que permitirá ajustar la aplicación en función de su uso real. Asimismo, el proyecto constituye una instancia formativa para estudiantes, quienes podrán participar en un entorno de desarrollo aplicado a una problemática social concreta.</p>
+                    <p>Como resultado, se espera obtener una aplicación móvil funcional en su versión inicial, validada por la comunidad usuaria, con potencial de crecimiento y actualización continua. A mediano plazo, se aspira a consolidar una herramienta de referencia que contribuya a mejorar la accesibilidad a la información y a fortalecer los procesos de inclusión de personas con Síndrome de Asperger.</p>
+                    <h2>Objetivos</h2>
+                    <p><strong>Objetivo general.</strong> Diseñar y desarrollar una aplicación móvil que facilite el acceso a información confiable, organizada y actualizada sobre recursos, servicios y orientaciones vinculadas al Trastorno del Espectro Autista (TEA), en articulación con la Asociación Asperger Argentina, con el propósito de mejorar la accesibilidad a la información y contribuir a la inclusión de las personas destinatarias.</p>
+                    <p><strong>Objetivos específicos.</strong></p>
+                    <ul><li>Relevar, en conjunto con la Asociación Asperger Argentina y sus profesionales, las necesidades de información de la población destinataria, así como las fuentes y tipos de contenidos a incorporar en la aplicación.</li><li>Definir los requisitos funcionales y no funcionales de la aplicación móvil, considerando criterios de usabilidad, accesibilidad y organización de la información.</li><li>Diseñar la arquitectura y la interfaz de la aplicación, priorizando una experiencia de usuario clara, simple y accesible.</li><li>Desarrollar una versión inicial (MVP) de la aplicación móvil, incorporando funcionalidades de consulta y acceso a información relevante.</li><li>Validar la aplicación mediante instancias de prueba con usuarios y con la Asociación Asperger Argentina, incluyendo la revisión de contenidos por parte de sus profesionales, a fin de realizar ajustes y mejoras.</li><li>Generar instancias de documentación y transferencia que permitan la sostenibilidad y evolución futura de la aplicación.</li></ul>
+                    <h2>Metodología</h2>
+                    <p>La metodología de trabajo se organizará en etapas secuenciales y articuladas, combinando un enfoque de desarrollo iterativo con instancias de relevamiento y validación en conjunto con la Asociación Asperger Argentina.</p>
+                    <p>En una primera etapa, se realizará el relevamiento de necesidades de la población destinataria, en articulación con la Asociación y sus profesionales, a fin de identificar los tipos de información, fuentes relevantes y criterios de validación de contenidos. Este proceso incluirá reuniones de trabajo y entrevistas con referentes de la organización.</p>
+                    <p>A partir de este relevamiento, se procederá a la definición de los requisitos funcionales y no funcionales de la aplicación, considerando aspectos vinculados a la usabilidad, accesibilidad y organización de la información. Sobre esta base, se desarrollará el diseño de la arquitectura del sistema y de la interfaz de usuario.</p>
+                    <p>El desarrollo de la aplicación se llevará adelante de manera iterativa, mediante ciclos de construcción, prueba y ajuste, lo que permitirá incorporar mejoras progresivas en función del feedback recibido. Este enfoque favorecerá la adaptación de la herramienta a las necesidades reales de los usuarios.</p>
+                    <p>Asimismo, se prevén instancias de validación con la Asociación Asperger Argentina, incluyendo la revisión de contenidos por parte de sus profesionales y pruebas de uso orientadas a evaluar la funcionalidad y la accesibilidad de la aplicación.</p>
+                    <p>Finalmente, se contemplan actividades de documentación y transferencia, con el objetivo de garantizar la sostenibilidad del proyecto y facilitar su evolución futura. La metodología propuesta articula el trabajo técnico con la participación de la organización, promoviendo un proceso de desarrollo orientado al contexto y a las necesidades de la comunidad.</p>
+                </div>
+                <section class="pr-seccion" id="equipo"><h2>Equipo</h2><h3>Dirección</h3><ul class="pr-personas"><li class="pr-persona"><img src="/assets/img/team/racker.jpeg" alt="" loading="lazy"><span class="pr-nombre">APU José Racker</span><span class="pr-rol">Director</span></li><li class="pr-persona"><img src="/assets/img/team/1.jpg" alt="" loading="lazy"><span class="pr-nombre">Mg. Juan Manuel Fernández</span><span class="pr-rol">Codirector</span></li></ul><h3>Integrantes</h3><ul class="pr-personas"><li class="pr-persona"><span class="pr-iniciales" aria-hidden="true">GC</span><span class="pr-nombre">Gustavo José Croch</span></li><li class="pr-persona"><span class="pr-iniciales" aria-hidden="true">JE</span><span class="pr-nombre">Julián Gerardo Elsesser</span></li><li class="pr-persona"><span class="pr-iniciales" aria-hidden="true">IM</span><span class="pr-nombre">Ignacio Mova</span></li><li class="pr-persona"><img src="/assets/img/team/24.jpg" alt="" loading="lazy"><span class="pr-nombre">Dr. David Petrocelli</span></li></ul><h3>Estudiantes</h3><ul class="pr-personas"><li class="pr-persona"><span class="pr-iniciales" aria-hidden="true">VG</span><span class="pr-nombre">Valentín Giaccone</span></li><li class="pr-persona"><span class="pr-iniciales" aria-hidden="true">DK</span><span class="pr-nombre">David Ezequiel Ken</span></li><li class="pr-persona"><span class="pr-iniciales" aria-hidden="true">CL</span><span class="pr-nombre">Carla Sofía Ludovico</span></li><li class="pr-persona"><span class="pr-iniciales" aria-hidden="true">FR</span><span class="pr-nombre">Federico Sebastián Rizzo</span></li><li class="pr-persona"><span class="pr-iniciales" aria-hidden="true">PR</span><span class="pr-nombre">Priscila Redondo</span></li><li class="pr-persona"><span class="pr-iniciales" aria-hidden="true">JR</span><span class="pr-nombre">Jesús Ressia</span></li><li class="pr-persona"><span class="pr-iniciales" aria-hidden="true">PT</span><span class="pr-nombre">Pilar Tejeda</span></li></ul></section>
+
+            </div>
+        </main>
+    </article>
+
+    <footer class="bl-pie" lang="es">
+        <div class="container text-center">
+            <p>LICDIA - Laboratorio de Investigación en Ciencia de Datos e Inteligencia Artificial</p>
+            <p>Departamento de Ciencias Básicas - Universidad Nacional de Luján</p>
+            <p class="mt-3 mb-0"><a href="/">Inicio</a> - <a href="/publicaciones/">Publicaciones</a> - <a href="/blog/">Blog</a> - <a href="/blog/feed.xml">RSS</a></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Desarrollo de un sistema para la obtención automática de datos para el Índice de Precios al Consumidor de la Provincia de Buenos Aires — Proyectos del LICDIA</title>
+    <meta name="description" content="El Índice de Precios al Consumidor (IPC) mide la variación en el tiempo de los precios de bienes y servicios representativos del gasto de consumo de los hogares de una zona determinada, en comparación con los precios vigentes en el año base. De esta forma, la variación de este índice entre dos…" />
+    <link rel="canonical" href="https://licdia.unlu.edu.ar/proyectos/ipc/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Desarrollo de un sistema para la obtención automática de datos para el Índice de Precios al Consumidor de la Provincia de Buenos Aires" />
+    <meta property="og:description" content="El Índice de Precios al Consumidor (IPC) mide la variación en el tiempo de los precios de bienes y servicios representativos del gasto de consumo de los hogares de una zona determinada, en comparación con los precios vigentes en el año base. De esta forma, la variación de este índice entre dos…" />
+    <meta property="og:url" content="https://licdia.unlu.edu.ar/proyectos/ipc/" />
+    <meta property="og:image" content="https://licdia.unlu.edu.ar/assets/img/licdia-logo-circulo.webp" />
+    <meta name="twitter:card" content="summary" />
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ResearchProject",
+ "name": "Desarrollo de un sistema para la obtención automática de datos para el Índice de Precios al Consumidor de la Provincia de Buenos Aires",
+ "url": "https://licdia.unlu.edu.ar/proyectos/ipc/",
+ "description": "El Índice de Precios al Consumidor (IPC) mide la variación en el tiempo de los precios de bienes y servicios representativos del gasto de consumo de los hogares de una zona determinada, en comparación con los precios vigentes en el año base. De esta forma, la variación de este índice entre dos…",
+ "startDate": "2024-01",
+ "endDate": "2025-01",
+ "parentOrganization": {
+  "@type": "Organization",
+  "name": "LICDIA - Universidad Nacional de Luján",
+  "url": "https://licdia.unlu.edu.ar/"
+ },
+ "member": [
+  {
+   "@type": "Person",
+   "name": "Dr. Marcelo Errecalde"
+  },
+  {
+   "@type": "Person",
+   "name": "Dra. Leticia Cagnina"
+  },
+  {
+   "@type": "Person",
+   "name": "Mg. Juan Manuel Fernández"
+  },
+  {
+   "@type": "Person",
+   "name": "Hugo Arce"
+  },
+  {
+   "@type": "Person",
+   "name": "Nahuel Bargas"
+  },
+  {
+   "@type": "Person",
+   "name": "Marcos Bosnic"
+  }
+ ]
+}
+    </script>
+    <link rel="icon" type="image/x-icon" href="/assets/img/logo.ico" />
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('licdia-theme');
+                if (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) t = 'dark';
+                if (t === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+            } catch (e) { }
+        })();
+    </script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Montserrat:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="/css/enhancements.css" rel="stylesheet" />
+    <link href="/css/blog.css" rel="stylesheet" />
+    <link href="/css/proyectos.css?v=2026-12-08b" rel="stylesheet" />
+    <script src="/js/enhancements.min.js" defer></script>
+</head>
+<body class="blog proyecto">
+    <nav class="navbar navbar-expand-lg navbar-dark bl-nav" lang="es">
+        <div class="container">
+            <a class="navbar-brand" href="/"><span class="bl-logo" aria-hidden="true"><i class="bl-logo-anillo"></i><i class="bl-logo-centro"></i></span>LICDIA<small>UNLu</small></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navBlog" aria-controls="navBlog" aria-expanded="false" aria-label="Abrir el menú">Menú</button>
+            <div class="collapse navbar-collapse" id="navBlog">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="/">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/publicaciones/">Publicaciones</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/blog/">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/dev-ia/">IA Generativa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/blockchain-dev/">Blockchain</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/maestria-ciencia-datos/">Maestría</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <article>
+        <header class="bl-cabecera bl-cabecera-entrada" data-cat="transferencia">
+            <div class="container bl-angosto">
+                <a class="bl-volver" href="/#proyectos">← Proyectos del laboratorio</a>
+                <p class="bl-rotulo"><span class="bl-chip">Proyecto de transferencia</span><span>Finalizado - 2024-2025</span></p>
+                <h1>Desarrollo de un sistema para la obtención automática de datos para el Índice de Precios al Consumidor de la Provincia de Buenos Aires</h1>
+                <p class="bl-bajada">Línea Soluciones Innovadoras para desafíos de software, Edición 2023, del Ministerio de Ciencia, Tecnología e Innovación de la Nación y la Fundación Dr. Manuel Sadosky</p>
+                
+            </div>
+        </header>
+
+        <main class="bl-entrada" data-cat="transferencia">
+            <div class="container bl-angosto">
+                <dl class="pr-ficha">
+                    <div><dt>Tipo</dt><dd>Proyecto de transferencia</dd></div>
+                    <div><dt>Convocatoria</dt><dd>Línea Soluciones Innovadoras para desafíos de software, Edición 2023, del Ministerio de Ciencia, Tecnología e Innovación de la Nación y la Fundación Dr. Manuel Sadosky</dd></div>
+                    <div><dt>Articulación</dt><dd>Dirección Provincial de Estadística de la Provincia de Buenos Aires y Universidad Nacional de San Luis (presentación conjunta)</dd></div>
+                    <div><dt>Vigencia</dt><dd>Enero 2024 – Enero 2025</dd></div>
+                </dl>
+                <div class="bl-texto">
+                    <h2>Relevancia del IPC</h2>
+                    <p>El Índice de Precios al Consumidor (IPC) mide la variación en el tiempo de los precios de bienes y servicios representativos del gasto de consumo de los hogares de una zona determinada, en comparación con los precios vigentes en el año base. De esta forma, la variación de este índice entre dos momentos en el tiempo constituye el índice de inflación para el territorio analizado.</p>
+                    <p>Esto es de suma importancia ya que permite analizar aspectos sociales relevantes que terminan impactando en la estabilidad económica del país, por ejemplo, el índice de pobreza o el nivel de poder adquisitivo. Las estadísticas que se obtienen del IPC contribuyen a la detección rápida y sencilla de las variaciones en los costos de productos y servicios. Además, es de gran ayuda para estimar el consumo y la calidad de vida de los ciudadanos. Por medio del IPC se logran realizar mediciones geográficas sobre las zonas del país/provincia/ciudad más y menos costosas. También aporta información valiosa para revisar las cláusulas salariales y así asegurar una vida digna a todos los ciudadanos.</p>
+                    <h2>Objetivos</h2>
+                    <p><strong>Objetivo general.</strong> El objetivo general de este proyecto es desarrollar una herramienta de software que permita obtener automáticamente más y mejores datos a partir del relevamiento automático de los precios de la canasta seleccionada publicados en internet a efectos de contar con valores actualizados en todo momento para el cálculo del Índice de Precios al Consumidor de la Provincia de Buenos Aires, lo cual permitirá enriquecer de manera sustancial el indicador, mejorando la calidad y cantidad de datos utilizados para su cálculo.</p>
+                    <p><strong>Objetivos específicos.</strong></p>
+                    <ul><li>Relevar e identificar los sitios web de grandes cadenas de comercialización, así como pequeños y medianos comercios de distintas áreas de la provincia de Buenos Aires, que publiquen precios de los artículos que componen la canasta del IPC-PBA. Seleccionar un subconjunto representativo de los mismos que conformarán la muestra de informantes que serán relevados periódicamente por el sistema.</li><li>Desarrollar piezas de software que permitan recopilar e integrar los productos de la canasta, sus respectivos atributos (marca, modelo, gramaje, entre otros) así como sus precios. Desarrollar controles de calidad, normalización, consistencia y actualización de dichos datos. Teniendo en cuenta la finalidad última de que este proceso sea sostenible en el tiempo.</li><li>Diseñar y consolidar una base de datos centralizada con todos los orígenes de datos que permita realizar diferentes análisis de los datos disponibles.</li><li>De forma complementaria, desarrollar una pieza de software que permita un monitoreo periódico de la web, reconociendo diferentes oferentes de productos de la canasta a efectos de robustecer los orígenes de datos disponibles.</li><li>Entrenar modelos de aprendizaje automático con el objetivo de descubrir patrones de comportamiento de los datos disponibles tales como análisis de tendencias generales y particulares de los precios, cambio de presentación/formato de los productos de la canasta, disponibilidad/faltantes de productos, etc.</li></ul>
+                    <h2 id="diagnostico">Diagnóstico que justifica el proyecto</h2><p>En la actualidad, los relevamientos de precios necesarios para el cálculo del IPC-PBA, se realizan, en su gran mayoría, de forma presencial. A tal fin, equipos de encuestadores recorren mensualmente comercios/locales de informantes -previamente seleccionados con criterios estadísticos- para recopilar la información de precios. Por otra parte, se utilizan también precios publicados en internet correspondientes a distintos bienes y servicios especiales (paquetes turísticos, por ejemplo), que se relevan manualmente y/o por otras vías, desde distintas estaciones de trabajo.</p><p>La metodología utilizada es cada vez más compleja de llevar a cabo, por las distancias que debe recorrer cada relevador hasta llegar a los locales informantes, la no respuesta de los comerciantes y, sobretodo, el tiempo que demanda completar los formularios de forma manual (el tiempo promedio que le conlleva a un encuestador relevar los precios en un super/hipermercado es de 3 hs). Si bien sigue dando resultados satisfactorios, se considera que implementando este proyecto se podría mejorar radicalmente la calidad, cantidad y representatividad de los datos utilizados en el cálculo del IPC-PBA.</p><p>Actualmente el relevamiento para el estudio del IPC-PBA se hace de manera manual y el desarrollo de este proyecto permitiría complementar la información recolectada presencialmente con la que se obtenga automáticamente. Así, al menos inicialmente, no está previsto que esta reingeniería del proceso reemplace la metodología aplicada actualmente, sino que la complementaría para robustecer el operativo, sobre todo teniendo en cuenta que se estima que para 2025 el comercio electrónico representará al 15% de las ventas totales en Argentina.</p>
+                    <h2 id="utilidad">Utilidad del sistema</h2><div class="pr-embed pr-embed-video"><iframe src="https://www.youtube.com/embed/yi8zIPffS4Q" title="Utilidad del sistema (video)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+                    <h2 id="capturas">Vista desde dentro del sistema</h2><div class="pr-galeria"><a href="/assets/img/ipc-fotos/1.jpg" target="_blank" rel="noopener"><picture><source srcset="/assets/img/ipc-fotos/1.webp" type="image/webp"><img src="/assets/img/ipc-fotos/1.jpg" alt="Captura 1 del sistema" loading="lazy"></picture></a><a href="/assets/img/ipc-fotos/2.jpg" target="_blank" rel="noopener"><picture><source srcset="/assets/img/ipc-fotos/2.webp" type="image/webp"><img src="/assets/img/ipc-fotos/2.jpg" alt="Captura 2 del sistema" loading="lazy"></picture></a><a href="/assets/img/ipc-fotos/3.jpg" target="_blank" rel="noopener"><picture><source srcset="/assets/img/ipc-fotos/3.webp" type="image/webp"><img src="/assets/img/ipc-fotos/3.jpg" alt="Captura 3 del sistema" loading="lazy"></picture></a><a href="/assets/img/ipc-fotos/4.jpg" target="_blank" rel="noopener"><picture><source srcset="/assets/img/ipc-fotos/4.webp" type="image/webp"><img src="/assets/img/ipc-fotos/4.jpg" alt="Captura 4 del sistema" loading="lazy"></picture></a><a href="/assets/img/ipc-fotos/5.jpg" target="_blank" rel="noopener"><picture><source srcset="/assets/img/ipc-fotos/5.webp" type="image/webp"><img src="/assets/img/ipc-fotos/5.jpg" alt="Captura 5 del sistema" loading="lazy"></picture></a><a href="/assets/img/ipc-fotos/6.jpg" target="_blank" rel="noopener"><picture><source srcset="/assets/img/ipc-fotos/6.webp" type="image/webp"><img src="/assets/img/ipc-fotos/6.jpg" alt="Captura 6 del sistema" loading="lazy"></picture></a></div>
+                </div>
+                <section class="pr-seccion" id="equipo"><h2>Equipo</h2><h3>Grupo de I+D</h3><ul class="pr-personas"><li class="pr-persona"><img src="/assets/img/team/13.jpg" alt="" loading="lazy"><span class="pr-nombre">Dr. Marcelo Errecalde</span><span class="pr-inst">LIDIC, Universidad Nacional de San Luis</span></li><li class="pr-persona"><img src="/assets/img/team/14.jpg" alt="" loading="lazy"><span class="pr-nombre">Dra. Leticia Cagnina</span><span class="pr-inst">LIDIC, Universidad Nacional de San Luis</span></li><li class="pr-persona"><img src="/assets/img/team/1.jpg" alt="" loading="lazy"><span class="pr-nombre">Mg. Juan Manuel Fernández</span></li></ul><h3>Dirección Provincial de Estadística</h3><ul class="pr-personas"><li class="pr-persona"><span class="pr-iniciales" aria-hidden="true">HA</span><span class="pr-nombre">Hugo Arce</span></li><li class="pr-persona"><span class="pr-iniciales" aria-hidden="true">NB</span><span class="pr-nombre">Nahuel Bargas</span></li><li class="pr-persona"><span class="pr-iniciales" aria-hidden="true">MB</span><span class="pr-nombre">Marcos Bosnic</span></li></ul></section>
+
+            </div>
+        </main>
+    </article>
+
+    <footer class="bl-pie" lang="es">
+        <div class="container text-center">
+            <p>LICDIA - Laboratorio de Investigación en Ciencia de Datos e Inteligencia Artificial</p>
+            <p>Departamento de Ciencias Básicas - Universidad Nacional de Luján</p>
+            <p class="mt-3 mb-0"><a href="/">Inicio</a> - <a href="/publicaciones/">Publicaciones</a> - <a href="/blog/">Blog</a> - <a href="/blog/feed.xml">RSS</a></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

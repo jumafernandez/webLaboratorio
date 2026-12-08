@@ -2,10 +2,12 @@
 
 Lee solo el sitio publicado, así que sirve igual sobre el repo que sobre /var/www/html de la VM (ver
 despliegue/reindexar.sh, que lo corre a diario en la VM):
-- la portada: presentación y cifras, líneas de I+D con sus trabajos, proyectos y el texto de sus ventanas,
-  desarrollos, cursos, carreras, equipo por grupos, «Sumate» y contacto;
+- la portada: presentación y cifras, líneas de I+D con sus trabajos, la lista de proyectos, desarrollos, cursos,
+  carreras, equipo por grupos, «Sumate» y contacto;
+- las páginas de los proyectos (/proyectos/<slug>/, las genera tools/proyectos/generar.py): ficha, cada apartado,
+  equipo y publicaciones vinculadas;
 - /publicaciones/ y las entradas del blog (los pósters de las Jornadas, uno por sección);
-- las páginas propias: proyectos, Liminar, LidIA y su instructivo, Normativa y el director;
+- las páginas propias: los cursos del proyecto de enseñanza, Liminar, LidIA y su instructivo, Normativa y el director;
 - los subsitios: la documentación de Liminar (GitHub Pages, por HTTP), la Diplomatura en Blockchain, la Maestría y la
   Diplomatura en IA Generativa (sus secciones salen de indice/, que hay que extraer antes con extraer_sitio.py).
 Los bloques largos se cortan en tramos con el mismo título, como en la extracción de la diplomatura.
@@ -40,9 +42,7 @@ def texto_de(el):
             partes.append("\n")
     return "\n".join(x for x in (limpio(x) for x in "".join(partes).split("\n")) if x)
 
-PAGINAS_PROYECTO = {"LLM": "Proyecto LLM en la nube", "ipc": "Proyecto IPC", "fitba-13c": "Proyecto fitba-13c",
-                    "proyecto-enseñanza": "Proyecto de enseñanza de programación",
-                    "proyecto-enseñanza/ia": "Curso de IA para escuelas secundarias",
+PAGINAS_PROYECTO = {"proyecto-enseñanza/ia": "Curso de IA para escuelas secundarias",
                     "proyecto-enseñanza/juego": "Curso de videojuegos para escuelas secundarias",
                     "proyecto-enseñanza/web": "Curso de programación web para escuelas secundarias",
                     # desarrollos y páginas propias del laboratorio
@@ -89,7 +89,7 @@ def portada(sitio, salida):
         desc = limpio(ln.find("p").get_text(" ")) if ln.find("p") else ""
         trabajos = [limpio(li.get_text(" ")) + " (" + (li.find("a") or {}).get("href", "") + ")" for li in ln.select("li")]
         agregar(salida, "Línea de I+D: " + nombre, desc + "\nTrabajos de la línea: " + "; ".join(trabajos) + ".", "/", "lineas")
-    # Proyectos de I+D+E: la lista completa (las páginas y ventanas de cada uno se extraen aparte)
+    # Proyectos de I+D+E: la lista completa (la página de cada uno se extrae aparte)
     proys = [limpio(a.select_one(".qh-proy-titulo").get_text(" ")) + " (" + a.get("href", "") + ")" for a in s.select("a.qh-proy")]
     if proys:
         agregar(salida, "Proyectos de I+D+E del laboratorio", "\n".join(proys), "/", "portfolio")
@@ -106,21 +106,6 @@ def portada(sitio, salida):
             agregar(salida, "Desarrollo: " + t, "Desarrollo del laboratorio. " + "; ".join(f"{k}: {v}" for k, v in enl.items()) + ".",
                     "/", "desarrollos")
         agregar(salida, "Desarrollos del laboratorio", "\n".join(lista), "/", "desarrollos")
-    # Cada línea y proyecto: el texto de su ventana (las tarjetas solo traen el título)
-    for m in s.select("div.portfolio-modal"):
-        cuerpo = m.find(class_="modal-body")
-        if not cuerpo:
-            continue
-        t = limpio(cuerpo.find(["h2", "h3"]).get_text(" ")) if cuerpo.find(["h2", "h3"]) else ""
-        cat = ""
-        for li in cuerpo.select("ul.list-inline li"):
-            if "Categoría" in li.get_text():
-                cat = limpio(li.get_text(" ").replace("Categoría:", ""))
-        for x in cuerpo.select("ul.list-inline"):
-            x.decompose()
-        nombre = ("Línea de I+D" if "Líneas" in cat else "Proyecto") + ": " + t.capitalize() if t.isupper() else \
-            ("Línea de I+D" if "Líneas" in cat else "Proyecto") + ": " + t
-        agregar(salida, nombre, texto_de(cuerpo), "/", m.get("id", ""))
     cur = s.find(id="cursosYcarreras")
     if cur:
         cursos = []
@@ -297,6 +282,60 @@ def diplomatura_ia(salida):
         agregar(salida, "Diplomatura en IA Generativa: " + x["titulo"], x["texto"], x["url"], x.get("ancla", ""), x.get("tipo", "texto"))
 
 
+def proyectos(sitio, salida):
+    """Desde las páginas de proyectos (las genera tools/proyectos/generar.py): una sección con la ficha, una por
+    apartado del texto, una con el equipo y otra con las publicaciones vinculadas."""
+    for f in sorted((sitio / "proyectos").glob("*/index.html")):
+        s = BeautifulSoup(f.read_text(encoding="utf-8"), "html.parser")
+        if not s.select_one("dl.pr-ficha") or not s.select_one("h1"):
+            continue
+        titulo = "Proyecto: " + limpio(s.select_one("h1").get_text(" "))
+        url = f"/proyectos/{f.parent.name}/"
+        estado = s.select_one(".bl-rotulo")
+        meta = s.select_one(".bl-meta")
+        ficha = [limpio(d.find("dt").get_text(" ")) + ": " + limpio(d.find("dd").get_text(" "))
+                 for d in s.select("dl.pr-ficha > div")]
+        cabecera = ["Proyecto del LICDIA (" + limpio(estado.get_text(" - ")) + ")." if estado else "Proyecto del LICDIA."]
+        if meta:
+            cabecera.append(limpio(meta.get_text(" ")) + ".")
+        agregar(salida, titulo, "\n".join(cabecera + ficha), url)
+        # Cada apartado del texto (Resumen, Objetivos, Metodología, ...) por separado
+        bloque, nombre, ancla = [], "", ""
+        for el in list(s.select_one(".bl-texto").children) + [None]:
+            if el is None or getattr(el, "name", None) == "h2":
+                if bloque:
+                    contenido = BeautifulSoup("".join(str(x) for x in bloque), "html.parser")
+                    enlaces = [f"{limpio(a.get_text(' '))}: {a['href']}" for a in contenido.find_all("a", href=True)
+                               if limpio(a.get_text(" "))]
+                    for t in contenido(QUITAR):
+                        t.decompose()
+                    texto = texto_de(contenido) or ""
+                    if enlaces and nombre in ("Enlaces", "Cursos"):
+                        texto = "\n".join(enlaces)
+                    agregar(salida, f"{titulo}: {nombre}" if nombre else titulo, texto, url, ancla)
+                if el is not None:
+                    bloque, nombre, ancla = [], limpio(el.get_text(" ")), el.get("id", "")
+            elif isinstance(el, Tag):
+                bloque.append(el)
+        eq = s.find(id="equipo")
+        if eq:
+            grupos = []
+            for h3 in eq.find_all("h3"):
+                gente = []
+                for li in h3.find_next_sibling("ul").select("li.pr-persona"):
+                    extra = [limpio(x.get_text(" ")) for x in li.select(".pr-rol, .pr-inst")]
+                    gente.append(limpio(li.select_one(".pr-nombre").get_text(" ")) + (f" ({', '.join(extra)})" if extra else ""))
+                grupos.append(limpio(h3.get_text(" ")) + ": " + "; ".join(gente) + ".")
+            agregar(salida, titulo + ": Equipo", "\n".join(grupos), url, "equipo")
+        pubs = s.find(id="publicaciones")
+        if pubs:
+            items = []
+            for li in pubs.select("ol.pr-pubs > li"):
+                campos = [limpio(x.get_text(" ")) for x in li.select(".pr-pub-tipo, .pr-pub-titulo, .pr-pub-autores, .pr-pub-sede")]
+                items.append(". ".join(campos) + ".")
+            agregar(salida, titulo + ": Publicaciones vinculadas", "\n".join(items), url, "publicaciones")
+
+
 def paginas_proyecto(sitio, salida):
     for carpeta, nombre in PAGINAS_PROYECTO.items():
         ruta = sitio / carpeta / "index.html"
@@ -324,6 +363,7 @@ def main():
     portada(sitio, salida)
     publicaciones(sitio, salida)
     blog(sitio, salida)
+    proyectos(sitio, salida)
     paginas_proyecto(sitio, salida)
     doc_liminar(salida)
     subsitios(sitio, salida)

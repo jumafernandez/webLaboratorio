@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sistema de Información Ambiental Integrada de Luján. Versión 3.0 — Proyectos del LICDIA</title>
+    <meta name="description" content="Proyecto de extensión del LICDIA (Universidad Nacional de Luján). Convocatoria Anual UNLu 2026 a Proyectos de Extensión (Disposición DSECEXT 6/2026)." />
+    <link rel="canonical" href="https://licdia.unlu.edu.ar/proyectos/sistema-informacion-ambiental-ia/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Sistema de Información Ambiental Integrada de Luján. Versión 3.0: actualización de interfaces, conexión con nuevas fuentes externas e implementación de funcionalidades basadas en inteligencia artificial" />
+    <meta property="og:description" content="Proyecto de extensión del LICDIA (Universidad Nacional de Luján). Convocatoria Anual UNLu 2026 a Proyectos de Extensión (Disposición DSECEXT 6/2026)." />
+    <meta property="og:url" content="https://licdia.unlu.edu.ar/proyectos/sistema-informacion-ambiental-ia/" />
+    <meta property="og:image" content="https://licdia.unlu.edu.ar/assets/img/licdia-logo-circulo.webp" />
+    <meta name="twitter:card" content="summary" />
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ResearchProject",
+ "name": "Sistema de Información Ambiental Integrada de Luján. Versión 3.0: actualización de interfaces, conexión con nuevas fuentes externas e implementación de funcionalidades basadas en inteligencia artificial",
+ "url": "https://licdia.unlu.edu.ar/proyectos/sistema-informacion-ambiental-ia/",
+ "description": "Proyecto de extensión del LICDIA (Universidad Nacional de Luján). Convocatoria Anual UNLu 2026 a Proyectos de Extensión (Disposición DSECEXT 6/2026).",
+ "startDate": "2026-11",
+ "funder": {
+  "@type": "Organization",
+  "name": "Universidad Nacional de Luján (Departamento de Ciencias Sociales)"
+ },
+ "parentOrganization": {
+  "@type": "Organization",
+  "name": "LICDIA - Universidad Nacional de Luján",
+  "url": "https://licdia.unlu.edu.ar/"
+ },
+ "member": [
+  {
+   "@type": "Person",
+   "name": "Dr. Daniel Lanson"
+  },
+  {
+   "@type": "Person",
+   "name": "Mg. Juan Manuel Fernández"
+  },
+  {
+   "@type": "Person",
+   "name": "Alicia N. Iglesias"
+  },
+  {
+   "@type": "Person",
+   "name": "Adriana Rosenfeld"
+  },
+  {
+   "@type": "Person",
+   "name": "Marcelo Claudio Mojica"
+  },
+  {
+   "@type": "Person",
+   "name": "Guillermo Ruben Cherencio"
+  },
+  {
+   "@type": "Person",
+   "name": "Leonardo Di Franco"
+  },
+  {
+   "@type": "Person",
+   "name": "Mario Gerardo Perello"
+  },
+  {
+   "@type": "Person",
+   "name": "Kevin Neiel Monti"
+  },
+  {
+   "@type": "Person",
+   "name": "Delfina Belén Villarreal"
+  },
+  {
+   "@type": "Person",
+   "name": "Gabriela Alejandra Macchiarulo"
+  },
+  {
+   "@type": "Person",
+   "name": "Mateo Cadenazzo"
+  },
+  {
+   "@type": "Person",
+   "name": "Mauricio Dominguez Provenzano"
+  },
+  {
+   "@type": "Person",
+   "name": "Rocío Camila Nieto"
+  },
+  {
+   "@type": "Person",
+   "name": "Matías Costante"
+  }
+ ]
+}
+    </script>
+    <link rel="icon" type="image/x-icon" href="/assets/img/logo.ico" />
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('licdia-theme');
+                if (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) t = 'dark';
+                if (t === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+            } catch (e) { }
+        })();
+    </script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Montserrat:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="/css/enhancements.css" rel="stylesheet" />
+    <link href="/css/blog.css" rel="stylesheet" />
+    <link href="/css/proyectos.css?v=2026-12-08b" rel="stylesheet" />
+    <script src="/js/enhancements.min.js" defer></script>
+</head>
+<body class="blog proyecto">
+    <nav class="navbar navbar-expand-lg navbar-dark bl-nav" lang="es">
+        <div class="container">
+            <a class="navbar-brand" href="/"><span class="bl-logo" aria-hidden="true"><i class="bl-logo-anillo"></i><i class="bl-logo-centro"></i></span>LICDIA<small>UNLu</small></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navBlog" aria-controls="navBlog" aria-expanded="false" aria-label="Abrir el menú">Menú</button>
+            <div class="collapse navbar-collapse" id="navBlog">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="/">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/publicaciones/">Publicaciones</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/blog/">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/dev-ia/">IA Generativa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/blockchain-dev/">Blockchain</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/maestria-ciencia-datos/">Maestría</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <article>
+        <header class="bl-cabecera bl-cabecera-entrada" data-cat="extension">
+            <div class="container bl-angosto">
+                <a class="bl-volver" href="/#proyectos">← Proyectos del laboratorio</a>
+                <p class="bl-rotulo"><span class="bl-chip">Proyecto de extensión</span><span>Vigente</span></p>
+                <h1>Sistema de Información Ambiental Integrada de Luján. Versión 3.0: actualización de interfaces, conexión con nuevas fuentes externas e implementación de funcionalidades basadas en inteligencia artificial</h1>
+                <p class="bl-bajada">Convocatoria Anual UNLu 2026 a Proyectos de Extensión (Disposición DSECEXT 6/2026)</p>
+                <p class="bl-meta">Director: Dr. Daniel Lanson - Codirector: Mg. Juan Manuel Fernández</p>
+            </div>
+        </header>
+
+        <main class="bl-entrada" data-cat="extension">
+            <div class="container bl-angosto">
+                <dl class="pr-ficha">
+                    <div><dt>Tipo</dt><dd>Proyecto de extensión</dd></div>
+                    <div><dt>Convocatoria</dt><dd>Convocatoria Anual UNLu 2026 a Proyectos de Extensión (Disposición DSECEXT 6/2026)</dd></div>
+                    <div><dt>Aprobación</dt><dd>Resolución RESHCS 681/2026 (aval: Disposición DISPCD-CS 219/2026)</dd></div>
+                    <div><dt>Institución</dt><dd>Universidad Nacional de Luján (Departamento de Ciencias Sociales)</dd></div>
+                    <div><dt>Vigencia</dt><dd>3 años (aprobado en noviembre de 2026)</dd></div>
+                    <div><dt>Líneas de I+D</dt><dd><a href="/publicaciones/?linea=imagenes">Imágenes y datos geoespaciales</a></dd></div>
+                </dl>
+                <div class="bl-texto">
+                    <h2 id="enlaces">Enlaces</h2>
+                    <ul><li><a href="https://siai-lujan.unlu.edu.ar/" target="_blank" rel="noopener">Sistema de Información Ambiental Integrada de Luján</a></li></ul>
+                </div>
+                <section class="pr-seccion" id="equipo"><h2>Equipo</h2><h3>Dirección</h3><ul class="pr-personas"><li class="pr-persona"><img src="/assets/img/team/5.jpg" alt="" loading="lazy"><span class="pr-nombre">Dr. Daniel Lanson</span><span class="pr-rol">Director</span></li><li class="pr-persona"><img src="/assets/img/team/1.jpg" alt="" loading="lazy"><span class="pr-nombre">Mg. Juan Manuel Fernández</span><span class="pr-rol">Codirector</span></li></ul><h3>Integrantes</h3><ul class="pr-personas"><li class="pr-persona"><span class="pr-iniciales" aria-hidden="true">AI</span><span class="pr-nombre">Alicia N. Iglesias</span></li><li class="pr-persona"><span class="pr-iniciales" aria-hidden="true">AR</span><span class="pr-nombre">Adriana Rosenfeld</span></li><li class="pr-persona"><span class="pr-iniciales" aria-hidden="true">MM</span><span class="pr-nombre">Marcelo Claudio Mojica</span></li><li class="pr-persona"><span class="pr-iniciales" aria-hidden="true">GC</span><span class="pr-nombre">Guillermo Ruben Cherencio</span></li><li class="pr-persona"><span class="pr-iniciales" aria-hidden="true">LF</span><span class="pr-nombre">Leonardo Di Franco</span></li><li class="pr-persona"><span class="pr-iniciales" aria-hidden="true">MP</span><span class="pr-nombre">Mario Gerardo Perello</span></li><li class="pr-persona"><span class="pr-iniciales" aria-hidden="true">KM</span><span class="pr-nombre">Kevin Neiel Monti</span></li><li class="pr-persona"><span class="pr-iniciales" aria-hidden="true">DV</span><span class="pr-nombre">Delfina Belén Villarreal</span></li><li class="pr-persona"><span class="pr-iniciales" aria-hidden="true">GM</span><span class="pr-nombre">Gabriela Alejandra Macchiarulo</span></li><li class="pr-persona"><span class="pr-iniciales" aria-hidden="true">MC</span><span class="pr-nombre">Mateo Cadenazzo</span></li><li class="pr-persona"><span class="pr-iniciales" aria-hidden="true">MP</span><span class="pr-nombre">Mauricio Dominguez Provenzano</span></li><li class="pr-persona"><span class="pr-iniciales" aria-hidden="true">RN</span><span class="pr-nombre">Rocío Camila Nieto</span></li><li class="pr-persona"><span class="pr-iniciales" aria-hidden="true">MC</span><span class="pr-nombre">Matías Costante</span></li></ul></section>
+
+            </div>
+        </main>
+    </article>
+
+    <footer class="bl-pie" lang="es">
+        <div class="container text-center">
+            <p>LICDIA - Laboratorio de Investigación en Ciencia de Datos e Inteligencia Artificial</p>
+            <p>Departamento de Ciencias Básicas - Universidad Nacional de Luján</p>
+            <p class="mt-3 mb-0"><a href="/">Inicio</a> - <a href="/publicaciones/">Publicaciones</a> - <a href="/blog/">Blog</a> - <a href="/blog/feed.xml">RSS</a></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

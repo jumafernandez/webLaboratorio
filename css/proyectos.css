@@ -47,13 +47,27 @@
 .pr-pub-acciones { font-size: .84rem; }
 .pr-mas { margin: 1.2rem 0 0; font-size: .9rem; }
 
+/* Material propio de cada proyecto: presentación, video, visor de mapas, capturas y cursos */
+.pr-embed { position: relative; margin: 0 0 2rem; aspect-ratio: 16 / 9; border: 1px solid var(--bl-borde); border-radius: 14px; overflow: hidden; background: var(--bl-fondo-2); }
+.pr-embed-diapos { aspect-ratio: 960 / 569; }
+.pr-embed-mapa { aspect-ratio: 4 / 3; }
+.pr-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pr-galeria { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; margin: 0 0 2rem; }
+.pr-galeria img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border: 1px solid var(--bl-borde); border-radius: 10px; }
+.bl-texto .pr-cursos { padding: 0; list-style: none; }
+.pr-cursos li { margin: 0 0 .7rem; text-align: left; }
+.pr-cursos a { display: flex; align-items: center; gap: .9rem; padding: .85rem 1rem; border: 1px solid var(--bl-borde); border-radius: 12px; background: var(--bl-fondo-2); text-decoration: none; }
+.pr-cursos i { flex: 0 0 auto; width: 1.4rem; color: var(--bl-cat-osc); text-align: center; }
+.bl-texto blockquote footer { margin-top: -.4rem; font: 500 .74rem var(--bl-mono); letter-spacing: .06em; text-transform: uppercase; }
+
 [data-theme="dark"] .pr-ficha { background: #0f1829; }
-[data-theme="dark"] .pr-persona { background: #0f1829; }
-[data-theme="dark"] .pr-rol, [data-theme="dark"] .pr-pub-tipo, [data-theme="dark"] .pr-estado, [data-theme="dark"] .pr-iniciales { color: var(--bl-cat); }
+[data-theme="dark"] .pr-persona, [data-theme="dark"] .pr-cursos a { background: #0f1829; }
+[data-theme="dark"] .pr-rol, [data-theme="dark"] .pr-pub-tipo, [data-theme="dark"] .pr-estado, [data-theme="dark"] .pr-iniciales, [data-theme="dark"] .pr-cursos i { color: var(--bl-cat); }
 
 @media (max-width: 575.98px) {
     .pr-ficha { grid-template-columns: 1fr; }
     .pr-ficha > div:nth-child(odd) { border-right: 0; }
     .pr-ficha > div:nth-last-child(-n+2) { border-bottom: 1px solid var(--bl-borde); }
     .pr-ficha > div:last-child { border-bottom: 0; }
+    .pr-galeria { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
