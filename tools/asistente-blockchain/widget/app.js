@@ -81,7 +81,7 @@ panel.innerHTML = `
   <canvas class="bcw-fondo" aria-hidden="true"></canvas>
   <div class="bcw-head">
     <span class="bcw-logo">⛓️</span>
-    <div class="bcw-id"><div class="bcw-title">Diplomatura en Blockchain</div><div class="bcw-sub">Juego · LICDIA · UNLu <span class="bcw-ai" hidden>· con Claude</span></div></div>
+    <div class="bcw-id"><div class="bcw-title">Diplomatura en Blockchain</div><div class="bcw-sub">Juego · LICDIA · <span style="text-transform:none">UNLu</span> <span class="bcw-ai" hidden>· con Claude</span></div></div>
     <div class="bcw-progress-slot"></div>
     <button class="bcw-badge bcw-llama" type="button" aria-expanded="false" aria-controls="bcw-redpop" aria-label="DEMO · cadena simulada. Qué red usa el juego" title="¿Qué red usa el juego?"><span class="bcw-btxt">DEMO · cadena simulada</span><span class="bcw-bq" aria-hidden="true">?</span></button>
     <button class="bcw-iconbtn bcw-home" type="button" aria-label="Mapa del juego" title="Mapa del juego">🗺️</button>

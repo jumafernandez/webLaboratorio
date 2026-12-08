@@ -147,7 +147,8 @@
     if (cont && !header.querySelector('.bc-rotulo')) {
         var rotulo = document.createElement('p');
         rotulo.className = 'bc-rotulo';
-        rotulo.textContent = 'Diplomatura de posgrado · LICDIA · UNLu';
+        // UNLu va sin text-transform: el rótulo está en mayúsculas y la u final es minúscula
+        rotulo.innerHTML = 'Diplomatura de posgrado · LICDIA · <span style="text-transform:none">UNLu</span>';
         cont.insertBefore(rotulo, cont.firstChild);
     }
     function cadena() {
