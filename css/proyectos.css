@@ -1,0 +1,59 @@
+/* Páginas de proyectos (/proyectos/<slug>/): sobre blog.css. Las genera tools/proyectos/generar.py. */
+
+[data-cat="investigacion"] { --bl-cat: #3fd2f2; --bl-cat-osc: #0b7f99; }
+[data-cat="extension"] { --bl-cat: #3fcf8e; --bl-cat-osc: #16855a; }
+[data-cat="transferencia"] { --bl-cat: #f5b942; --bl-cat-osc: #9a6a08; }
+
+/* Ficha: datos formales del proyecto */
+.pr-ficha {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0;
+    margin: 0 0 2.4rem; border: 1px solid var(--bl-borde); border-radius: 14px; overflow: hidden;
+    background: var(--bl-fondo-2);
+}
+.pr-ficha > div { padding: .85rem 1.1rem; border-bottom: 1px solid var(--bl-borde); }
+.pr-ficha > div:nth-child(odd) { border-right: 1px solid var(--bl-borde); }
+.pr-ficha > div:nth-last-child(-n+2) { border-bottom: 0; }
+.pr-ficha > div:last-child:nth-child(odd) { grid-column: 1 / -1; border-right: 0; }
+.pr-ficha dt { margin-bottom: .2rem; color: var(--bl-tenue); font: 500 .7rem var(--bl-mono); letter-spacing: .1em; text-transform: uppercase; }
+.pr-ficha dd { margin: 0; color: var(--bl-tinta); font-size: .93rem; line-height: 1.45; }
+
+/* Secciones fuera del texto corrido: equipo y publicaciones */
+.pr-seccion { margin-top: 2.8rem; }
+.pr-seccion h2 { margin: 0 0 1rem; color: var(--bl-tinta); font: 600 1.55rem/1.25 var(--bl-titulo); letter-spacing: -.01em; }
+.pr-seccion h3 { margin: 1.4rem 0 .8rem; color: var(--bl-tenue); font: 500 .74rem var(--bl-mono); letter-spacing: .12em; text-transform: uppercase; }
+
+.pr-personas { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 1rem; margin: 0; padding: 0; list-style: none; }
+.pr-persona {
+    display: grid; grid-template-columns: 56px 1fr; grid-template-rows: auto auto auto; column-gap: .8rem; align-items: center;
+    padding: .75rem .85rem; border: 1px solid var(--bl-borde); border-radius: 12px; background: var(--bl-fondo);
+}
+.pr-persona img, .pr-iniciales {
+    grid-row: 1 / span 3; width: 56px; height: 56px; border-radius: 50%; object-fit: cover;
+    border: 2px solid color-mix(in srgb, var(--bl-cat) 55%, transparent);
+}
+.pr-iniciales { display: flex; align-items: center; justify-content: center; background: var(--bl-fondo-2); color: var(--bl-cat-osc); font: 600 1rem var(--bl-titulo); }
+.pr-nombre { color: var(--bl-tinta); font-weight: 600; font-size: .9rem; line-height: 1.25; }
+.pr-rol { color: var(--bl-cat-osc); font: 500 .72rem var(--bl-mono); letter-spacing: .06em; text-transform: uppercase; }
+.pr-inst { color: var(--bl-tenue); font-size: .76rem; line-height: 1.3; }
+
+.pr-pubs { margin: 0; padding: 0; list-style: none; counter-reset: none; }
+.pr-pubs li { display: flex; flex-direction: column; gap: .2rem; padding: 1rem 0; border-bottom: 1px solid var(--bl-borde); }
+.pr-pubs li:first-child { padding-top: 0; }
+.pr-pub-tipo { color: var(--bl-cat-osc); font: 500 .7rem var(--bl-mono); letter-spacing: .1em; text-transform: uppercase; }
+.pr-pub-titulo { color: var(--bl-tinta); font-weight: 600; line-height: 1.35; }
+.pr-estado { align-self: flex-start; padding: .1rem .55rem; border-radius: 999px; background: color-mix(in srgb, var(--bl-cat) 16%, transparent); color: var(--bl-cat-osc); font-size: .74rem; }
+.pr-pub-autores { color: var(--bl-texto); font-size: .88rem; }
+.pr-pub-sede { color: var(--bl-tenue); font-size: .84rem; line-height: 1.4; }
+.pr-pub-acciones { font-size: .84rem; }
+.pr-mas { margin: 1.2rem 0 0; font-size: .9rem; }
+
+[data-theme="dark"] .pr-ficha { background: #0f1829; }
+[data-theme="dark"] .pr-persona { background: #0f1829; }
+[data-theme="dark"] .pr-rol, [data-theme="dark"] .pr-pub-tipo, [data-theme="dark"] .pr-estado, [data-theme="dark"] .pr-iniciales { color: var(--bl-cat); }
+
+@media (max-width: 575.98px) {
+    .pr-ficha { grid-template-columns: 1fr; }
+    .pr-ficha > div:nth-child(odd) { border-right: 0; }
+    .pr-ficha > div:nth-last-child(-n+2) { border-bottom: 1px solid var(--bl-borde); }
+    .pr-ficha > div:last-child { border-bottom: 0; }
+}

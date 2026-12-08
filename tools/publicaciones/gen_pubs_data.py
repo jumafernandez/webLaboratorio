@@ -19,6 +19,9 @@ LINEAS = {
     "lenguaje": "Modelos de lenguaje abiertos",
 }
 
+# Cada publicación lleva en `proyectos` los slugs de los proyectos del laboratorio a los que pertenece (puede ser
+# más de uno, o ninguno). Los slugs y las páginas de cada proyecto están en tools/proyectos/.
+
 # tipo: congreso | revista | poster | libro
 PUBS = [
     dict(
@@ -29,6 +32,7 @@ PUBS = [
         autores="Camilo, M.; Fernández, J. M.; Errecalde, M.",
         venue="Second South American NLP School. JAIIO, Jornadas Argentinas de Informática, vol. 12, núm. 5, pp. 1-16. ISSN 2451-7496",
         lineas=['lenguaje', 'hpc'],
+        proyectos=['ipac-clementina'],
     ),
     dict(
         anio=2026,
@@ -49,6 +53,7 @@ PUBS = [
         venue="Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján",
         pdf="../assets/posters/jornadas-2026/peft-vs-fft.pdf",
         lineas=['lenguaje', 'hpc'],
+        proyectos=['ipac-clementina'],
     ),
     dict(
         anio=2026,
@@ -69,6 +74,7 @@ PUBS = [
         venue="Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján",
         pdf="../assets/posters/jornadas-2026/rag-sudocu.pdf",
         lineas=['dialogo', 'gobernanza'],
+        proyectos=['llm-nube'],
     ),
     dict(
         anio=2026,
@@ -79,6 +85,7 @@ PUBS = [
         venue="Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján",
         pdf="../assets/posters/jornadas-2026/embeddings-turnos.pdf",
         lineas=['dialogo'],
+        proyectos=['agentes-neurosimbolicos'],
     ),
     dict(
         anio=2026,
@@ -89,6 +96,7 @@ PUBS = [
         venue="Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján",
         pdf="../assets/posters/jornadas-2026/lidia.pdf",
         lineas=['educacion'],
+        proyectos=['llm-nube'],
     ),
     dict(
         anio=2026,
@@ -129,6 +137,7 @@ PUBS = [
         venue="Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján",
         pdf="../assets/posters/jornadas-2026/inferhive.pdf",
         lineas=['hpc', 'lenguaje'],
+        proyectos=['infraestructura-reproducible'],
     ),
     dict(
         anio=2026,
@@ -150,6 +159,7 @@ PUBS = [
         venue="XXXII Congreso Argentino de Ciencias de la Computación (CACIC 2026), Concepción del Uruguay, Entre Ríos, 5 al 9 de octubre. Libro de actas, edUTecNe. ISBN 978-987-8992-81-5",
         pdf="pdf/remembering-the-flow-cacic2026.pdf",
         lineas=['dialogo'],
+        proyectos=['agentes-neurosimbolicos'],
     ),
     dict(
         anio=2026,
@@ -160,6 +170,7 @@ PUBS = [
         venue="XXXII Congreso Argentino de Ciencias de la Computación (CACIC 2026), Concepción del Uruguay, Entre Ríos, 5 al 9 de octubre. Libro de actas, edUTecNe. ISBN 978-987-8992-81-5",
         pdf="pdf/rag-sudocu-cacic2026.pdf",
         lineas=['dialogo', 'gobernanza'],
+        proyectos=['llm-nube'],
     ),
     dict(
         anio=2026,
@@ -170,6 +181,7 @@ PUBS = [
         venue="XXXII Congreso Argentino de Ciencias de la Computación (CACIC 2026), Concepción del Uruguay, Entre Ríos, 5 al 9 de octubre. Libro de actas, edUTecNe. ISBN 978-987-8992-81-5",
         pdf="pdf/rag-gmp-cacic2026.pdf",
         lineas=['dialogo', 'gobernanza'],
+        proyectos=['llm-nube'],
     ),
     dict(
         anio=2026,
@@ -180,6 +192,7 @@ PUBS = [
         venue="XXXII Congreso Argentino de Ciencias de la Computación (CACIC 2026), Concepción del Uruguay, Entre Ríos, 5 al 9 de octubre. Libro de actas, edUTecNe. ISBN 978-987-8992-81-5",
         pdf="pdf/dm-ai-cacic2026.pdf",
         lineas=['dialogo', 'lenguaje'],
+        proyectos=['agentes-neurosimbolicos', 'llm-nube'],
     ),
     dict(
         anio=2026,
@@ -190,6 +203,7 @@ PUBS = [
         autores="Fernández, J. M.; Oloriz, M.; Petrocelli, D.",
         venue="I Congreso Internacional de Inteligencia Artificial e Interdisciplina, Universidad Autónoma Chapingo, México, 24 y 25 de septiembre",
         lineas=['lenguaje'],
+        proyectos=['llm-nube'],
     ),
     dict(
         anio=2026,
@@ -210,6 +224,7 @@ PUBS = [
         venue="Second South American NLP School, Buenos Aires, 3 y 4 de agosto",
         pdf="../assets/poster-peft-vs-galore-nlp-school-2026.pdf",
         lineas=['lenguaje', 'hpc'],
+        proyectos=['ipac-clementina'],
     ),
     dict(
         anio=2026,
@@ -219,6 +234,7 @@ PUBS = [
         autores="Camilo, M.; Fernández, J. M.; Errecalde, M.",
         venue="XIV Jornadas de Cloud Computing, Big Data &amp; Emerging Topics (JCC-BD&amp;ET 2026), La Plata",
         lineas=['lenguaje', 'hpc'],
+        proyectos=['ipac-clementina'],
     ),
     dict(
         anio=2026,
@@ -229,6 +245,7 @@ PUBS = [
         venue="XIV Jornadas de Cloud Computing, Big Data &amp; Emerging Topics (JCC-BD&amp;ET 2026), La Plata",
         pdf="pdf/defense-in-depth-jcc2026.pdf",
         lineas=['hpc'],
+        proyectos=['infraestructura-reproducible'],
     ),
     dict(
         anio=2025,
@@ -238,6 +255,7 @@ PUBS = [
         autores="Robles, R. M.; Fernández, J. M.",
         venue="XXXI Congreso Argentino de Ciencias de la Computación (CACIC 2025), Viedma, Río Negro, 6 al 10 de octubre",
         lineas=['lenguaje', 'dialogo'],
+        proyectos=['llm-nube'],
     ),
     dict(
         anio=2025,
@@ -247,6 +265,7 @@ PUBS = [
         autores="Guerra, F.; Monti, K.; Fernández, J. M.",
         venue="XXXI Congreso Argentino de Ciencias de la Computación (CACIC 2025), Viedma, Río Negro, 6 al 10 de octubre",
         lineas=['dialogo'],
+        proyectos=['llm-nube'],
     ),
     dict(
         anio=2025,
@@ -256,6 +275,7 @@ PUBS = [
         autores="Fernández, J. M.; Petrocelli, D. M.; Matuk, R.; Lanson, D.; Zamudio, E.; Cagnina, L. C.; Errecalde, M. L.",
         venue="XXVII Workshop de Investigadores en Ciencias de la Computación (WICC 2025), Mendoza, 10 y 11 de abril",
         lineas=['lenguaje', 'hpc'],
+        proyectos=['ipac-clementina', 'llm-nube'],
     ),
     dict(
         anio=2024,
@@ -265,6 +285,7 @@ PUBS = [
         autores="Fernández, J. M.; Lanson, D.; Iglesias, A. N.; Cagnina, L. C.; Errecalde, M. L.",
         venue="XXVI Workshop de Investigadores en Ciencias de la Computación (WICC 2024), Puerto Madryn, 18 y 19 de abril",
         lineas=['imagenes', 'lenguaje'],
+        proyectos=['extraccion-informacion-ambiental'],
     ),
     dict(
         anio=2024,
@@ -275,6 +296,7 @@ PUBS = [
         venue="Razón Crítica, (17), 1-18",
         nota="Estudio de las cohortes 2018 a 2022",
         lineas=['educacion'],
+        proyectos=['abandono-unlu'],
     ),
     dict(
         anio=2024,
@@ -293,6 +315,7 @@ PUBS = [
         autores="Lanson, D. E.; Iglesias, A. N.; Fernández, J. M.; Rosenfeld, A.",
         venue="Anuario de la División Geografía, (18), 1-10",
         lineas=['imagenes'],
+        proyectos=['sistema-informacion-ambiental'],
     ),
     dict(
         anio=2024,
@@ -302,6 +325,7 @@ PUBS = [
         autores="Lanson, D.; Iglesias, A. N.; Fernández, J. M.",
         venue="Cuadernos de Extensión Universitaria de la UNLPam, Vol. 8, N.º 2, julio-diciembre 2024, Dossier. ISSN 2451-5930, e-ISSN 2718-7500",
         lineas=['imagenes'],
+        proyectos=['sistema-informacion-ambiental'],
     ),
     dict(
         anio=2023,
@@ -311,6 +335,7 @@ PUBS = [
         autores="Fernández, J. M.; Errecalde, M. L.",
         venue="XXVIII Congreso Argentino de Ciencias de la Computación (CACIC 2022)",
         lineas=['lenguaje'],
+        proyectos=['clasificacion-correos'],
     ),
     dict(
         anio=2023,
@@ -321,6 +346,7 @@ PUBS = [
         venue="XXV Workshop de Investigadores en Ciencias de la Computación, Universidad Nacional del Noroeste, abril de 2023",
         pdf="pdf/abandono-unlu-wicc2023.pdf",
         lineas=['educacion'],
+        proyectos=['abandono-unlu'],
     ),
     dict(
         anio=2023,
@@ -330,6 +356,7 @@ PUBS = [
         autores="Martínez, C.; Delfino, H.; Bertoglio, S.; Oloriz, M.; Fernández, J. M.",
         venue="L Coloquio Argentino de Estadística 2023, Argentina",
         lineas=['educacion', 'gobernanza'],
+        proyectos=['abandono-unlu'],
     ),
     dict(
         anio=2023,
@@ -339,6 +366,7 @@ PUBS = [
         autores="Iglesias, A. N.; Lanson, D.; Fernández, J. M.; Martínez, A.",
         venue="4th Polish-Colombian International Symposium",
         lineas=['imagenes'],
+        proyectos=['sistema-informacion-ambiental'],
     ),
     dict(
         anio=2022,
@@ -357,6 +385,7 @@ PUBS = [
         autores="Fernández, J. M.; Errecalde, M.",
         venue="Conference on Cloud Computing, Big Data &amp; Emerging Topics (pp. 75-90). Cham: Springer International Publishing",
         lineas=['lenguaje'],
+        proyectos=['clasificacion-correos'],
     ),
     dict(
         anio=2021,
@@ -366,6 +395,7 @@ PUBS = [
         autores="Fernández, J. M.; Cavasín, N.; Rodríguez, A.; Errecalde, M.",
         venue="XXIII Workshop de Investigadores en Ciencias de la Computación, Universidad Nacional de Chilecito, abril de 2021. ISBN 978-987-24611-3-3",
         lineas=['lenguaje'],
+        proyectos=['clasificacion-correos'],
     ),
     dict(
         anio=2021,
@@ -375,6 +405,7 @@ PUBS = [
         autores="Fernández, J. M.; Cavasin, N.; Errecalde, M.",
         venue="Short Papers of the 9th Conference on Cloud Computing, Big Data &amp; Emerging Topics (p. 20). Facultad de Informática (UNLP). ISBN 978-950-34-2016-4",
         lineas=['lenguaje'],
+        proyectos=['clasificacion-correos'],
     ),
     dict(
         anio=2021,
