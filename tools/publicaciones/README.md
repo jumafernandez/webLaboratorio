@@ -40,6 +40,7 @@ sin cargarlo a mano en ningún perfil.
        volumen="8", numero="2", paginas="155-162",   # los que haya
        isbn="978-...", issn="2451-7496", editorial="...", doi="10.xxxx/...",  # los que haya
        pdf="nombre-del-archivo.pdf",   # opcional: va en publicaciones/<anio>-<slug>/
+       pdf_rotulo="Presentación (PDF)",   # opcional: si el PDF no es el texto completo ni un póster
        lineas=["dialogo"],             # claves de LINEAS
        proyectos=["agentes-neurosimbolicos"],  # slugs de tools/proyectos/proyectos.py (opcional)
        resumen="El resumen de los autores, copiado del trabajo.",

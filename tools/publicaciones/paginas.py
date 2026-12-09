@@ -204,7 +204,7 @@ def jsonld(p):
 def acciones(p):
     botones = []
     if p.get("pdf"):
-        texto = "Póster (PDF)" if p["tipo"] == "poster" else "Texto completo (PDF)"
+        texto = p.get("pdf_rotulo") or ("Póster (PDF)" if p["tipo"] == "poster" else "Texto completo (PDF)")
         botones.append(f'<a class="pb-boton pb-boton-pdf" href="{esc(ruta_pdf(p))}">'
                        f'<i class="fas fa-file-pdf"></i> {texto}</a>')
     link = buscar_link(p["titulo"], p.get("venue", ""))

@@ -14,6 +14,7 @@ Versioning policy for this project:
 ## [Unreleased]
 
 ### Added
+- Publicaciones: la exposición oral «Gobernanza de la inteligencia artificial en las instituciones de educación superior» suma su presentación en PDF (5 diapositivas, enviada por Mario Oloriz), con el botón «Presentación (PDF)». Nuevo campo opcional `pdf_rotulo` en gen_pubs_data.py para el texto del botón cuando el PDF no es el texto completo ni un póster.
 - Asistente del laboratorio: el extractor suma a cada publicación el resumen de su página propia (/publicaciones/<año>-<slug>/) y la enlaza a esa página; antes solo leía el listado, sin resúmenes. Dos preguntas de prueba nuevas que solo se responden con un resumen (39/39).
 - Publicaciones: exposición oral «Gobernanza de la inteligencia artificial en las instituciones de educación superior: componentes regulatorios, éticos y organizacionales» (Oloriz y Fernández, Jornadas de Ciencia, Tecnología y Extensión 2026), con su resumen, en la línea Gobernanza y transformación digital.
 - Publicaciones: los diez pósters de las Jornadas de Ciencia, Tecnología y Extensión 2026 suman su resumen en la página y en el JSON-LD: nueve con el resumen presentado a las Jornadas y InferHive con el de la entrada del blog de los pósters.

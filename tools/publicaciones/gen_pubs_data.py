@@ -34,6 +34,7 @@ LINEAS = {
 #   pdf        nombre del archivo, guardado en publicaciones/<anio>-<slug>/
 #   resumen    el resumen de los autores, copiado del trabajo o de su repositorio
 #   scholar    False si no es un trabajo escrito (una charla, por ejemplo): la página sale sin meta tags citation_
+#   pdf_rotulo texto del botón del PDF cuando no es el texto completo ni un póster (una presentación, por ejemplo)
 PUBS = [
     dict(
         slug="peft-vs-galore",
@@ -422,6 +423,8 @@ PUBS = [
         evento="Jornadas de Ciencia, Tecnología y Extensión 2026",
         lugar="Luján, Buenos Aires",
         editorial="Departamento de Ciencias Básicas, Universidad Nacional de Luján",
+        pdf="gobernanza-ia.pdf",
+        pdf_rotulo="Presentación (PDF)",
         lineas=['gobernanza'],
         resumen=(
             "La incorporación de la inteligencia artificial (IA) a la gestión de las instituciones de educación superior "
