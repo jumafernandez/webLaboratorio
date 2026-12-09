@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Restauración de fachadas patrimoniales mediante modelos generativos de difusión y transformers multimodales - Publicaciones del LICDIA</title>
-    <meta name="description" content="Marina, L.; Camilo, M.; Fernández, J. M. (2026). Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján." />
+    <meta name="description" content="Las fotografías escaneadas que integran el sistema de relevamiento del patrimonio edilicio desarrollado por el LICDIA para el Municipio de Luján presentan deterioros acumulados: baja resolución, pixelado, desbalance de brillo y contraste, manchas, sombras, rayones y artefactos de digitalización.…" />
     <link rel="canonical" href="https://licdia.unlu.edu.ar/publicaciones/2026-restauracion-fachadas-jornadas/" />
     <!-- Highwire Press: lo que leen Google Scholar y otros indexadores académicos -->
     <meta name="citation_title" content="Restauración de fachadas patrimoniales mediante modelos generativos de difusión y transformers multimodales" />
@@ -20,7 +20,7 @@
     <meta name="citation_keywords" content="modelos de difusión; restauración de imágenes; patrimonio; transformers multimodales" />
     <meta property="og:type" content="article" />
     <meta property="og:title" content="Restauración de fachadas patrimoniales mediante modelos generativos de difusión y transformers multimodales" />
-    <meta property="og:description" content="Marina, L.; Camilo, M.; Fernández, J. M. (2026). Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján." />
+    <meta property="og:description" content="Las fotografías escaneadas que integran el sistema de relevamiento del patrimonio edilicio desarrollado por el LICDIA para el Municipio de Luján presentan deterioros acumulados: baja resolución, pixelado, desbalance de brillo y contraste, manchas, sombras, rayones y artefactos de digitalización.…" />
     <meta property="og:url" content="https://licdia.unlu.edu.ar/publicaciones/2026-restauracion-fachadas-jornadas/" />
     <meta property="og:image" content="https://licdia.unlu.edu.ar/assets/img/licdia-logo-circulo.webp" />
     <meta name="twitter:card" content="summary" />
@@ -52,6 +52,7 @@
    "name": "Juan Manuel Fernández"
   }
  ],
+ "abstract": "Las fotografías escaneadas que integran el sistema de relevamiento del patrimonio edilicio desarrollado por el LICDIA para el Municipio de Luján presentan deterioros acumulados: baja resolución, pixelado, desbalance de brillo y contraste, manchas, sombras, rayones y artefactos de digitalización. Los modelos fundacionales de imágenes, entrenados sobre cientos de millones de escenas, aportan un conocimiento previo del mundo visual capaz de suplir la información perdida. Sin embargo, este mismo conocimiento representa un riesgo: un modelo que puede completar una cornisa también puede inventarla, y en un registro patrimonial un detalle plausible pero falso constituye un error documental. Este trabajo, en el marco de una tesis de Licenciatura en Sistemas de Información, diseña un pipeline reproducible de restauración y compara tres enfoques: Pix2Pix, red generativa adversaria condicional (generador U-Net y discriminador PatchGAN) entrenada desde cero como línea base; SDXL, modelo de difusión latente con backbone U-Net; y SD3, que reemplaza la U-Net por un Transformer multimodal (MMDiT) entrenado con flujo rectificado. Como las fotografías reales carecen de una versión limpia de referencia, el ajuste y la evaluación cuantitativa se apoyan en pares (degradada, original) obtenidos mediante degradaciones controladas sobre imágenes arquitectónicas y urbanas (Places365, CMP Facade, Urban100). Los modelos se comparan por fidelidad a la referencia (PSNR, SSIM), calidad perceptual (LPIPS, FID) y costo computacional, y luego se aplican a un caso de estudio con fotografías reales de ese sistema. Se presentan el diseño experimental y el estado de avance.",
  "keywords": "modelos de difusión, restauración de imágenes, patrimonio, transformers multimodales",
  "isPartOf": {
   "@type": "Event",
@@ -130,6 +131,8 @@
                     <div><dt>Líneas de I+D</dt><dd><a href="/publicaciones/?linea=imagenes">Imágenes y datos geoespaciales</a>, <a href="/publicaciones/?linea=gobernanza">Gobernanza y transformación digital</a></dd></div>
                 </dl>
                 <div class="bl-texto">
+                    <h2>Resumen</h2>
+                    <p>Las fotografías escaneadas que integran el sistema de relevamiento del patrimonio edilicio desarrollado por el LICDIA para el Municipio de Luján presentan deterioros acumulados: baja resolución, pixelado, desbalance de brillo y contraste, manchas, sombras, rayones y artefactos de digitalización. Los modelos fundacionales de imágenes, entrenados sobre cientos de millones de escenas, aportan un conocimiento previo del mundo visual capaz de suplir la información perdida. Sin embargo, este mismo conocimiento representa un riesgo: un modelo que puede completar una cornisa también puede inventarla, y en un registro patrimonial un detalle plausible pero falso constituye un error documental. Este trabajo, en el marco de una tesis de Licenciatura en Sistemas de Información, diseña un pipeline reproducible de restauración y compara tres enfoques: Pix2Pix, red generativa adversaria condicional (generador U-Net y discriminador PatchGAN) entrenada desde cero como línea base; SDXL, modelo de difusión latente con backbone U-Net; y SD3, que reemplaza la U-Net por un Transformer multimodal (MMDiT) entrenado con flujo rectificado. Como las fotografías reales carecen de una versión limpia de referencia, el ajuste y la evaluación cuantitativa se apoyan en pares (degradada, original) obtenidos mediante degradaciones controladas sobre imágenes arquitectónicas y urbanas (Places365, CMP Facade, Urban100). Los modelos se comparan por fidelidad a la referencia (PSNR, SSIM), calidad perceptual (LPIPS, FID) y costo computacional, y luego se aplican a un caso de estudio con fotografías reales de ese sistema. Se presentan el diseño experimental y el estado de avance.</p>
                     <p class="pb-tags"><span>modelos de difusión</span><span>restauración de imágenes</span><span>patrimonio</span><span>transformers multimodales</span></p>
                     <h2>Cómo citar</h2>
                     <p class="pb-cita">Marina, L.; Camilo, M.; Fernández, J. M. (2026). Restauración de fachadas patrimoniales mediante modelos generativos de difusión y transformers multimodales. Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján.</p>

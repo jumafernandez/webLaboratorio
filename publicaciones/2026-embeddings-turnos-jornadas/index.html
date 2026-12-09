@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Embeddings dinámicos de turnos para memoria conversacional en diálogo orientado a tareas - Publicaciones del LICDIA</title>
-    <meta name="description" content="Fernández, J. M.; Errecalde, M.; Burdisso, S. (2026). Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján." />
+    <meta name="description" content="En el diálogo orientado a tareas, cada turno se representa predominantemente mediante un vector denso (embedding) que orienta las decisiones del agente. Su significado depende de la historia acumulada, pero el vector suele calcularse de forma aislada. Estas representaciones pueden servir también…" />
     <link rel="canonical" href="https://licdia.unlu.edu.ar/publicaciones/2026-embeddings-turnos-jornadas/" />
     <!-- Highwire Press: lo que leen Google Scholar y otros indexadores académicos -->
     <meta name="citation_title" content="Embeddings dinámicos de turnos para memoria conversacional en diálogo orientado a tareas" />
@@ -20,7 +20,7 @@
     <meta name="citation_keywords" content="memoria conversacional; embeddings; diálogo orientado a tareas" />
     <meta property="og:type" content="article" />
     <meta property="og:title" content="Embeddings dinámicos de turnos para memoria conversacional en diálogo orientado a tareas" />
-    <meta property="og:description" content="Fernández, J. M.; Errecalde, M.; Burdisso, S. (2026). Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján." />
+    <meta property="og:description" content="En el diálogo orientado a tareas, cada turno se representa predominantemente mediante un vector denso (embedding) que orienta las decisiones del agente. Su significado depende de la historia acumulada, pero el vector suele calcularse de forma aislada. Estas representaciones pueden servir también…" />
     <meta property="og:url" content="https://licdia.unlu.edu.ar/publicaciones/2026-embeddings-turnos-jornadas/" />
     <meta property="og:image" content="https://licdia.unlu.edu.ar/assets/img/licdia-logo-circulo.webp" />
     <meta name="twitter:card" content="summary" />
@@ -52,6 +52,7 @@
    "name": "Sergio Burdisso"
   }
  ],
+ "abstract": "En el diálogo orientado a tareas, cada turno se representa predominantemente mediante un vector denso (embedding) que orienta las decisiones del agente. Su significado depende de la historia acumulada, pero el vector suele calcularse de forma aislada. Estas representaciones pueden servir también como consultas a una memoria de situaciones de otras conversaciones, cuya utilidad exige que situaciones funcionalmente análogas queden próximas. En este trabajo, que revisa y actualiza un artículo presentado en CACIC 2026, se estudia cuánta historia debe incorporar la representación de un turno. Se comparan embeddings estáticos, un estado acumulativo normalizado y una media móvil exponencial (EMA) calibrada, sobre dos codificadores de propósito general y uno específico de diálogo (Dialog2Flow), en una colección de un millón de turnos con búsqueda aproximada de vecinos. Un modelo de lenguaje juzga la utilidad de los vecinos recuperados, siempre de otras conversaciones (MSS@10, de 1 a 5). Sobre Dialog2Flow, el estado acumulativo eleva la puntuación de 3,29 a 3,66 y mejora entre el 65 y el 68 % de las consultas; la EMA (α = 0,6) agrega una mejora menor pero significativa, también en consultas no usadas para calibrarla. Sobre los codificadores generales, la acumulación no aporta mejoras. El valor de recordar depende así de la geometría del espacio de base y no de la acumulación en sí: codificar la historia en la representación del turno es una vía eficaz hacia la memoria conversacional cuando ese espacio ya organiza los turnos según su función comunicativa.",
  "keywords": "memoria conversacional, embeddings, diálogo orientado a tareas",
  "isPartOf": {
   "@type": "Event",
@@ -131,6 +132,8 @@
                     <div><dt>Proyectos</dt><dd><a href="/proyectos/agentes-neurosimbolicos/">Agentes neuro-simbólicos para sistemas de diálogo orientado a tareas</a></dd></div>
                 </dl>
                 <div class="bl-texto">
+                    <h2>Resumen</h2>
+                    <p>En el diálogo orientado a tareas, cada turno se representa predominantemente mediante un vector denso (embedding) que orienta las decisiones del agente. Su significado depende de la historia acumulada, pero el vector suele calcularse de forma aislada. Estas representaciones pueden servir también como consultas a una memoria de situaciones de otras conversaciones, cuya utilidad exige que situaciones funcionalmente análogas queden próximas. En este trabajo, que revisa y actualiza un artículo presentado en CACIC 2026, se estudia cuánta historia debe incorporar la representación de un turno. Se comparan embeddings estáticos, un estado acumulativo normalizado y una media móvil exponencial (EMA) calibrada, sobre dos codificadores de propósito general y uno específico de diálogo (Dialog2Flow), en una colección de un millón de turnos con búsqueda aproximada de vecinos. Un modelo de lenguaje juzga la utilidad de los vecinos recuperados, siempre de otras conversaciones (MSS@10, de 1 a 5). Sobre Dialog2Flow, el estado acumulativo eleva la puntuación de 3,29 a 3,66 y mejora entre el 65 y el 68 % de las consultas; la EMA (α = 0,6) agrega una mejora menor pero significativa, también en consultas no usadas para calibrarla. Sobre los codificadores generales, la acumulación no aporta mejoras. El valor de recordar depende así de la geometría del espacio de base y no de la acumulación en sí: codificar la historia en la representación del turno es una vía eficaz hacia la memoria conversacional cuando ese espacio ya organiza los turnos según su función comunicativa.</p>
                     <p class="pb-tags"><span>memoria conversacional</span><span>embeddings</span><span>diálogo orientado a tareas</span></p>
                     <h2>Cómo citar</h2>
                     <p class="pb-cita">Fernández, J. M.; Errecalde, M.; Burdisso, S. (2026). Embeddings dinámicos de turnos para memoria conversacional en diálogo orientado a tareas. Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján.</p>

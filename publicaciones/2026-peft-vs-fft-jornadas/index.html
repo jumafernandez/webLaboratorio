@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>PEFT vs. FFT - Publicaciones del LICDIA</title>
-    <meta name="description" content="Camilo, M.; Fernández, J. M.; Errecalde, M. (2026). Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján." />
+    <meta name="description" content="El costo de adaptar Grandes Modelos de Lenguaje (LLM) a dominios específicos impulsó estrategias de ajuste fino eficiente en parámetros (PEFT) como alternativa al ajuste fino completo (FFT). Este trabajo, basado en un artículo enviado a JCS&amp;T, evalúa LoRA, DoRA, QLoRA y QDoRA frente al FFT sobre…" />
     <link rel="canonical" href="https://licdia.unlu.edu.ar/publicaciones/2026-peft-vs-fft-jornadas/" />
     <!-- Highwire Press: lo que leen Google Scholar y otros indexadores académicos -->
     <meta name="citation_title" content="PEFT vs. FFT: ¿entrenar menos parámetros es entrenar más rápido?" />
@@ -20,7 +20,7 @@
     <meta name="citation_keywords" content="PEFT; DoRA; fine-tuning; eficiencia; LLaMA" />
     <meta property="og:type" content="article" />
     <meta property="og:title" content="PEFT vs. FFT: ¿entrenar menos parámetros es entrenar más rápido?" />
-    <meta property="og:description" content="Camilo, M.; Fernández, J. M.; Errecalde, M. (2026). Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján." />
+    <meta property="og:description" content="El costo de adaptar Grandes Modelos de Lenguaje (LLM) a dominios específicos impulsó estrategias de ajuste fino eficiente en parámetros (PEFT) como alternativa al ajuste fino completo (FFT). Este trabajo, basado en un artículo enviado a JCS&amp;T, evalúa LoRA, DoRA, QLoRA y QDoRA frente al FFT sobre…" />
     <meta property="og:url" content="https://licdia.unlu.edu.ar/publicaciones/2026-peft-vs-fft-jornadas/" />
     <meta property="og:image" content="https://licdia.unlu.edu.ar/assets/img/licdia-logo-circulo.webp" />
     <meta name="twitter:card" content="summary" />
@@ -52,6 +52,7 @@
    "name": "Marcelo Errecalde"
   }
  ],
+ "abstract": "El costo de adaptar Grandes Modelos de Lenguaje (LLM) a dominios específicos impulsó estrategias de ajuste fino eficiente en parámetros (PEFT) como alternativa al ajuste fino completo (FFT). Este trabajo, basado en un artículo enviado a JCS&T, evalúa LoRA, DoRA, QLoRA y QDoRA frente al FFT sobre 19.974 registros del dominio de Cs. de la Computación del repositorio institucional SEDICI, con LLaMA 3.1 8B Instruct como base. La tarea es la clasificación del tipo de recurso documental, formulada como generación condicional de texto, variando el rango de los adaptadores y las capas intervenidas. Los experimentos se ejecutaron en la supercomputadora Clementina XXI. Los resultados demuestran que DoRA con rango 32 alcanza el F1-Macro más alto (0,657), superando al FFT (0,642) con solo el 1,05 % de parámetros entrenables. Asimismo, la cuantización a 4 bits reduce la memoria máxima utilizada a 14,1 GB. No obstante, se observa una desconexión entre la fracción de parámetros entrenables y la velocidad: DoRA requiere 16,6 h, más del doble que el FFT. Para mitigarlo, se incorpora como novedad en este trabajo, el paralelismo de datos distribuido (DDP), que replica el modelo en varias GPU y promedia sus gradientes. Con 4 GPU en un nodo y 8 en dos nodos, el entrenamiento resulta hasta 7 veces más rápido; sin embargo, el incremento del lote global reduce el F1-Macro, lo que motiva la búsqueda de estrategias para preservarlo. En conjunto, se confirma que entrenar menos parámetros no garantiza entrenar más rápido.",
  "keywords": "PEFT, DoRA, fine-tuning, eficiencia, LLaMA",
  "isPartOf": {
   "@type": "Event",
@@ -131,6 +132,8 @@
                     <div><dt>Proyectos</dt><dd><a href="/proyectos/ipac-clementina/">Fine-tuning y adaptación de Modelos de Lenguaje abiertos en Infraestructura HPC para aplicaciones de dominio específico</a></dd></div>
                 </dl>
                 <div class="bl-texto">
+                    <h2>Resumen</h2>
+                    <p>El costo de adaptar Grandes Modelos de Lenguaje (LLM) a dominios específicos impulsó estrategias de ajuste fino eficiente en parámetros (PEFT) como alternativa al ajuste fino completo (FFT). Este trabajo, basado en un artículo enviado a JCS&amp;T, evalúa LoRA, DoRA, QLoRA y QDoRA frente al FFT sobre 19.974 registros del dominio de Cs. de la Computación del repositorio institucional SEDICI, con LLaMA 3.1 8B Instruct como base. La tarea es la clasificación del tipo de recurso documental, formulada como generación condicional de texto, variando el rango de los adaptadores y las capas intervenidas. Los experimentos se ejecutaron en la supercomputadora Clementina XXI. Los resultados demuestran que DoRA con rango 32 alcanza el F1-Macro más alto (0,657), superando al FFT (0,642) con solo el 1,05 % de parámetros entrenables. Asimismo, la cuantización a 4 bits reduce la memoria máxima utilizada a 14,1 GB. No obstante, se observa una desconexión entre la fracción de parámetros entrenables y la velocidad: DoRA requiere 16,6 h, más del doble que el FFT. Para mitigarlo, se incorpora como novedad en este trabajo, el paralelismo de datos distribuido (DDP), que replica el modelo en varias GPU y promedia sus gradientes. Con 4 GPU en un nodo y 8 en dos nodos, el entrenamiento resulta hasta 7 veces más rápido; sin embargo, el incremento del lote global reduce el F1-Macro, lo que motiva la búsqueda de estrategias para preservarlo. En conjunto, se confirma que entrenar menos parámetros no garantiza entrenar más rápido.</p>
                     <p class="pb-tags"><span>PEFT</span><span>DoRA</span><span>fine-tuning</span><span>eficiencia</span><span>LLaMA</span></p>
                     <h2>Cómo citar</h2>
                     <p class="pb-cita">Camilo, M.; Fernández, J. M.; Errecalde, M. (2026). PEFT vs. FFT: ¿entrenar menos parámetros es entrenar más rápido?. Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján.</p>
