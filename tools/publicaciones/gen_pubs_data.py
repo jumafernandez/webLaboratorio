@@ -411,6 +411,36 @@ PUBS = [
         ),
     ),
     dict(
+        slug="gobernanza-ia-jornadas",
+        anio=2026,
+        fecha="Noviembre 2026",
+        tipo="congreso",
+        titulo="Gobernanza de la inteligencia artificial en las instituciones de educación superior: componentes regulatorios, éticos y organizacionales",
+        autores=[("Oloriz", "M. G."), ("Fernández", "J. M.")],
+        venue="Jornadas de Ciencia, Tecnología y Extensión 2026 (exposición oral), Departamento de Ciencias Básicas, Universidad Nacional de Luján",
+        evento="Jornadas de Ciencia, Tecnología y Extensión 2026",
+        lugar="Luján, Buenos Aires",
+        editorial="Departamento de Ciencias Básicas, Universidad Nacional de Luján",
+        lineas=['gobernanza'],
+        resumen=(
+            "La incorporación de la inteligencia artificial (IA) a la gestión de las instituciones de educación superior "
+            "(IES) avanzó más rápido que los marcos destinados a encuadrarla. El trabajo aborda la gobernanza de la IA como "
+            "un problema distinto de la adopción tecnológica y la entiende como el conjunto de reglas, estructuras y "
+            "procesos mediante los cuales una institución autoriza, supervisa y evalúa su uso. Se inscribe en las líneas de "
+            "trabajo del Laboratorio de Investigación en Ciencia de Datos e Inteligencia Artificial (LICDIA), referidas a "
+            "la aplicación de la IA a la toma de decisiones institucionales. Se revisó la literatura de 2023 a 2026 sobre "
+            "IA en la gestión universitaria, y se analizaron la Recomendación sobre la Ética de la IA de la UNESCO (2021), "
+            "el Reglamento (UE) 2024/1689 con su modificación de 2026 y la norma ISO/IEC 42001:2023. Se identificaron tres "
+            "componentes constitutivos de la gobernanza, regulatorio, ético y organizacional, que la literatura rara vez "
+            "articula. Se constató una doble vacancia: empírica, ya que solo el 11 % de los estudios revisados por Crompton "
+            "y Burke (2023) se orienta a los gestores universitarios, y normativa, dado que las políticas institucionales "
+            "se concentran en la docencia y la integridad académica y desatienden los usos administrativos. En América "
+            "Latina, apenas el 26 % de las IES dispone de una estrategia formal de IA (Valentini, 2026). Se propone una "
+            "agenda de investigación empírica sobre cómo los órganos de gobierno de las universidades públicas adoptan las "
+            "decisiones que esta gobernanza presupone."
+        ),
+    ),
+    dict(
         slug="remembering-the-flow",
         anio=2026,
         fecha="Octubre 2026",

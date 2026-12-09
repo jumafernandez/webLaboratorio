@@ -26,7 +26,7 @@ No se guardan conversaciones: solo cada pregunta suelta, anónima (ver "Topes y 
   subpáginas) a `indice/secciones.json`.
 - `ingesta/licdia/extraer.py`: lo mismo para el laboratorio (portada: presentación y cifras, líneas de I+D con sus
   trabajos, proyectos, desarrollos, cursos, carreras, equipo, «Sumate» y contacto; las publicaciones desde
-  `tools/publicaciones`; las entradas de `tools/blog`, con cada póster de las Jornadas como sección; las páginas de
+  `tools/publicaciones`, con el resumen de la página propia de cada trabajo; las entradas de `tools/blog`, con cada póster de las Jornadas como sección; las páginas de
   proyectos, Liminar, LidIA y su instructivo, Normativa, director y maestría) a `indice-licdia/secciones.json`. Su ficha, expansiones y preguntas de prueba están en `ingesta/licdia/`.
 - `ingesta/mcd/extraer.py`: lo mismo para la maestría (cada curso del plan con sus contenidos mínimos, cada pregunta
   frecuente, las tablas fila por fila con el nombre de cada columna y el resto de cada página partido por títulos; sin

@@ -6,7 +6,8 @@ despliegue/reindexar.sh, que lo corre a diario en la VM):
   carreras, equipo por grupos, «Sumate» y contacto;
 - las páginas de los proyectos (/proyectos/<slug>/, las genera tools/proyectos/generar.py): ficha, cada apartado,
   equipo y publicaciones vinculadas;
-- /publicaciones/ y las entradas del blog (los pósters de las Jornadas, uno por sección);
+- /publicaciones/, con el resumen de la página de cada trabajo (/publicaciones/<año>-<slug>/, las genera
+  tools/publicaciones/paginas.py), y las entradas del blog (los pósters de las Jornadas, uno por sección);
 - las páginas propias: los cursos del proyecto de enseñanza, Liminar, LidIA y su instructivo, Normativa y el director;
 - los subsitios: la documentación de Liminar (GitHub Pages, por HTTP), la Diplomatura en Blockchain, la Maestría y la
   Diplomatura en IA Generativa (sus secciones salen de indice/, que hay que extraer antes con extraer_sitio.py).
@@ -141,12 +142,25 @@ def portada(sitio, salida):
         agregar(salida, "Contacto y ubicación del laboratorio", texto_de(ct), "/", "contact")
 
 
+def resumen_de_pagina(sitio, url):
+    """El resumen de la página propia de una publicación (el párrafo que sigue a «Resumen»), o "" si no tiene."""
+    f = sitio / url.strip("/") / "index.html"
+    if not f.exists():
+        return ""
+    h2 = next((h for h in sopa(f).find_all("h2") if limpio(h.get_text(" ")) == "Resumen"), None)
+    p = h2.find_next_sibling("p") if h2 else None
+    return limpio(p.get_text(" ")) if p else ""
+
+
 def publicaciones(sitio, salida):
     """Desde la página publicada /publicaciones/ (generada por tools/publicaciones), para que la extracción funcione
-    también en la VM, que solo tiene el sitio publicado."""
+    también en la VM, que solo tiene el sitio publicado. El resumen sale de la página propia de cada trabajo, que
+    pasa a ser la URL de la sección."""
     s = sopa(sitio / "publicaciones" / "index.html") if (sitio / "publicaciones" / "index.html").exists() else None
     for it in (s.select("article.pub-item") if s else []):
         t = limpio(it.select_one(".pub-titulo").get_text(" "))
+        a = it.select_one(".pub-titulo a[href]")
+        pagina = a.get("href") if a and a.get("href", "").startswith("/publicaciones/") else ""
         cab = [limpio(x.get_text(" ")) for x in it.select(".pub-meta > *") if limpio(x.get_text(" "))]
         partes = [". ".join(cab) + ".",
                   "Autores: " + limpio(it.select_one(".pub-autores").get_text(" ")) if it.select_one(".pub-autores") else "",
@@ -154,10 +168,17 @@ def publicaciones(sitio, salida):
         tags = [x for x in it.get("data-tags", "").split("|") if x]
         if tags:
             partes.append("Palabras clave: " + ", ".join(tags) + ".")
-        enlaces = [a.get("href") for a in it.select(".pub-acciones a[href]") if a.get("href", "").strip("#")]
+        enlaces = [a.get("href") for a in it.select(".pub-acciones a[href]")
+                   if a.get("href", "").strip("#") and a.get("href") != pagina]
         if enlaces:
             partes.append("Enlace: " + enlaces[0])
-        agregar(salida, "Publicación: " + t, "\n".join(x for x in partes if x), "/publicaciones/", "publicaciones")
+        resumen = resumen_de_pagina(sitio, pagina) if pagina else ""
+        if resumen:
+            partes.append("Resumen: " + resumen)
+        if pagina:
+            agregar(salida, "Publicación: " + t, "\n".join(x for x in partes if x), pagina)
+        else:
+            agregar(salida, "Publicación: " + t, "\n".join(x for x in partes if x), "/publicaciones/", "publicaciones")
 
 
 def blog(sitio, salida):

@@ -69,6 +69,12 @@ META = {
         "Jornadas UNLu",
         ["observación de la Tierra", "suelos", "modelos fundacionales", "transferencia de aprendizaje"],
     ),
+    "Gobernanza de la inteligencia artificial en las instituciones": (
+        "Educación superior",
+        "es",
+        "Jornadas UNLu",
+        ["gobernanza de la IA", "educación superior", "ética", "regulación", "gestión universitaria"],
+    ),
     "Large Language Models actuales": (
         "LLM y PLN",
         "es",
