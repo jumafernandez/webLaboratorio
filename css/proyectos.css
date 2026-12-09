@@ -41,6 +41,8 @@
 .pr-pubs li:first-child { padding-top: 0; }
 .pr-pub-tipo { color: var(--bl-cat-osc); font: 500 .7rem var(--bl-mono); letter-spacing: .1em; text-transform: uppercase; }
 .pr-pub-titulo { color: var(--bl-tinta); font-weight: 600; line-height: 1.35; }
+a.pr-pub-titulo { text-decoration: none; }
+a.pr-pub-titulo:hover { color: var(--bl-cat-osc); text-decoration: underline; }
 .pr-estado { align-self: flex-start; padding: .1rem .55rem; border-radius: 999px; background: color-mix(in srgb, var(--bl-cat) 16%, transparent); color: var(--bl-cat-osc); font-size: .74rem; }
 .pr-pub-autores { color: var(--bl-texto); font-size: .88rem; }
 .pr-pub-sede { color: var(--bl-tenue); font-size: .84rem; line-height: 1.4; }

@@ -14,7 +14,7 @@ from collections import Counter
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 
 import enriquecer as E  # noqa: E402
-from gen_pubs_data import LINEAS, PROXIMAS, PUBS, buscar_citas, buscar_link  # noqa: E402
+from gen_pubs_data import LINEAS, PROXIMAS, PUBS, autores_cita, buscar_citas, buscar_link, ruta  # noqa: E402
 
 REPO = pathlib.Path(__file__).resolve().parents[2]
 TIPO_LABEL = {
@@ -44,7 +44,8 @@ for p in PUBS:
     p["idioma"] = idioma
     p["sede"] = sede or E.sede_desde_venue(p["venue"])
     p["tags"] = tags
-    p["autores_lista"] = E.autores_lista(p["autores"])
+    p["autores_txt"] = autores_cita(p)
+    p["autores_lista"] = E.autores_lista(p["autores_txt"])
     p["link"] = buscar_link(p["titulo"], p.get("venue", ""))
     p["citas"] = buscar_citas(p["titulo"])
     p["lineas"] = p.get("lineas", [])
@@ -101,15 +102,13 @@ def card(p):
             f'<a class="pub-link" href="{url}" target="_blank" rel="noopener">'
             f'<i class="fas fa-up-right-from-square"></i> {esc(etiqueta)}</a>'
         )
-    if p.get("pdf"):
-        acciones.append(
-            f'<a class="pub-link" href="{p["pdf"]}" target="_blank" rel="noopener">'
-            f'<i class="fas fa-file-pdf"></i> {"Póster" if p["tipo"] == "poster" else "Texto completo"} (PDF)</a>'
-        )
+    # el índice enlaza a la página de cada publicación, no directo al PDF (que está en esa página)
+    acciones.insert(0, f'<a class="pub-pagina" href="{ruta(p)}"><i class="fas fa-file-lines"></i> '
+                       f'{"Ver resumen y PDF" if p.get("pdf") else "Ver publicación"}</a>')
     acciones.append(
         '<button type="button" class="pub-copiar" data-cita="'
         + attr(
-            f"{p['autores']} ({p['anio']}). {p['titulo']}. {html.unescape(p['venue'])}."
+            f"{p['autores_txt']} ({p['anio']}). {html.unescape(p['titulo'])}. {html.unescape(p['venue'])}."
         )
         + '"><i class="fas fa-quote-right"></i> Copiar cita</button>'
     )
@@ -127,7 +126,7 @@ def card(p):
     haystack = " ".join(
         [
             p["titulo"],
-            p["autores"],
+            p["autores_txt"],
             html.unescape(p["venue"]),
             p["area"],
             p["sede"],
@@ -151,8 +150,8 @@ def card(p):
                         <span class="pub-area">{esc(p["area"])}</span>
                     </div>
                     <div class="pub-cuerpo">
-                        <h3 class="pub-titulo">{p["titulo"]}</h3>
-                        <p class="pub-autores">{p["autores"]}</p>
+                        <h3 class="pub-titulo"><a href="{ruta(p)}">{p["titulo"]}</a></h3>
+                        <p class="pub-autores">{p["autores_txt"]}</p>
                         <p class="pub-venue">{p["venue"]}</p>{nota}
                         <div class="pub-tags">{tags}</div>
                         <div class="pub-acciones">{"".join(acciones)}</div>
@@ -240,6 +239,8 @@ items_html = "".join(card(p) for p in PUBS)
 
 def jsonld_item(p, pos):
     tipo = {"revista": "ScholarlyArticle", "libro": "Book"}.get(p["tipo"], "ScholarlyArticle")
+    if p.get("scholar") is False:
+        tipo = "CreativeWork"
     it = {
         "@type": tipo,
         "position": pos,
@@ -251,10 +252,11 @@ def jsonld_item(p, pos):
         "isPartOf": {"@type": "Periodical" if p["tipo"] == "revista" else "Event",
                      "name": html.unescape(p["venue"])},
     }
-    if p.get("link"):
-        it["url"] = p["link"][0]
-        if p["link"][0].startswith("https://doi.org/"):
-            it["identifier"] = p["link"][0].replace("https://doi.org/", "doi:")
+    it["url"] = "https://licdia.unlu.edu.ar" + ruta(p)
+    if p.get("doi"):
+        it["identifier"] = "doi:" + p["doi"]
+    elif p.get("link") and p["link"][0].startswith("https://doi.org/"):
+        it["identifier"] = p["link"][0].replace("https://doi.org/", "doi:")
     return it
 
 
@@ -394,6 +396,10 @@ HTML = f"""<!DOCTYPE html>
         .pub-acciones {{ margin-top: .45rem; display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; }}
         .pub-link {{ font-size: .82rem; font-weight: 700; text-decoration: none; color: #0a58ca; }}
         .pub-link:hover {{ text-decoration: underline; }}
+        .pub-titulo a {{ color: inherit; text-decoration: none; }}
+        .pub-titulo a:hover {{ color: #0a58ca; text-decoration: underline; }}
+        .pub-pagina {{ font-size: .82rem; font-weight: 700; text-decoration: none; color: #0a58ca; }}
+        .pub-pagina:hover {{ text-decoration: underline; }}
         .pub-copiar {{ border: 0; background: none; padding: 0; color: #6c757d; font-size: .8rem; cursor: pointer; }}
         .pub-copiar:hover {{ color: #0d6efd; }}
         .pub-item--proxima {{ background: #fffdf5; border-left: 3px solid #ffc107; padding-left: 1rem; }}
@@ -808,7 +814,7 @@ HTML = f"""<!DOCTYPE html>
                     var titulo = it.querySelector('.pub-titulo').textContent.trim();
                     var autores = it.dataset.autores.split('|').join(' and ');
                     var venue = it.querySelector('.pub-venue').textContent.trim();
-                    var enlace = it.querySelector('.pub-link');
+                    var enlace = it.querySelector('.pub-link') || it.querySelector('.pub-pagina');
                     var tipo = it.dataset.tipo === 'revista' ? 'article' :
                                (it.dataset.tipo === 'libro' ? 'book' : 'inproceedings');
                     var campo = it.dataset.tipo === 'revista' ? 'journal' : 'booktitle';
@@ -885,3 +891,8 @@ print(
 print(f"con texto disponible: {n_acceso}")
 print("areas:", ", ".join(f"{a} ({c})" for a, c in areas))
 print("sedes:", ", ".join(f"{s} ({c})" for s, c in sedes))
+
+# Una página por publicación, el bloque de sitemap.xml y las redirecciones de los PDF (paginas.py)
+import paginas  # noqa: E402
+
+paginas.main()

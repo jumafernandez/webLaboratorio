@@ -15,7 +15,6 @@ import pathlib
 import re
 import string
 import sys
-from urllib.parse import urljoin
 
 AQUI = pathlib.Path(__file__).resolve().parent
 RAIZ = AQUI.parents[1]
@@ -23,7 +22,7 @@ sys.path.insert(0, str(AQUI))
 sys.path.insert(0, str(RAIZ / "tools" / "publicaciones"))
 
 from proyectos import PERSONAS, PROYECTOS, REDIRECCIONES, TIPOS  # noqa: E402
-from gen_pubs_data import LINEAS, PUBS, buscar_link  # noqa: E402
+from gen_pubs_data import LINEAS, PUBS, autores_cita, buscar_link, ruta, ruta_pdf  # noqa: E402
 
 SITIO = "https://licdia.unlu.edu.ar"
 VERSION_CSS = "2026-12-08b"
@@ -98,14 +97,13 @@ def bloque_publicaciones(p):
         if link:
             acciones.append(f'<a href="{esc(link[0])}" target="_blank" rel="noopener">{esc(link[1])}</a>')
         if x.get("pdf"):
-            # las rutas de gen_pubs_data son relativas a /publicaciones/
-            acciones.append(f'<a href="{esc(urljoin("/publicaciones/", x["pdf"]))}" target="_blank" rel="noopener">'
+            acciones.append(f'<a href="{esc(ruta_pdf(x))}" target="_blank" rel="noopener">'
                             f'{"Póster" if x["tipo"] == "poster" else "Texto completo"} (PDF)</a>')
         estado = f' <span class="pr-estado">{esc(x["estado"])}</span>' if x.get("estado") else ""
         items.append(
             f'<li><span class="pr-pub-tipo">{TIPO_PUB[x["tipo"]]} - {x["anio"]}</span>'
-            f'<span class="pr-pub-titulo">{esc(x["titulo"])}</span>{estado}'
-            f'<span class="pr-pub-autores">{esc(x["autores"])}</span>'
+            f'<a class="pr-pub-titulo" href="{ruta(x)}">{esc(x["titulo"])}</a>{estado}'
+            f'<span class="pr-pub-autores">{esc(autores_cita(x))}</span>'
             f'<span class="pr-pub-sede">{esc(x["venue"])}</span>'
             + (f'<span class="pr-pub-acciones">{" - ".join(acciones)}</span>' if acciones else "")
             + "</li>")

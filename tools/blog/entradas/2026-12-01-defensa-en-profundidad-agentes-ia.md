@@ -16,5 +16,5 @@ La arquitectura se validó con 63 pruebas de penetración en 12 categorías, que
 
 El trabajo, de David Petrocelli y Juan Manuel Fernández, se presentó en las XIV Jornadas de Cloud Computing, Big Data & Emerging Topics (JCC-BD&ET 2026), realizadas en La Plata en junio de 2026. La implementación de referencia, definida como infraestructura como código, y un entorno local con LocalStack y Ollama para reproducir los experimentos sin cuentas de nube se encuentran disponibles en un repositorio público.
 
-- [Trabajo completo (PDF)](/publicaciones/pdf/defense-in-depth-jcc2026.pdf)
+- [Trabajo completo (PDF)](/publicaciones/2026-defense-in-depth-jcc/defense-in-depth-jcc2026.pdf)
 - [Implementación de referencia (GitHub)](https://github.com/dpetrocelli/defense-in-depth-agent-ip)

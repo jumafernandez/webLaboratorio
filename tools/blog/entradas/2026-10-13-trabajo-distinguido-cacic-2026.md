@@ -16,5 +16,5 @@ El estudio analiza cómo un sistema conversacional puede recuperar situaciones s
 
 En el congreso, el laboratorio presentó además otros tres trabajos: un RAG portable sobre SUDOCU para consultar normativa universitaria, un asistente con RAG para auditorías GMP en la industria farmacéutica y DM-AI, un director de juego multiagente basado en modelos de lenguaje.
 
-- [Trabajo completo (PDF)](/publicaciones/pdf/remembering-the-flow-cacic2026.pdf)
+- [Trabajo completo (PDF)](/publicaciones/2026-remembering-the-flow/remembering-the-flow-cacic2026.pdf)
 - [Nota de prensa de la UNLu](https://www.prensa.unlu.edu.ar/?q=node/11657)

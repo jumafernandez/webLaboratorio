@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fine-tuning y adaptación de modelos de lenguaje abiertos en infraestructura HPC para aplicaciones de dominio específico - Publicaciones del LICDIA</title>
+    <meta name="description" content="El lenguaje es una característica distintiva de la humanidad, y la conversación es su ámbito fundamental. La interacción conversacional entre máquinas y humanos ha sido una meta en la informática desde hace más de 70 años. Estas capacidades se investigan en el marco de la Inteligencia Artificial…" />
+    <link rel="canonical" href="https://licdia.unlu.edu.ar/publicaciones/2025-fine-tuning-hpc-wicc/" />
+    <!-- Highwire Press: lo que leen Google Scholar y otros indexadores académicos -->
+    <meta name="citation_title" content="Fine-tuning y adaptación de modelos de lenguaje abiertos en infraestructura HPC para aplicaciones de dominio específico" />
+    <meta name="citation_author" content="Fernández, Juan M." />
+    <meta name="citation_author" content="Petrocelli, David Marcelo" />
+    <meta name="citation_author" content="Matuk, Rosana" />
+    <meta name="citation_author" content="Lanson, Daniel" />
+    <meta name="citation_author" content="Zamudio, Eduardo" />
+    <meta name="citation_author" content="Cagnina, Leticia Cecilia" />
+    <meta name="citation_author" content="Gil Costa, Graciela Verónica" />
+    <meta name="citation_author" content="Errecalde, Marcelo Luis" />
+    <meta name="citation_publication_date" content="2025" />
+    <meta name="citation_conference_title" content="XXVII Workshop de Investigadores en Ciencias de la Computación (WICC 2025)" />
+    <meta name="citation_firstpage" content="72" />
+    <meta name="citation_lastpage" content="76" />
+    <meta name="citation_isbn" content="978-987-575-267-2" />
+    <meta name="citation_abstract_html_url" content="https://licdia.unlu.edu.ar/publicaciones/2025-fine-tuning-hpc-wicc/" />
+    <meta name="citation_language" content="es" />
+    <meta name="citation_keywords" content="fine-tuning; HPC; dominio específico; modelos abiertos" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Fine-tuning y adaptación de modelos de lenguaje abiertos en infraestructura HPC para aplicaciones de dominio específico" />
+    <meta property="og:description" content="El lenguaje es una característica distintiva de la humanidad, y la conversación es su ámbito fundamental. La interacción conversacional entre máquinas y humanos ha sido una meta en la informática desde hace más de 70 años. Estas capacidades se investigan en el marco de la Inteligencia Artificial…" />
+    <meta property="og:url" content="https://licdia.unlu.edu.ar/publicaciones/2025-fine-tuning-hpc-wicc/" />
+    <meta property="og:image" content="https://licdia.unlu.edu.ar/assets/img/licdia-logo-circulo.webp" />
+    <meta name="twitter:card" content="summary" />
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ScholarlyArticle",
+ "name": "Fine-tuning y adaptación de modelos de lenguaje abiertos en infraestructura HPC para aplicaciones de dominio específico",
+ "url": "https://licdia.unlu.edu.ar/publicaciones/2025-fine-tuning-hpc-wicc/",
+ "datePublished": "2025",
+ "inLanguage": "es",
+ "author": [
+  {
+   "@type": "Person",
+   "familyName": "Fernández",
+   "givenName": "Juan M.",
+   "name": "Juan M. Fernández"
+  },
+  {
+   "@type": "Person",
+   "familyName": "Petrocelli",
+   "givenName": "David Marcelo",
+   "name": "David Marcelo Petrocelli"
+  },
+  {
+   "@type": "Person",
+   "familyName": "Matuk",
+   "givenName": "Rosana",
+   "name": "Rosana Matuk"
+  },
+  {
+   "@type": "Person",
+   "familyName": "Lanson",
+   "givenName": "Daniel",
+   "name": "Daniel Lanson"
+  },
+  {
+   "@type": "Person",
+   "familyName": "Zamudio",
+   "givenName": "Eduardo",
+   "name": "Eduardo Zamudio"
+  },
+  {
+   "@type": "Person",
+   "familyName": "Cagnina",
+   "givenName": "Leticia Cecilia",
+   "name": "Leticia Cecilia Cagnina"
+  },
+  {
+   "@type": "Person",
+   "familyName": "Gil Costa",
+   "givenName": "Graciela Verónica",
+   "name": "Graciela Verónica Gil Costa"
+  },
+  {
+   "@type": "Person",
+   "familyName": "Errecalde",
+   "givenName": "Marcelo Luis",
+   "name": "Marcelo Luis Errecalde"
+  }
+ ],
+ "abstract": "El lenguaje es una característica distintiva de la humanidad, y la conversación es su ámbito fundamental. La interacción conversacional entre máquinas y humanos ha sido una meta en la informática desde hace más de 70 años. Estas capacidades se investigan en el marco de la Inteligencia Artificial Generativa (IAG), que permite a las máquinas generar contenido nuevo y coherente en función de datos de entrenamiento. Las redes neuronales generativas adversarias y la arquitectura de transformers, que revolucionaron el campo, se destacan en la creación de contenido coherente y relevante. Modelos como GPT-4, LLaMA y DeepSeek-V3 han establecido nuevos estándares, demostrando la capacidad de los modelos de lenguaje a gran escala (LLM) para adaptarse a diversas tareas. Los LLM, al ser pre-entrenados con grandes volúmenes de datos, adquieren habilidades generales que pueden ajustarse a nuevas tareas específicas mediante técnicas de fine-tuning. Entre las técnicas de fine-tuning más relevantes, el método clásico ajusta todos los parámetros del modelo, siendo efectivo pero computacionalmente costoso. Las estrategias basadas en adapter tuning, compacter, BitFit así como LoRA y sus variantes ofrecen alternativas eficientes y modulares. A su vez, enfoques recientes como Mixture of Experts (MoE) se constituyen como alternativas para mejorar la eficiencia, activando solo una parte del modelo en cada inferencia. En este trabajo se describen las acciones emprendidas relacionadas con el fine-tuning y adaptación de modelos de lenguaje abiertos en el marco de la presentación a la categoría “Proyectos de Cálculo Intensivo (PCI)” de la Iniciativa de Proyectos Acelerados de Cálculo (IPAC), por medio de la utilización de la supercomputadora Clementina XXI, a partir de la colaboración interinstitucional entre el LICDIA-UNLu, el LIDIC-UNSL y el IIDII-UNaM.",
+ "keywords": "fine-tuning, HPC, dominio específico, modelos abiertos",
+ "isPartOf": {
+  "@type": "Event",
+  "name": "XXVII Workshop de Investigadores en Ciencias de la Computación (WICC 2025)"
+ },
+ "isbn": "978-987-575-267-2",
+ "pagination": "72-76"
+}
+    </script>
+    <link rel="icon" type="image/x-icon" href="/assets/img/logo.ico" />
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('licdia-theme');
+                if (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) t = 'dark';
+                if (t === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+            } catch (e) { }
+        })();
+    </script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Montserrat:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="/css/enhancements.css" rel="stylesheet" />
+    <link href="/css/blog.css" rel="stylesheet" />
+    <link href="/css/proyectos.css?v=2026-12-09" rel="stylesheet" />
+    <link href="/css/publicacion.css?v=2026-12-09" rel="stylesheet" />
+    <script src="/js/enhancements.min.js" defer></script>
+</head>
+<body class="blog publicacion">
+    <nav class="navbar navbar-expand-lg navbar-dark bl-nav" lang="es">
+        <div class="container">
+            <a class="navbar-brand" href="/"><span class="bl-logo" aria-hidden="true"><i class="bl-logo-anillo"></i><i class="bl-logo-centro"></i></span>LICDIA<small>UNLu</small></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navBlog" aria-controls="navBlog" aria-expanded="false" aria-label="Abrir el menú">Menú</button>
+            <div class="collapse navbar-collapse" id="navBlog">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="/">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link activo" href="/publicaciones/">Publicaciones</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/blog/">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/dev-ia/">IA Generativa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/blockchain-dev/">Blockchain</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/maestria-ciencia-datos/">Maestría</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <article>
+        <header class="bl-cabecera bl-cabecera-entrada" data-cat="publicaciones">
+            <div class="container bl-angosto">
+                <a class="bl-volver" href="/publicaciones/">← Publicaciones del laboratorio</a>
+                <p class="bl-rotulo"><span class="bl-chip">Congreso</span><span>2025</span></p>
+                <h1>Fine-tuning y adaptación de modelos de lenguaje abiertos en infraestructura HPC para aplicaciones de dominio específico</h1>
+                <p class="bl-bajada pb-autores">Juan M. Fernández, David Marcelo Petrocelli, Rosana Matuk, Daniel Lanson, Eduardo Zamudio, Leticia Cecilia Cagnina, Graciela Verónica Gil Costa y Marcelo Luis Errecalde</p>
+                <p class="bl-meta">XXVII Workshop de Investigadores en Ciencias de la Computación (WICC 2025), Mendoza, 10 y 11 de abril</p>
+            </div>
+        </header>
+
+        <main class="bl-entrada" data-cat="publicaciones">
+            <div class="container bl-angosto">
+                <p class="pb-acciones"><a class="pb-boton" href="https://sedici.unlp.edu.ar/handle/10915/183892" target="_blank" rel="noopener"><i class="fas fa-up-right-from-square"></i> SEDICI</a></p>
+                <dl class="pr-ficha">
+                    <div><dt>Tipo</dt><dd>Congreso</dd></div>
+                    <div><dt>Evento</dt><dd>XXVII Workshop de Investigadores en Ciencias de la Computación (WICC 2025)</dd></div>
+                    <div><dt>Versión publicada</dt><dd><a href="https://sedici.unlp.edu.ar/handle/10915/183892" target="_blank" rel="noopener">SEDICI, repositorio de la UNLP <i class="fas fa-up-right-from-square"></i></a></dd></div>
+                    <div><dt>Lugar</dt><dd>Mendoza</dd></div>
+                    <div><dt>Fecha</dt><dd>Abril 2025</dd></div>
+                    <div><dt>Páginas</dt><dd>72-76</dd></div>
+                    <div><dt>ISBN</dt><dd>978-987-575-267-2</dd></div>
+                    <div><dt>Idioma</dt><dd>Español</dd></div>
+                    <div><dt>Líneas de I+D</dt><dd><a href="/publicaciones/?linea=lenguaje">Modelos de lenguaje abiertos</a>, <a href="/publicaciones/?linea=hpc">HPC y seguridad para IA</a></dd></div>
+                    <div><dt>Proyectos</dt><dd><a href="/proyectos/ipac-clementina/">Fine-tuning y adaptación de Modelos de Lenguaje abiertos en Infraestructura HPC para aplicaciones de dominio específico</a>, <a href="/proyectos/llm-nube/">Modelos de lenguaje a gran escala sobre infraestructura basada en computación en la nube para la implementación de soluciones de Inteligencia Artificial Generativa</a></dd></div>
+                </dl>
+                <div class="bl-texto">
+                    <h2>Resumen</h2>
+                    <p>El lenguaje es una característica distintiva de la humanidad, y la conversación es su ámbito fundamental. La interacción conversacional entre máquinas y humanos ha sido una meta en la informática desde hace más de 70 años. Estas capacidades se investigan en el marco de la Inteligencia Artificial Generativa (IAG), que permite a las máquinas generar contenido nuevo y coherente en función de datos de entrenamiento. Las redes neuronales generativas adversarias y la arquitectura de transformers, que revolucionaron el campo, se destacan en la creación de contenido coherente y relevante. Modelos como GPT-4, LLaMA y DeepSeek-V3 han establecido nuevos estándares, demostrando la capacidad de los modelos de lenguaje a gran escala (LLM) para adaptarse a diversas tareas. Los LLM, al ser pre-entrenados con grandes volúmenes de datos, adquieren habilidades generales que pueden ajustarse a nuevas tareas específicas mediante técnicas de fine-tuning. Entre las técnicas de fine-tuning más relevantes, el método clásico ajusta todos los parámetros del modelo, siendo efectivo pero computacionalmente costoso. Las estrategias basadas en adapter tuning, compacter, BitFit así como LoRA y sus variantes ofrecen alternativas eficientes y modulares. A su vez, enfoques recientes como Mixture of Experts (MoE) se constituyen como alternativas para mejorar la eficiencia, activando solo una parte del modelo en cada inferencia. En este trabajo se describen las acciones emprendidas relacionadas con el fine-tuning y adaptación de modelos de lenguaje abiertos en el marco de la presentación a la categoría “Proyectos de Cálculo Intensivo (PCI)” de la Iniciativa de Proyectos Acelerados de Cálculo (IPAC), por medio de la utilización de la supercomputadora Clementina XXI, a partir de la colaboración interinstitucional entre el LICDIA-UNLu, el LIDIC-UNSL y el IIDII-UNaM.</p>
+                    <p class="pb-tags"><span>fine-tuning</span><span>HPC</span><span>dominio específico</span><span>modelos abiertos</span></p>
+                    <h2>Cómo citar</h2>
+                    <p class="pb-cita">Fernández, J. M.; Petrocelli, D. M.; Matuk, R.; Lanson, D.; Zamudio, E.; Cagnina, L. C.; Gil Costa, G. V.; Errecalde, M. L. (2025). Fine-tuning y adaptación de modelos de lenguaje abiertos en infraestructura HPC para aplicaciones de dominio específico. XXVII Workshop de Investigadores en Ciencias de la Computación (WICC 2025), Mendoza, 10 y 11 de abril.</p>
+                    <details class="pb-bibtex"><summary>BibTeX</summary><pre>@inproceedings{fernndez2025fine,
+  title = {Fine-tuning y adaptación de modelos de lenguaje abiertos en infraestructura HPC para aplicaciones de dominio específico},
+  author = {Fernández, Juan M. and Petrocelli, David Marcelo and Matuk, Rosana and Lanson, Daniel and Zamudio, Eduardo and Cagnina, Leticia Cecilia and Gil Costa, Graciela Verónica and Errecalde, Marcelo Luis},
+  year = {2025},
+  booktitle = {XXVII Workshop de Investigadores en Ciencias de la Computación (WICC 2025)},
+  pages = {72--76},
+  isbn = {978-987-575-267-2},
+  url = {https://licdia.unlu.edu.ar/publicaciones/2025-fine-tuning-hpc-wicc/}
+}</pre></details>
+                </div>
+            </div>
+        </main>
+    </article>
+
+    <footer class="bl-pie" lang="es">
+        <div class="container text-center">
+            <p>LICDIA - Laboratorio de Investigación en Ciencia de Datos e Inteligencia Artificial</p>
+            <p>Departamento de Ciencias Básicas - Universidad Nacional de Luján</p>
+            <p class="mt-3 mb-0"><a href="/">Inicio</a> - <a href="/publicaciones/">Publicaciones</a> - <a href="/blog/">Blog</a> - <a href="/blog/feed.xml">RSS</a></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

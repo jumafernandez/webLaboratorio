@@ -237,7 +237,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Diciembre 2026. Congreso. LLM y PLN.\nAutores: Camilo, M.; Fernández, J. M.; Errecalde, M.\nPresentado en: Second South American NLP School. JAIIO, Jornadas Argentinas de Informática, vol. 12, núm. 5, pp. 1-16. ISSN 2451-7496\nPalabras clave: PEFT, GaLore, fine-tuning, eficiencia, LLaMA.\nEnlace: https://revistas.unlp.edu.ar/JAIIO/article/view/22845",
+   "texto": "Diciembre 2026. Congreso. LLM y PLN.\nAutores: Camilo, M.; Fernández, J. M.; Errecalde, M.\nPresentado en: Second South American NLP School. JAIIO, Jornadas Argentinas de Informática, vol. 12, núm. 5, pp. 1-16. ISSN 2451-7496\nPalabras clave: PEFT, GaLore, fine-tuning, eficiencia, LLaMA.\nEnlace: /publicaciones/2026-peft-vs-galore/",
    "id": "S30"
   },
   {
@@ -245,7 +245,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Noviembre 2026. Congreso. Comunicación presentada, modalidad online. IA aplicada.\nAutores: Meretta, F.; Fernández, J. M.\nPresentado en: VI Congreso Internacional de Investigación en Contabilidad y Empresa (CIICE 2026), Barcelona, España, 2 al 4 de noviembre\nPalabras clave: automatización, analítica de datos, PyMEs, contabilidad.",
+   "texto": "Noviembre 2026. Congreso. Comunicación presentada, modalidad online. IA aplicada.\nAutores: Meretta, F.; Fernández, J. M.\nPresentado en: VI Congreso Internacional de Investigación en Contabilidad y Empresa (CIICE 2026), Barcelona, España, 2 al 4 de noviembre\nPalabras clave: automatización, analítica de datos, PyMEs, contabilidad.\nEnlace: /publicaciones/2026-contabilidad-digital-ciice/",
    "id": "S31"
   },
   {
@@ -253,7 +253,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Noviembre 2026. Póster. LLM y PLN.\nAutores: Camilo, M.; Fernández, J. M.; Errecalde, M.\nPresentado en: Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján\nPalabras clave: PEFT, DoRA, fine-tuning, eficiencia, LLaMA.\nEnlace: ../assets/posters/jornadas-2026/peft-vs-fft.pdf",
+   "texto": "Noviembre 2026. Póster. LLM y PLN.\nAutores: Camilo, M.; Fernández, J. M.; Errecalde, M.\nPresentado en: Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján\nPalabras clave: PEFT, DoRA, fine-tuning, eficiencia, LLaMA.\nEnlace: /publicaciones/2026-peft-vs-fft-jornadas/",
    "id": "S32"
   },
   {
@@ -261,7 +261,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Noviembre 2026. Póster. Blockchain.\nAutores: Duville, L.; Petrocelli, D.\nPresentado en: Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján\nPalabras clave: blockchain, tokens soulbound, credenciales académicas, verificación.\nEnlace: ../assets/posters/jornadas-2026/credenciales-soulbound.pdf",
+   "texto": "Noviembre 2026. Póster. Blockchain.\nAutores: Duville, L.; Petrocelli, D.\nPresentado en: Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján\nPalabras clave: blockchain, tokens soulbound, credenciales académicas, verificación.\nEnlace: /publicaciones/2026-credenciales-soulbound-jornadas/",
    "id": "S33"
   },
   {
@@ -269,7 +269,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Noviembre 2026. Póster. LLM y PLN.\nAutores: Fernández, J. M.; Tamasi, F.; Marchetti, S.; Oloriz, M. G.; Errecalde, M.\nPresentado en: Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján\nPalabras clave: RAG, normativa universitaria, SUDOCU, procedencia.\nEnlace: ../assets/posters/jornadas-2026/rag-sudocu.pdf",
+   "texto": "Noviembre 2026. Póster. LLM y PLN.\nAutores: Fernández, J. M.; Tamasi, F.; Marchetti, S.; Oloriz, M.; Errecalde, M.\nPresentado en: Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján\nPalabras clave: RAG, normativa universitaria, SUDOCU, procedencia.\nEnlace: /publicaciones/2026-rag-sudocu-jornadas/",
    "id": "S34"
   },
   {
@@ -277,7 +277,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Noviembre 2026. Póster. LLM y PLN.\nAutores: Fernández, J. M.; Errecalde, M.; Burdisso, S.\nPresentado en: Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján\nPalabras clave: memoria conversacional, embeddings, diálogo orientado a tareas.\nEnlace: ../assets/posters/jornadas-2026/embeddings-turnos.pdf",
+   "texto": "Noviembre 2026. Póster. LLM y PLN.\nAutores: Fernández, J. M.; Errecalde, M.; Burdisso, S.\nPresentado en: Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján\nPalabras clave: memoria conversacional, embeddings, diálogo orientado a tareas.\nEnlace: /publicaciones/2026-embeddings-turnos-jornadas/",
    "id": "S35"
   },
   {
@@ -285,7 +285,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Noviembre 2026. Póster. Educación superior.\nAutores: Fernández, J. M.; Petrocelli, D.; Tamasi, F.; Marchetti, S.; Ormella, D.; Dellepiane, P.; Ficcardi, M.\nPresentado en: Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján\nPalabras clave: retroalimentación formativa, evaluación, LLM, revisión docente.\nEnlace: ../assets/posters/jornadas-2026/lidia.pdf",
+   "texto": "Noviembre 2026. Póster. Educación superior.\nAutores: Fernández, J. M.; Petrocelli, D.; Tamasi, F.; Marchetti, S.; Ormella, D.; Dellepiane, P.; Ficcardi, M.\nPresentado en: Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján\nPalabras clave: retroalimentación formativa, evaluación, LLM, revisión docente.\nEnlace: /publicaciones/2026-lidia-jornadas/",
    "id": "S36"
   },
   {
@@ -293,7 +293,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Noviembre 2026. Póster. Visión por computadora.\nAutores: Marina, L.; Camilo, M.; Fernández, J. M.\nPresentado en: Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján\nPalabras clave: modelos de difusión, restauración de imágenes, patrimonio, transformers multimodales.\nEnlace: ../assets/posters/jornadas-2026/restauracion-fachadas.pdf",
+   "texto": "Noviembre 2026. Póster. Visión por computadora.\nAutores: Marina, L.; Camilo, M.; Fernández, J. M.\nPresentado en: Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján\nPalabras clave: modelos de difusión, restauración de imágenes, patrimonio, transformers multimodales.\nEnlace: /publicaciones/2026-restauracion-fachadas-jornadas/",
    "id": "S37"
   },
   {
@@ -301,7 +301,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Noviembre 2026. Póster. IA aplicada.\nAutores: Meretta, F.; Fernández, J. M.\nPresentado en: Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján\nPalabras clave: automatización, PyMEs, contabilidad, procesos contables.\nEnlace: ../assets/posters/jornadas-2026/contabilidad-pymes.pdf",
+   "texto": "Noviembre 2026. Póster. IA aplicada.\nAutores: Meretta, F.; Fernández, J. M.\nPresentado en: Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján\nPalabras clave: automatización, PyMEs, contabilidad, procesos contables.\nEnlace: /publicaciones/2026-contabilidad-pymes-jornadas/",
    "id": "S38"
   },
   {
@@ -309,7 +309,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Noviembre 2026. Póster. IA aplicada.\nAutores: Perelló, M.; Fernández, J. M.\nPresentado en: Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján\nPalabras clave: automatización, atención de reclamos, distribuidoras eléctricas, servicios públicos.\nEnlace: ../assets/posters/jornadas-2026/reclamos-distribuidoras.pdf",
+   "texto": "Noviembre 2026. Póster. IA aplicada.\nAutores: Perelló, M.; Fernández, J. M.\nPresentado en: Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján\nPalabras clave: automatización, atención de reclamos, distribuidoras eléctricas, servicios públicos.\nEnlace: /publicaciones/2026-reclamos-distribuidoras-jornadas/",
    "id": "S39"
   },
   {
@@ -317,7 +317,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Noviembre 2026. Póster. HPC y cloud.\nAutores: Petrocelli, D.; Hernando, A.; Fernández, J. M.\nPresentado en: Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján\nPalabras clave: GPU, cómputo compartido, planificación, LLM.\nEnlace: ../assets/posters/jornadas-2026/inferhive.pdf",
+   "texto": "Noviembre 2026. Póster. HPC y cloud.\nAutores: Petrocelli, D.; Hernando, A.; Fernández, J. M.\nPresentado en: Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján\nPalabras clave: GPU, cómputo compartido, planificación, LLM.\nEnlace: /publicaciones/2026-inferhive-jornadas/",
    "id": "S40"
   },
   {
@@ -325,7 +325,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Noviembre 2026. Póster. Ambiente y territorio.\nAutores: Vazquez, J. M.; Fernández, J. M.\nPresentado en: Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján\nPalabras clave: observación de la Tierra, suelos, modelos fundacionales, transferencia de aprendizaje.\nEnlace: ../assets/posters/jornadas-2026/suelos-geoespaciales.pdf",
+   "texto": "Noviembre 2026. Póster. Ambiente y territorio.\nAutores: Vazquez, J. M.; Fernández, J. M.\nPresentado en: Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján\nPalabras clave: observación de la Tierra, suelos, modelos fundacionales, transferencia de aprendizaje.\nEnlace: /publicaciones/2026-suelos-geoespaciales-jornadas/",
    "id": "S41"
   },
   {
@@ -333,7 +333,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Octubre 2026. Congreso. Trabajo distinguido — CACIC 2026. LLM y PLN.\nAutores: Fernández, J. M.; Errecalde, M.; Burdisso, S.\nPresentado en: XXXII Congreso Argentino de Ciencias de la Computación (CACIC 2026), Concepción del Uruguay, Entre Ríos, 5 al 9 de octubre. Libro de actas, edUTecNe. ISBN 978-987-8992-81-5\nPalabras clave: memoria conversacional, recuperación de información, diálogo.\nEnlace: pdf/remembering-the-flow-cacic2026.pdf",
+   "texto": "Octubre 2026. Congreso. Trabajo distinguido — CACIC 2026. LLM y PLN.\nAutores: Fernández, J. M.; Errecalde, M.; Burdisso, S.\nPresentado en: XXXII Congreso Argentino de Ciencias de la Computación (CACIC 2026), Concepción del Uruguay, Entre Ríos, 5 al 9 de octubre. Libro de actas, edUTecNe. ISBN 978-987-8992-81-5\nPalabras clave: memoria conversacional, recuperación de información, diálogo.\nEnlace: /publicaciones/2026-remembering-the-flow/",
    "id": "S42"
   },
   {
@@ -341,7 +341,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Octubre 2026. Congreso. LLM y PLN.\nAutores: Fernández, J. M.; Tamasi, F.; Marchetti, S.; Oloriz, M.; Errecalde, M.\nPresentado en: XXXII Congreso Argentino de Ciencias de la Computación (CACIC 2026), Concepción del Uruguay, Entre Ríos, 5 al 9 de octubre. Libro de actas, edUTecNe. ISBN 978-987-8992-81-5\nPalabras clave: RAG, normativa universitaria, estados de diálogo, procedencia.\nEnlace: pdf/rag-sudocu-cacic2026.pdf",
+   "texto": "Octubre 2026. Congreso. LLM y PLN.\nAutores: Fernández, J. M.; Tamasi, F.; Marchetti, S.; Oloriz, M.; Errecalde, M.\nPresentado en: XXXII Congreso Argentino de Ciencias de la Computación (CACIC 2026), Concepción del Uruguay, Entre Ríos, 5 al 9 de octubre. Libro de actas, edUTecNe. ISBN 978-987-8992-81-5\nPalabras clave: RAG, normativa universitaria, estados de diálogo, procedencia.\nEnlace: /publicaciones/2026-rag-sudocu/",
    "id": "S43"
   },
   {
@@ -349,7 +349,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Octubre 2026. Congreso. LLM y PLN.\nAutores: Pighin, M. E.; Fernández, J. M.\nPresentado en: XXXII Congreso Argentino de Ciencias de la Computación (CACIC 2026), Concepción del Uruguay, Entre Ríos, 5 al 9 de octubre. Libro de actas, edUTecNe. ISBN 978-987-8992-81-5\nPalabras clave: RAG, auditoría, industria farmacéutica, trazabilidad, GMP.\nEnlace: pdf/rag-gmp-cacic2026.pdf",
+   "texto": "Octubre 2026. Congreso. LLM y PLN.\nAutores: Pighin, M. E.; Fernández, J. M.\nPresentado en: XXXII Congreso Argentino de Ciencias de la Computación (CACIC 2026), Concepción del Uruguay, Entre Ríos, 5 al 9 de octubre. Libro de actas, edUTecNe. ISBN 978-987-8992-81-5\nPalabras clave: RAG, auditoría, industria farmacéutica, trazabilidad, GMP.\nEnlace: /publicaciones/2026-rag-auditorias-gmp/",
    "id": "S44"
   },
   {
@@ -357,7 +357,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Octubre 2026. Congreso. LLM y PLN.\nAutores: Baez, S.; Fernández, J. M.\nPresentado en: XXXII Congreso Argentino de Ciencias de la Computación (CACIC 2026), Concepción del Uruguay, Entre Ríos, 5 al 9 de octubre. Libro de actas, edUTecNe. ISBN 978-987-8992-81-5\nPalabras clave: sistemas multiagente, generación narrativa, juegos de rol.\nEnlace: pdf/dm-ai-cacic2026.pdf",
+   "texto": "Octubre 2026. Congreso. LLM y PLN.\nAutores: Baez, S.; Fernández, J. M.\nPresentado en: XXXII Congreso Argentino de Ciencias de la Computación (CACIC 2026), Concepción del Uruguay, Entre Ríos, 5 al 9 de octubre. Libro de actas, edUTecNe. ISBN 978-987-8992-81-5\nPalabras clave: sistemas multiagente, generación narrativa, juegos de rol.\nEnlace: /publicaciones/2026-dm-ai/",
    "id": "S45"
   },
   {
@@ -365,7 +365,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Septiembre 2026. Congreso. Conferencia magistral. LLM y PLN.\nAutores: Fernández, J. M.; Oloriz, M.; Petrocelli, D.\nPresentado en: I Congreso Internacional de Inteligencia Artificial e Interdisciplina, Universidad Autónoma Chapingo, México, 24 y 25 de septiembre\nPalabras clave: Transformers, modelos recurrentes, IA generativa, arquitecturas de IA.",
+   "texto": "Septiembre 2026. Congreso. Conferencia magistral. LLM y PLN.\nAutores: Fernández, J. M.; Oloriz, M.; Petrocelli, D.\nPresentado en: I Congreso Internacional de Inteligencia Artificial e Interdisciplina, Universidad Autónoma Chapingo, México, 24 y 25 de septiembre\nPalabras clave: Transformers, modelos recurrentes, IA generativa, arquitecturas de IA.\nEnlace: /publicaciones/2026-llm-actuales-chapingo/",
    "id": "S46"
   },
   {
@@ -373,7 +373,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Septiembre 2026. Congreso. Ambiente y territorio.\nAutores: Vazquez, J. M.; Fernández, J. M.\nPresentado en: I Congreso Internacional de Inteligencia Artificial e Interdisciplina, Universidad Autónoma Chapingo, México, 24 y 25 de septiembre\nPalabras clave: observación de la Tierra, transferencia de aprendizaje, suelos, Prithvi, TerraMind.",
+   "texto": "Septiembre 2026. Congreso. Ambiente y territorio.\nAutores: Vazquez, J. M.; Fernández, J. M.\nPresentado en: I Congreso Internacional de Inteligencia Artificial e Interdisciplina, Universidad Autónoma Chapingo, México, 24 y 25 de septiembre\nPalabras clave: observación de la Tierra, transferencia de aprendizaje, suelos, Prithvi, TerraMind.\nEnlace: /publicaciones/2026-fundacionales-geoespaciales-chapingo/",
    "id": "S47"
   },
   {
@@ -381,7 +381,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Agosto 2026. Póster. Segundo lugar — Poster Awards 2026. LLM y PLN.\nAutores: Camilo, M.; Fernández, J. M.; Errecalde, M.\nPresentado en: Second South American NLP School, Buenos Aires, 3 y 4 de agosto\nPalabras clave: PEFT, GaLore, fine-tuning, eficiencia, LLaMA.\nEnlace: ../assets/poster-peft-vs-galore-nlp-school-2026.pdf",
+   "texto": "Agosto 2026. Póster. Segundo lugar — Poster Awards 2026. LLM y PLN.\nAutores: Camilo, M.; Fernández, J. M.; Errecalde, M.\nPresentado en: Second South American NLP School, Buenos Aires, 3 y 4 de agosto\nPalabras clave: PEFT, GaLore, fine-tuning, eficiencia, LLaMA.\nEnlace: /publicaciones/2026-peft-vs-galore-nlp-school/",
    "id": "S48"
   },
   {
@@ -389,7 +389,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Junio 2026. Congreso. LLM y PLN.\nAutores: Camilo, M.; Fernández, J. M.; Errecalde, M.\nPresentado en: XIV Jornadas de Cloud Computing, Big Data & Emerging Topics (JCC-BD&ET 2026), La Plata\nPalabras clave: fine-tuning, LoRA, adaptación de dominio.",
+   "texto": "Junio 2026. Congreso. LLM y PLN.\nAutores: Camilo, M.; Fernández, J. M.; Errecalde, M.\nPresentado en: XIV Jornadas de Cloud Computing, Big Data & Emerging Topics (JCC-BD&ET 2026), La Plata\nPalabras clave: fine-tuning, LoRA, adaptación de dominio.\nEnlace: /publicaciones/2026-fft-vs-lora-jcc/",
    "id": "S49"
   },
   {
@@ -397,7 +397,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Junio 2026. Congreso. Seguridad.\nAutores: Petrocelli, D.; Fernández, J. M.\nPresentado en: XIV Jornadas de Cloud Computing, Big Data & Emerging Topics (JCC-BD&ET 2026), La Plata\nPalabras clave: agentes de IA, propiedad intelectual, multi-tenant, cloud.\nEnlace: pdf/defense-in-depth-jcc2026.pdf",
+   "texto": "Junio 2026. Congreso. Seguridad.\nAutores: Petrocelli, D.; Fernández, J. M.\nPresentado en: XIV Jornadas de Cloud Computing, Big Data & Emerging Topics (JCC-BD&ET 2026), La Plata\nPalabras clave: agentes de IA, propiedad intelectual, multi-tenant, cloud.\nEnlace: /publicaciones/2026-defense-in-depth-jcc/",
    "id": "S50"
   },
   {
@@ -405,7 +405,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Octubre 2025. Congreso. LLM y PLN.\nAutores: Robles, R. M.; Fernández, J. M.\nPresentado en: XXXI Congreso Argentino de Ciencias de la Computación (CACIC 2025), Viedma, Río Negro, 6 al 10 de octubre\nPalabras clave: agentes, CLI, Docker, lenguaje natural.\nEnlace: https://sedici.unlp.edu.ar/handle/10915/191417",
+   "texto": "Octubre 2025. Congreso. LLM y PLN.\nAutores: Robles, R. M.; Fernández, J. M.\nPresentado en: XXXI Congreso Argentino de Ciencias de la Computación (CACIC 2025), Viedma, Río Negro, 6 al 10 de octubre\nPalabras clave: agentes, CLI, Docker, lenguaje natural.\nEnlace: /publicaciones/2025-agente-cli-docker/",
    "id": "S51"
   },
   {
@@ -413,7 +413,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Octubre 2025. Congreso. LLM y PLN.\nAutores: Guerra, F.; Monti, K.; Fernández, J. M.\nPresentado en: XXXI Congreso Argentino de Ciencias de la Computación (CACIC 2025), Viedma, Río Negro, 6 al 10 de octubre\nPalabras clave: RAG, información académica, recuperación de información.\nEnlace: https://sedici.unlp.edu.ar/handle/10915/191535",
+   "texto": "Octubre 2025. Congreso. LLM y PLN.\nAutores: Guerra, F.; Monti, K.; Fernández, J. M.\nPresentado en: XXXI Congreso Argentino de Ciencias de la Computación (CACIC 2025), Viedma, Río Negro, 6 al 10 de octubre\nPalabras clave: RAG, información académica, recuperación de información.\nEnlace: /publicaciones/2025-rag-informacion-academica/",
    "id": "S52"
   },
   {
@@ -421,7 +421,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Abril 2025. Congreso. LLM y PLN.\nAutores: Fernández, J. M.; Petrocelli, D. M.; Matuk, R.; Lanson, D.; Zamudio, E.; Cagnina, L. C.; Errecalde, M. L.\nPresentado en: XXVII Workshop de Investigadores en Ciencias de la Computación (WICC 2025), Mendoza, 10 y 11 de abril\nPalabras clave: fine-tuning, HPC, dominio específico, modelos abiertos.\nEnlace: https://sedici.unlp.edu.ar/handle/10915/183892",
+   "texto": "Abril 2025. Congreso. LLM y PLN.\nAutores: Fernández, J. M.; Petrocelli, D. M.; Matuk, R.; Lanson, D.; Zamudio, E.; Cagnina, L. C.; Gil Costa, G. V.; Errecalde, M. L.\nPresentado en: XXVII Workshop de Investigadores en Ciencias de la Computación (WICC 2025), Mendoza, 10 y 11 de abril\nPalabras clave: fine-tuning, HPC, dominio específico, modelos abiertos.\nEnlace: /publicaciones/2025-fine-tuning-hpc-wicc/",
    "id": "S53"
   },
   {
@@ -429,7 +429,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Abril 2024. Congreso. LLM y PLN.\nAutores: Fernández, J. M.; Lanson, D.; Iglesias, A. N.; Cagnina, L. C.; Errecalde, M. L.\nPresentado en: XXVI Workshop de Investigadores en Ciencias de la Computación (WICC 2024), Puerto Madryn, 18 y 19 de abril\nPalabras clave: información ambiental, minería de textos, bases de datos textuales.\nEnlace: https://sedici.unlp.edu.ar/handle/10915/176171",
+   "texto": "Abril 2024. Congreso. LLM y PLN.\nAutores: Fernández, J. M.; Lanson, D.; Iglesias, A. N.; Cagnina, L. C.; Errecalde, M. L.\nPresentado en: XXVI Workshop de Investigadores en Ciencias de la Computación (WICC 2024), Puerto Madryn, 18 y 19 de abril\nPalabras clave: información ambiental, minería de textos, bases de datos textuales.\nEnlace: /publicaciones/2024-informacion-ambiental-wicc/",
    "id": "S54"
   },
   {
@@ -437,7 +437,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "2024. Revista. Educación superior.\nAutores: Fernández, J. M.; Oloriz, M. G.\nPresentado en: Razón Crítica, (17), 1-18\nPalabras clave: bimodalidad, discapacidad, inclusión, cohortes.\nEnlace: https://doi.org/10.21789/25007807.2015",
+   "texto": "2024. Revista. Educación superior.\nAutores: Fernández, J. M.; Oloriz, M. G.\nPresentado en: Razón Crítica, (17), 1-18\nPalabras clave: bimodalidad, discapacidad, inclusión, cohortes.\nEnlace: /publicaciones/2024-bimodalidad-discapacidad/",
    "id": "S55"
   },
   {
@@ -445,7 +445,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "2024. Libro. Edición científica.\nAutores: Pesado, P.; Fernández, J. M.; Panessi, W. (eds.)\nPresentado en: Cham: Springer, 2024. ISBN 978-3-031-62245-8\nPalabras clave: actas, edición, congreso.\nEnlace: https://link.springer.com/book/10.1007/978-3-031-62245-8",
+   "texto": "2024. Libro. Edición científica.\nAutores: Pesado, P.; Panessi, W.; Fernández, J. M. (eds.)\nPresentado en: Cham: Springer, 2024. ISBN 978-3-031-62245-8\nPalabras clave: actas, edición, congreso.\nEnlace: /publicaciones/2024-computer-science-cacic-2023/",
    "id": "S56"
   },
   {
@@ -453,7 +453,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "2024. Revista. Ambiente y territorio.\nAutores: Lanson, D. E.; Iglesias, A. N.; Fernández, J. M.; Rosenfeld, A.\nPresentado en: Anuario de la División Geografía, (18), 1-10\nPalabras clave: SIAI, gestión pública, información ambiental, escala local.\nEnlace: https://anuario-geografia.unlu.edu.ar/anugeografia/article/view/218",
+   "texto": "2024. Revista. Ambiente y territorio.\nAutores: Lanson, D. E.; Iglesias, A. N.; Fernández, J. M.; Rosenfeld, A.\nPresentado en: Anuario de la División Geografía, (18), 1-10\nPalabras clave: SIAI, gestión pública, información ambiental, escala local.\nEnlace: /publicaciones/2024-siai-anuario-geografia/",
    "id": "S57"
   },
   {
@@ -461,7 +461,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "2024. Revista. Ambiente y territorio.\nAutores: Lanson, D.; Iglesias, A. N.; Fernández, J. M.\nPresentado en: Cuadernos de Extensión Universitaria de la UNLPam, Vol. 8, N.º 2, julio-diciembre 2024, Dossier. ISSN 2451-5930, e-ISSN 2718-7500\nPalabras clave: SIAI, extensión universitaria, gestión ambiental.\nEnlace: https://doi.org/10.19137/cuadex-2024-08-0201",
+   "texto": "2024. Revista. Ambiente y territorio.\nAutores: Lanson, D.; Iglesias, A. N.; Fernández, J. M.\nPresentado en: Cuadernos de Extensión Universitaria de la UNLPam, Vol. 8, N.º 2, julio-diciembre 2024, Dossier. ISSN 2451-5930, e-ISSN 2718-7500\nPalabras clave: SIAI, extensión universitaria, gestión ambiental.\nEnlace: /publicaciones/2024-siai-cuadernos-extension/",
    "id": "S58"
   },
   {
@@ -469,7 +469,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "2023. Congreso. LLM y PLN.\nAutores: Fernández, J. M.; Errecalde, M. L.\nPresentado en: XXVIII Congreso Argentino de Ciencias de la Computación (CACIC 2022)\nPalabras clave: clasificación de texto, desbalanceo, correo electrónico, recuperación de instancias.\nEnlace: https://sedici.unlp.edu.ar/handle/10915/149456",
+   "texto": "2023. Congreso. LLM y PLN.\nAutores: Fernández, J. M.; Errecalde, M. L.\nPresentado en: XXVIII Congreso Argentino de Ciencias de la Computación (CACIC 2022)\nPalabras clave: clasificación de texto, desbalanceo, correo electrónico, recuperación de instancias.\nEnlace: /publicaciones/2023-instance-retrieval-cacic/",
    "id": "S59"
   },
   {
@@ -477,7 +477,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Abril 2023. Congreso. Educación superior.\nAutores: Oloriz, M.; Fernández, J. M.; Jara, C.; Martínez, C.; Baquel, R.; Bertoglio, S.; Delfino, H.\nPresentado en: XXV Workshop de Investigadores en Ciencias de la Computación, Universidad Nacional del Noroeste, abril de 2023\nPalabras clave: abandono, aprendizaje automático, minería de datos.\nEnlace: pdf/abandono-unlu-wicc2023.pdf",
+   "texto": "Abril 2023. Congreso. Educación superior.\nAutores: Oloriz, M. G.; Fernández, J. M.; Jara, C.; Martínez, C.; Baquel, R.; Bertoglio, S.; Delfino, H.\nPresentado en: XXV Workshop de Investigadores en Ciencias de la Computación, Universidad Nacional del Noroeste, abril de 2023\nPalabras clave: abandono, aprendizaje automático, minería de datos.\nEnlace: /publicaciones/2023-abandono-unlu-wicc/",
    "id": "S60"
   },
   {
@@ -485,7 +485,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "2023. Congreso. Educación superior.\nAutores: Martínez, C.; Delfino, H.; Bertoglio, S.; Oloriz, M.; Fernández, J. M.\nPresentado en: L Coloquio Argentino de Estadística 2023, Argentina\nPalabras clave: clustering, estadística, universidades.",
+   "texto": "2023. Congreso. Educación superior.\nAutores: Martínez, C.; Delfino, H.; Bertoglio, S.; Oloriz, M.; Fernández, J. M.\nPresentado en: L Coloquio Argentino de Estadística 2023, Argentina\nPalabras clave: clustering, estadística, universidades.\nEnlace: /publicaciones/2023-agrupamiento-universidades/",
    "id": "S61"
   },
   {
@@ -493,7 +493,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "2023. Congreso. Ambiente y territorio.\nAutores: Iglesias, A. N.; Lanson, D.; Fernández, J. M.; Martínez, A.\nPresentado en: 4th Polish-Colombian International Symposium\nPalabras clave: ordenamiento territorial, gestión ambiental, gobiernos locales.",
+   "texto": "2023. Congreso. Ambiente y territorio.\nAutores: Iglesias, A. N.; Lanson, D.; Fernández, J. M.; Martínez, A.\nPresentado en: 4th Polish-Colombian International Symposium\nPalabras clave: ordenamiento territorial, gestión ambiental, gobiernos locales.\nEnlace: /publicaciones/2023-siai-polish-colombian/",
    "id": "S62"
   },
   {
@@ -501,7 +501,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "2022. Revista. Educación superior.\nAutores: Oloriz, M.; Rissi, M.; Fernández, J. M.; Masón, M. R.\nPresentado en: RAN — Revista Academia & Negocios, 8(2)\nPalabras clave: certificación de títulos, gestión pública, acceso a la información.\nEnlace: https://doi.org/10.29393/ran8-12acmm40012",
+   "texto": "2022. Revista. Educación superior.\nAutores: Oloriz, M.; Rissi, M.; Fernández, J. M.; Masón, M. R.\nPresentado en: RAN — Revista Academia & Negocios, 8(2)\nPalabras clave: certificación de títulos, gestión pública, acceso a la información.\nEnlace: /publicaciones/2022-certificacion-titulos-ran/",
    "id": "S63"
   },
   {
@@ -509,7 +509,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Junio 2022. Congreso. 2 citas. LLM y PLN.\nAutores: Fernández, J. M.; Errecalde, M.\nPresentado en: Conference on Cloud Computing, Big Data & Emerging Topics (pp. 75-90). Cham: Springer International Publishing\nPalabras clave: clasificación de texto, semi-supervisado, selección de atributos, correo electrónico.\nEnlace: https://doi.org/10.1007/978-3-031-14599-5_6",
+   "texto": "Junio 2022. Congreso. 2 citas. LLM y PLN.\nAutores: Fernández, J. M.; Errecalde, M.\nPresentado en: Conference on Cloud Computing, Big Data & Emerging Topics (pp. 75-90). Cham: Springer International Publishing\nPalabras clave: clasificación de texto, semi-supervisado, selección de atributos, correo electrónico.\nEnlace: /publicaciones/2022-multiclass-email-jcc/",
    "id": "S64"
   },
   {
@@ -517,7 +517,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Abril 2021. Congreso. LLM y PLN.\nAutores: Fernández, J. M.; Cavasín, N.; Rodríguez, A.; Errecalde, M.\nPresentado en: XXIII Workshop de Investigadores en Ciencias de la Computación, Universidad Nacional de Chilecito, abril de 2021. ISBN 978-987-24611-3-3\nPalabras clave: clasificación de texto, correo electrónico.\nEnlace: https://doi.org/10.35537/10915/152375",
+   "texto": "Abril 2021. Congreso. LLM y PLN.\nAutores: Fernández, J. M.; Cavasín, N.; Rodríguez, A.; Errecalde, M.\nPresentado en: XXIII Workshop de Investigadores en Ciencias de la Computación, Universidad Nacional de Chilecito, abril de 2021. ISBN 978-987-24611-3-3\nPalabras clave: clasificación de texto, correo electrónico.\nEnlace: /publicaciones/2021-clasificacion-correos-wicc/",
    "id": "S65"
   },
   {
@@ -525,7 +525,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "2021. Congreso. LLM y PLN.\nAutores: Fernández, J. M.; Cavasin, N.; Errecalde, M.\nPresentado en: Short Papers of the 9th Conference on Cloud Computing, Big Data & Emerging Topics (p. 20). Facultad de Informática (UNLP). ISBN 978-950-34-2016-4\nPalabras clave: clasificación de texto, redes neuronales, español.\nEnlace: https://sedici.unlp.edu.ar/handle/10915/125140",
+   "texto": "2021. Congreso. LLM y PLN.\nAutores: Fernández, J. M.; Cavasín, N.; Errecalde, M.\nPresentado en: Short Papers of the 9th Conference on Cloud Computing, Big Data & Emerging Topics (p. 20). Facultad de Informática (UNLP). ISBN 978-950-34-2016-4\nPalabras clave: clasificación de texto, redes neuronales, español.\nEnlace: /publicaciones/2021-clasificacion-texto-jcc/",
    "id": "S66"
   },
   {
@@ -533,7 +533,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "2021. Congreso. 1 cita. HPC y cloud.\nAutores: Petrocelli, D.; De Giusti, A. E.; Naiouf, M.\nPresentado en: Euro-Par 2021 PhD Symposium (Parallel and Distributed Processing), Lisboa, Portugal\nPalabras clave: microservicios, contenedores, dispositivos móviles, cómputo intensivo.\nEnlace: https://doi.org/10.1007/978-3-031-06156-1_47",
+   "texto": "2021. Congreso. 1 cita. HPC y cloud.\nAutores: Petrocelli, D.; De Giusti, A. E.; Naiouf, M.\nPresentado en: Euro-Par 2021 PhD Symposium (Parallel and Distributed Processing), Lisboa, Portugal\nPalabras clave: microservicios, contenedores, dispositivos móviles, cómputo intensivo.\nEnlace: /publicaciones/2021-plataforma-colaborativa-europar/",
    "id": "S67"
   },
   {
@@ -541,7 +541,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "2020. Congreso. HPC y cloud.\nAutores: Petrocelli, D.; De Giusti, A. E.; Naiouf, M.\nPresentado en: 7.ª Conferencia Iberoamericana de Computação Aplicada, Lisboa, Portugal\nPalabras clave: HPC, nube, contenedores, bajo consumo.\nEnlace: https://doi.org/10.33965/ciawi_ciaca2020_202015l006",
+   "texto": "2020. Congreso. HPC y cloud.\nAutores: Petrocelli, D.; De Giusti, A. E.; Naiouf, M.\nPresentado en: 7.ª Conferencia Iberoamericana de Computação Aplicada, Lisboa, Portugal\nPalabras clave: HPC, nube, contenedores, bajo consumo.\nEnlace: /publicaciones/2020-plataforma-colaborativa-ciaca/",
    "id": "S68"
   },
   {
@@ -549,7 +549,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "2020. Congreso. 1 cita. HPC y cloud.\nAutores: Petrocelli, D.; De Giusti, A. E.; Naiouf, M.\nPresentado en: Short Papers of the 8th Conference on Cloud Computing, Big Data & Emerging Topics (JCC-BD&ET 2020)\nPalabras clave: microservicios, contenedores, móviles, cómputo intensivo.\nEnlace: https://sedici.unlp.edu.ar/handle/10915/104766",
+   "texto": "2020. Congreso. 1 cita. HPC y cloud.\nAutores: Petrocelli, D.; De Giusti, A. E.; Naiouf, M.\nPresentado en: Short Papers of the 8th Conference on Cloud Computing, Big Data & Emerging Topics (JCC-BD&ET 2020)\nPalabras clave: microservicios, contenedores, móviles, cómputo intensivo.\nEnlace: /publicaciones/2020-plataforma-movil-jcc/",
    "id": "S69"
   },
   {
@@ -557,7 +557,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "2020. Revista. 2 citas. Educación superior.\nAutores: Oloriz, M.; Fernández, J. M.\nPresentado en: Revista RETOS XXI, 4(1)\nPalabras clave: rendimiento académico, discapacidad, inclusión.\nEnlace: https://doi.org/10.33412/retosxxi.v4.1.2792",
+   "texto": "2020. Revista. 2 citas. Educación superior.\nAutores: Oloriz, M.; Fernández, J. M.\nPresentado en: Revista RETOS XXI, 4(1)\nPalabras clave: rendimiento académico, discapacidad, inclusión.\nEnlace: /publicaciones/2020-rendimiento-discapacidad-retos/",
    "id": "S70"
   },
   {
@@ -565,7 +565,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "2020. Congreso. 10 citas. Visión por computadora.\nAutores: Del Gobbo, J.; Matuk Herrera, R.\nPresentado en: Advances in Image Manipulation (AIM) Workshop, ECCV 2020\nPalabras clave: detección de texto, manga, segmentación, dataset.\nEnlace: https://doi.org/10.1007/978-3-030-67070-2_38",
+   "texto": "2020. Congreso. 10 citas. Visión por computadora.\nAutores: Del Gobbo, J.; Matuk Herrera, R.\nPresentado en: Advances in Image Manipulation (AIM) Workshop, ECCV 2020\nPalabras clave: detección de texto, manga, segmentación, dataset.\nEnlace: /publicaciones/2020-manga-text-detection/",
    "id": "S71"
   },
   {
@@ -573,7 +573,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "2019. Congreso. 1 cita. HPC y cloud.\nAutores: Petrocelli, D.; De Giusti, A. E.; Naiouf, M.\nPresentado en: VII Conference Cloud Computing & Big Data, La Plata. ISBN 978-3-030-27713-0, pp. 16-27\nPalabras clave: ARM, HPC, nube híbrida, elasticidad.\nEnlace: https://doi.org/10.1007/978-3-030-27713-0_2",
+   "texto": "2019. Congreso. 1 cita. HPC y cloud.\nAutores: Petrocelli, D.; De Giusti, A. E.; Naiouf, M.\nPresentado en: VII Conference Cloud Computing & Big Data, La Plata. ISBN 978-3-030-27713-0, pp. 16-27\nPalabras clave: ARM, HPC, nube híbrida, elasticidad.\nEnlace: /publicaciones/2019-hybrid-elastic-hpc/",
    "id": "S72"
   },
   {
@@ -581,7 +581,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "2018. Congreso. Visión por computadora.\nAutores: Barijhoff, H.; Matuk Herrera, R.\nPresentado en: Machine Learning Open Source Software Workshop, NIPS, Montreal, Canadá, 2018\nPalabras clave: PyTorch, corteza visual, neurociencia computacional, software libre.\nEnlace: https://openreview.net/forum?id=rJex9Mc0Y7",
+   "texto": "2018. Congreso. Visión por computadora.\nAutores: Barijhoff, H.; Matuk Herrera, R.\nPresentado en: Machine Learning Open Source Software Workshop, NIPS, Montreal, Canadá, 2018\nPalabras clave: PyTorch, corteza visual, neurociencia computacional, software libre.\nEnlace: /publicaciones/2018-pylissom/",
    "id": "S73"
   },
   {
@@ -589,7 +589,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "2017. Congreso. Visión por computadora.\nAutores: Barijhoff, H.; Matuk Herrera, R.\nPresentado en: Women in Machine Learning Workshop, NIPS, Long Beach, EE. UU., 2017\nPalabras clave: redes autoorganizadas, reconocimiento de expresiones, bioinspiración.",
+   "texto": "2017. Congreso. Visión por computadora.\nAutores: Barijhoff, H.; Matuk Herrera, R.\nPresentado en: Women in Machine Learning Workshop, NIPS, Long Beach, EE. UU., 2017\nPalabras clave: redes autoorganizadas, reconocimiento de expresiones, bioinspiración.\nEnlace: /publicaciones/2017-expression-recognition-wiml/",
    "id": "S74"
   },
   {
@@ -597,7 +597,7 @@
    "url": "/publicaciones/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "2017. Congreso. HPC y cloud.\nAutores: Petrocelli, D.; De Giusti, A. E.; Naiouf, M.\nPresentado en: CACIC 2017 — XXIII Congreso Argentino de Ciencias de la Computación, XVIII Workshop de Procesamiento Distribuido y Paralelo (WPDP), pp. 216-225\nPalabras clave: procesamiento paralelo, nube, móviles, bajo costo.",
+   "texto": "2017. Congreso. HPC y cloud.\nAutores: Petrocelli, D.; De Giusti, A. E.; Naiouf, M.\nPresentado en: CACIC 2017 — XXIII Congreso Argentino de Ciencias de la Computación, XVIII Workshop de Procesamiento Distribuido y Paralelo (WPDP), pp. 216-225\nPalabras clave: procesamiento paralelo, nube, móviles, bajo costo.\nEnlace: /publicaciones/2017-procesamiento-cloud-movil-cacic/",
    "id": "S75"
   },
   {
@@ -733,7 +733,7 @@
    "url": "/blog/posters-jornadas-2026/",
    "ancla": "p-peft-vs-fft",
    "tipo": "texto",
-   "texto": "Resumen: El costo de adaptar Grandes Modelos de Lenguaje (LLM) a dominios específicos impulsó estrategias de ajuste fino eficiente en parámetros (PEFT) como alternativa al ajuste fino completo (FFT). Este trabajo, basado en un artículo enviado a JCS&T, evalúa LoRA, DoRA, QLoRA y QDoRA frente al FFT sobre 19.974 registros del dominio de Cs. de la Computación del repositorio institucional SEDICI, con LLaMA 3.1 8B Instruct como base. La tarea es la clasificación del tipo de recurso documental, formulada como generación condicional de texto, variando el rango de los adaptadores y las capas intervenidas. Los experimentos se ejecutaron en la supercomputadora Clementina XXI. Los resultados demuestran que DoRA con rango 32 alcanza el F1-Macro más alto (0,657), superando al FFT (0,642) con solo el 1,05 % de parámetros entrenables. Asimismo, la cuantización a 4 bits reduce la memoria máxima utilizada a 14,1 GB. No obstante, se observa una desconexión entre la fracción de parámetros entrenables y la velocidad: DoRA requiere 16,6 h, más del doble que el FFT. Para mitigarlo, se incorpora como novedad en este trabajo, el paralelismo de datos distribuido (DDP), que replica el modelo en varias GPU y promedia sus gradientes. Con 4 GPU en un nodo y 8 en dos nodos, el entrenamiento resulta hasta 7 veces más rápido; sin embargo, el incremento del lote global reduce el F1-Macro, lo que motiva la búsqueda de estrategias para preservarlo. En conjunto, se confirma que entrenar menos parámetros no garantiza entrenar más rápido.\nPóster en PDF: /assets/posters/jornadas-2026/peft-vs-fft.pdf",
+   "texto": "Resumen: El costo de adaptar Grandes Modelos de Lenguaje (LLM) a dominios específicos impulsó estrategias de ajuste fino eficiente en parámetros (PEFT) como alternativa al ajuste fino completo (FFT). Este trabajo, basado en un artículo enviado a JCS&T, evalúa LoRA, DoRA, QLoRA y QDoRA frente al FFT sobre 19.974 registros del dominio de Cs. de la Computación del repositorio institucional SEDICI, con LLaMA 3.1 8B Instruct como base. La tarea es la clasificación del tipo de recurso documental, formulada como generación condicional de texto, variando el rango de los adaptadores y las capas intervenidas. Los experimentos se ejecutaron en la supercomputadora Clementina XXI. Los resultados demuestran que DoRA con rango 32 alcanza el F1-Macro más alto (0,657), superando al FFT (0,642) con solo el 1,05 % de parámetros entrenables. Asimismo, la cuantización a 4 bits reduce la memoria máxima utilizada a 14,1 GB. No obstante, se observa una desconexión entre la fracción de parámetros entrenables y la velocidad: DoRA requiere 16,6 h, más del doble que el FFT. Para mitigarlo, se incorpora como novedad en este trabajo, el paralelismo de datos distribuido (DDP), que replica el modelo en varias GPU y promedia sus gradientes. Con 4 GPU en un nodo y 8 en dos nodos, el entrenamiento resulta hasta 7 veces más rápido; sin embargo, el incremento del lote global reduce el F1-Macro, lo que motiva la búsqueda de estrategias para preservarlo. En conjunto, se confirma que entrenar menos parámetros no garantiza entrenar más rápido.\nPóster en PDF: /publicaciones/2026-peft-vs-fft-jornadas/peft-vs-fft.pdf",
    "id": "S92"
   },
   {
@@ -749,7 +749,7 @@
    "url": "/blog/posters-jornadas-2026/",
    "ancla": "p-credenciales-soulbound",
    "tipo": "texto",
-   "texto": "Resumen: La certificación de logros académicos en Argentina se apoya en un circuito de firma digital (SIU-Guaraní, SICER) que depende de la continuidad institucional del emisor y no da al estudiante control portable sobre sus credenciales. Según el árbol de decisión de Wüst y Gervais, blockchain se justifica aquí solo por dos argumentos: verificabilidad independiente de la disponibilidad del emisor y supervivencia de la credencial ante el cierre institucional. Esta tesina de grado en curso diseña y evalúa un prototipo de credenciales no transferibles y revocables mediante tokens soulbound (ERC-5484), con aceptación explícita del estudiante, revocación institucional, registro on-chain de emisores autorizados y reemisión ante la pérdida de clave privada, desplegado sobre la testnet Sepolia, sin datos personales en la cadena; el marco legal (leyes 25.326 y 25.506) requiere además acoplarlo a firma digital certificada para acreditar autoría. La evaluación tiene dos niveles: esos dos argumentos se contrastan analíticamente con el modelo de amenazas del circuito PKI vigente. La viabilidad técnica se mide en una prueba piloto con estudiantes ingresantes y avanzados que recorren el flujo de emisión, aceptación y validación externa, registrando tiempo de emisión, tiempo de validación, costo de gas por credencial proyectado a Ethereum y redes L2, y porcentaje de adopción del flujo completo. El baseline sin blockchain surge de tiempos documentados y de entrevistas con personal de Secretaría Académica, y una encuesta post-piloto releva barreras de adopción. El resultado se considera válido aunque la mejora frente a PKI resulte acotada o nula.\nPóster en PDF: /assets/posters/jornadas-2026/credenciales-soulbound.pdf",
+   "texto": "Resumen: La certificación de logros académicos en Argentina se apoya en un circuito de firma digital (SIU-Guaraní, SICER) que depende de la continuidad institucional del emisor y no da al estudiante control portable sobre sus credenciales. Según el árbol de decisión de Wüst y Gervais, blockchain se justifica aquí solo por dos argumentos: verificabilidad independiente de la disponibilidad del emisor y supervivencia de la credencial ante el cierre institucional. Esta tesina de grado en curso diseña y evalúa un prototipo de credenciales no transferibles y revocables mediante tokens soulbound (ERC-5484), con aceptación explícita del estudiante, revocación institucional, registro on-chain de emisores autorizados y reemisión ante la pérdida de clave privada, desplegado sobre la testnet Sepolia, sin datos personales en la cadena; el marco legal (leyes 25.326 y 25.506) requiere además acoplarlo a firma digital certificada para acreditar autoría. La evaluación tiene dos niveles: esos dos argumentos se contrastan analíticamente con el modelo de amenazas del circuito PKI vigente. La viabilidad técnica se mide en una prueba piloto con estudiantes ingresantes y avanzados que recorren el flujo de emisión, aceptación y validación externa, registrando tiempo de emisión, tiempo de validación, costo de gas por credencial proyectado a Ethereum y redes L2, y porcentaje de adopción del flujo completo. El baseline sin blockchain surge de tiempos documentados y de entrevistas con personal de Secretaría Académica, y una encuesta post-piloto releva barreras de adopción. El resultado se considera válido aunque la mejora frente a PKI resulte acotada o nula.\nPóster en PDF: /publicaciones/2026-credenciales-soulbound-jornadas/credenciales-soulbound.pdf",
    "id": "S94"
   },
   {
@@ -765,7 +765,7 @@
    "url": "/blog/posters-jornadas-2026/",
    "ancla": "p-rag-sudocu",
    "tipo": "texto",
-   "texto": "Resumen: Los portales de normativa universitaria suelen ofrecer búsqueda por atributos del acto, como el tipo, número u órgano emisor, que resultan familiares para el personal administrativo pero no para quien, ajeno a la gestión universitaria, busca información sobre una situación concreta. El Sistema Único Documental (SUDOCU), creado por la UNGS, adoptado por el SIU y utilizado por 37 instituciones, ofrece una base común: un módulo de publicación con interfaz de acceso uniforme. En este trabajo, que revisa y actualiza un artículo presentado en CACIC 2026, se presenta un sistema de consulta conversacional de normativa desarrollado en el LICDIA, que emplea generación aumentada por recuperación (RAG), responde en lenguaje natural y respalda cada afirmación con el fragmento citado y el enlace al documento oficial. El sistema opera sobre todos los actos publicados por la UNLu (21.344 documentos), segmentados por unidad normativa; combina recuperación semántica y léxica para preservar los identificadores normativos y mantiene un estado de diálogo visible y editable que resuelve repreguntas elípticas. En la evaluación, las consultas por identificador se resuelven íntegramente, la cobertura en repreguntas elípticas asciende de 0,12 a 0,93 y el 97 % de los actos citados tiene correspondencia con lo recuperado. La validación humana complementa estas métricas: cinco evaluadores calificaron utilidad, fidelidad, completitud y claridad por encima de 4,5 sobre 5. Diseñado para ser portable, el sistema está implementado en la UNLu, se replicó en la UNSL solo mediante configuración, y puede desplegarse en cualquier institución con un portal SUDOCU.\nPóster en PDF: /assets/posters/jornadas-2026/rag-sudocu.pdf",
+   "texto": "Resumen: Los portales de normativa universitaria suelen ofrecer búsqueda por atributos del acto, como el tipo, número u órgano emisor, que resultan familiares para el personal administrativo pero no para quien, ajeno a la gestión universitaria, busca información sobre una situación concreta. El Sistema Único Documental (SUDOCU), creado por la UNGS, adoptado por el SIU y utilizado por 37 instituciones, ofrece una base común: un módulo de publicación con interfaz de acceso uniforme. En este trabajo, que revisa y actualiza un artículo presentado en CACIC 2026, se presenta un sistema de consulta conversacional de normativa desarrollado en el LICDIA, que emplea generación aumentada por recuperación (RAG), responde en lenguaje natural y respalda cada afirmación con el fragmento citado y el enlace al documento oficial. El sistema opera sobre todos los actos publicados por la UNLu (21.344 documentos), segmentados por unidad normativa; combina recuperación semántica y léxica para preservar los identificadores normativos y mantiene un estado de diálogo visible y editable que resuelve repreguntas elípticas. En la evaluación, las consultas por identificador se resuelven íntegramente, la cobertura en repreguntas elípticas asciende de 0,12 a 0,93 y el 97 % de los actos citados tiene correspondencia con lo recuperado. La validación humana complementa estas métricas: cinco evaluadores calificaron utilidad, fidelidad, completitud y claridad por encima de 4,5 sobre 5. Diseñado para ser portable, el sistema está implementado en la UNLu, se replicó en la UNSL solo mediante configuración, y puede desplegarse en cualquier institución con un portal SUDOCU.\nPóster en PDF: /publicaciones/2026-rag-sudocu-jornadas/rag-sudocu.pdf",
    "id": "S96"
   },
   {
@@ -781,7 +781,7 @@
    "url": "/blog/posters-jornadas-2026/",
    "ancla": "p-embeddings-turnos",
    "tipo": "texto",
-   "texto": "Resumen: En el diálogo orientado a tareas, cada turno se representa predominantemente mediante un vector denso (embedding) que orienta las decisiones del agente. Su significado depende de la historia acumulada, pero el vector suele calcularse de forma aislada. Estas representaciones pueden servir también como consultas a una memoria de situaciones de otras conversaciones, cuya utilidad exige que situaciones funcionalmente análogas queden próximas. En este trabajo, que revisa y actualiza un artículo presentado en CACIC 2026, se estudia cuánta historia debe incorporar la representación de un turno. Se comparan embeddings estáticos, un estado acumulativo normalizado y una media móvil exponencial (EMA) calibrada, sobre dos codificadores de propósito general y uno específico de diálogo (Dialog2Flow), en una colección de un millón de turnos con búsqueda aproximada de vecinos. Un modelo de lenguaje juzga la utilidad de los vecinos recuperados, siempre de otras conversaciones (MSS@10, de 1 a 5). Sobre Dialog2Flow, el estado acumulativo eleva la puntuación de 3,29 a 3,66 y mejora entre el 65 y el 68 % de las consultas; la EMA (α = 0,6) agrega una mejora menor pero significativa, también en consultas no usadas para calibrarla. Sobre los codificadores generales, la acumulación no aporta mejoras. El valor de recordar depende así de la geometría del espacio de base y no de la acumulación en sí: codificar la historia en la representación del turno es una vía eficaz hacia la memoria conversacional cuando ese espacio ya organiza los turnos según su función comunicativa.\nPóster en PDF: /assets/posters/jornadas-2026/embeddings-turnos.pdf",
+   "texto": "Resumen: En el diálogo orientado a tareas, cada turno se representa predominantemente mediante un vector denso (embedding) que orienta las decisiones del agente. Su significado depende de la historia acumulada, pero el vector suele calcularse de forma aislada. Estas representaciones pueden servir también como consultas a una memoria de situaciones de otras conversaciones, cuya utilidad exige que situaciones funcionalmente análogas queden próximas. En este trabajo, que revisa y actualiza un artículo presentado en CACIC 2026, se estudia cuánta historia debe incorporar la representación de un turno. Se comparan embeddings estáticos, un estado acumulativo normalizado y una media móvil exponencial (EMA) calibrada, sobre dos codificadores de propósito general y uno específico de diálogo (Dialog2Flow), en una colección de un millón de turnos con búsqueda aproximada de vecinos. Un modelo de lenguaje juzga la utilidad de los vecinos recuperados, siempre de otras conversaciones (MSS@10, de 1 a 5). Sobre Dialog2Flow, el estado acumulativo eleva la puntuación de 3,29 a 3,66 y mejora entre el 65 y el 68 % de las consultas; la EMA (α = 0,6) agrega una mejora menor pero significativa, también en consultas no usadas para calibrarla. Sobre los codificadores generales, la acumulación no aporta mejoras. El valor de recordar depende así de la geometría del espacio de base y no de la acumulación en sí: codificar la historia en la representación del turno es una vía eficaz hacia la memoria conversacional cuando ese espacio ya organiza los turnos según su función comunicativa.\nPóster en PDF: /publicaciones/2026-embeddings-turnos-jornadas/embeddings-turnos.pdf",
    "id": "S98"
   },
   {
@@ -797,7 +797,7 @@
    "url": "/blog/posters-jornadas-2026/",
    "ancla": "p-lidia",
    "tipo": "texto",
-   "texto": "Resumen: La literatura sobre evaluación formativa sostiene que la retroalimentación favorece el aprendizaje cuando es oportuna, se apoya en criterios explícitos y habilita una nueva oportunidad de producción: una devolución posterior al cierre de la instancia informa sobre el resultado, pero no reduce la distancia entre el desempeño alcanzado y el esperado. El costo de sostener esas condiciones crece con la cantidad de estudiantes, con la apertura de la consigna, dado que un trabajo abierto exige argumentar criterio por criterio, y con el número de entregas que se devuelva a cada uno; lo primero que se resigna es la iteración, y la devolución se reduce a una calificación final. Se presenta LidIA, un sistema web desarrollado en el LICDIA con la participación del SIED de la UNLu, que redacta una propuesta de devolución para cada entrega. Admite trabajos abiertos con entregas sucesivas y repreguntas, exámenes escritos y cuestionarios de opción múltiple; los escritos pueden desarrollarse en la plataforma o rendirse en papel y subirse por fotografía. Se integra al campus virtual mediante LTI 1.3. El modelo no aporta criterios propios: evalúa según la rúbrica del equipo docente y el programa del curso, asignando a cada criterio uno de cuatro estados, de los que la calificación se deriva por código. En las instancias sujetas a calificación, ninguna devolución llega al estudiante sin revisión docente: el juicio evaluativo permanece en el equipo docente, que edita la propuesta antes de publicarla. El sistema registra cuánto la reescribe, magnitud prevista como medida de utilidad.\nPóster en PDF: /assets/posters/jornadas-2026/lidia.pdf",
+   "texto": "Resumen: La literatura sobre evaluación formativa sostiene que la retroalimentación favorece el aprendizaje cuando es oportuna, se apoya en criterios explícitos y habilita una nueva oportunidad de producción: una devolución posterior al cierre de la instancia informa sobre el resultado, pero no reduce la distancia entre el desempeño alcanzado y el esperado. El costo de sostener esas condiciones crece con la cantidad de estudiantes, con la apertura de la consigna, dado que un trabajo abierto exige argumentar criterio por criterio, y con el número de entregas que se devuelva a cada uno; lo primero que se resigna es la iteración, y la devolución se reduce a una calificación final. Se presenta LidIA, un sistema web desarrollado en el LICDIA con la participación del SIED de la UNLu, que redacta una propuesta de devolución para cada entrega. Admite trabajos abiertos con entregas sucesivas y repreguntas, exámenes escritos y cuestionarios de opción múltiple; los escritos pueden desarrollarse en la plataforma o rendirse en papel y subirse por fotografía. Se integra al campus virtual mediante LTI 1.3. El modelo no aporta criterios propios: evalúa según la rúbrica del equipo docente y el programa del curso, asignando a cada criterio uno de cuatro estados, de los que la calificación se deriva por código. En las instancias sujetas a calificación, ninguna devolución llega al estudiante sin revisión docente: el juicio evaluativo permanece en el equipo docente, que edita la propuesta antes de publicarla. El sistema registra cuánto la reescribe, magnitud prevista como medida de utilidad.\nPóster en PDF: /publicaciones/2026-lidia-jornadas/lidia.pdf",
    "id": "S100"
   },
   {
@@ -813,7 +813,7 @@
    "url": "/blog/posters-jornadas-2026/",
    "ancla": "p-restauracion-fachadas",
    "tipo": "texto",
-   "texto": "Resumen: Las fotografías escaneadas que integran el sistema de relevamiento del patrimonio edilicio desarrollado por el LICDIA para el Municipio de Luján presentan deterioros acumulados: baja resolución, pixelado, desbalance de brillo y contraste, manchas, sombras, rayones y artefactos de digitalización. Los modelos fundacionales de imágenes, entrenados sobre cientos de millones de escenas, aportan un conocimiento previo del mundo visual capaz de suplir la información perdida. Sin embargo, este mismo conocimiento representa un riesgo: un modelo que puede completar una cornisa también puede inventarla, y en un registro patrimonial un detalle plausible pero falso constituye un error documental. Este trabajo, en el marco de una tesis de Licenciatura en Sistemas de Información, diseña un pipeline reproducible de restauración y compara tres enfoques: Pix2Pix, red generativa adversaria condicional (generador U-Net y discriminador PatchGAN) entrenada desde cero como línea base; SDXL, modelo de difusión latente con backbone U-Net; y SD3, que reemplaza la U-Net por un Transformer multimodal (MMDiT) entrenado con flujo rectificado. Como las fotografías reales carecen de una versión limpia de referencia, el ajuste y la evaluación cuantitativa se apoyan en pares (degradada, original) obtenidos mediante degradaciones controladas sobre imágenes arquitectónicas y urbanas (Places365, CMP Facade, Urban100). Los modelos se comparan por fidelidad a la referencia (PSNR, SSIM), calidad perceptual (LPIPS, FID) y costo computacional, y luego se aplican a un caso de estudio con fotografías reales de ese sistema. Se presentan el diseño experimental y el estado de avance.\nPóster en PDF: /assets/posters/jornadas-2026/restauracion-fachadas.pdf",
+   "texto": "Resumen: Las fotografías escaneadas que integran el sistema de relevamiento del patrimonio edilicio desarrollado por el LICDIA para el Municipio de Luján presentan deterioros acumulados: baja resolución, pixelado, desbalance de brillo y contraste, manchas, sombras, rayones y artefactos de digitalización. Los modelos fundacionales de imágenes, entrenados sobre cientos de millones de escenas, aportan un conocimiento previo del mundo visual capaz de suplir la información perdida. Sin embargo, este mismo conocimiento representa un riesgo: un modelo que puede completar una cornisa también puede inventarla, y en un registro patrimonial un detalle plausible pero falso constituye un error documental. Este trabajo, en el marco de una tesis de Licenciatura en Sistemas de Información, diseña un pipeline reproducible de restauración y compara tres enfoques: Pix2Pix, red generativa adversaria condicional (generador U-Net y discriminador PatchGAN) entrenada desde cero como línea base; SDXL, modelo de difusión latente con backbone U-Net; y SD3, que reemplaza la U-Net por un Transformer multimodal (MMDiT) entrenado con flujo rectificado. Como las fotografías reales carecen de una versión limpia de referencia, el ajuste y la evaluación cuantitativa se apoyan en pares (degradada, original) obtenidos mediante degradaciones controladas sobre imágenes arquitectónicas y urbanas (Places365, CMP Facade, Urban100). Los modelos se comparan por fidelidad a la referencia (PSNR, SSIM), calidad perceptual (LPIPS, FID) y costo computacional, y luego se aplican a un caso de estudio con fotografías reales de ese sistema. Se presentan el diseño experimental y el estado de avance.\nPóster en PDF: /publicaciones/2026-restauracion-fachadas-jornadas/restauracion-fachadas.pdf",
    "id": "S102"
   },
   {
@@ -829,7 +829,7 @@
    "url": "/blog/posters-jornadas-2026/",
    "ancla": "p-contabilidad-pymes",
    "tipo": "texto",
-   "texto": "Resumen: La digitalización contable en las PyMEs suele plantearse como un problema de adopción: qué herramienta implementar. Este trabajo invierte esa pregunta y sostiene que la tecnología debe incorporarse como consecuencia del análisis de los procesos, y no como punto de partida. A partir de encuestas y entrevistas en catorce PyMEs de San Andrés de Giles (Buenos Aires), se diagnosticó un escenario de procesos poco formalizados, información fragmentada y marcada dependencia del conocimiento tácito. Sobre esa base se diseñó un modelo de Contabilidad Digital organizado en cuatro etapas: priorización del proceso según su complejidad y beneficio, análisis de su estado actual (As-Is), diseño del proceso mejorado (To-Be) y soporte tecnológico mediante automatización, analítica de datos e inteligencia artificial. El modelo se validó sobre la conciliación de compras entre ARCA y el sistema contable, proceso priorizado por su recurrencia y carga manual, mediante un prototipo desarrollado en n8n (plataforma low-code), con una capa de IA generativa que interpreta los resultados. Su reimplementación en Python arrojó resultados idénticos, lo que indica que la lógica del modelo no depende de la herramienta. En la empresa analizada, el tiempo del proceso pasó de 3 a 4 horas a 1 a 2 minutos, con mayor trazabilidad y controles preventivos. Aunque la validación se limita a un único proceso, los resultados sugieren que la digitalización en PyMEs depende más de una intervención metodológica ordenada que de grandes inversiones, y redefinen el rol del contador hacia el diseño de procesos y reglas de control.\nPóster en PDF: /assets/posters/jornadas-2026/contabilidad-pymes.pdf",
+   "texto": "Resumen: La digitalización contable en las PyMEs suele plantearse como un problema de adopción: qué herramienta implementar. Este trabajo invierte esa pregunta y sostiene que la tecnología debe incorporarse como consecuencia del análisis de los procesos, y no como punto de partida. A partir de encuestas y entrevistas en catorce PyMEs de San Andrés de Giles (Buenos Aires), se diagnosticó un escenario de procesos poco formalizados, información fragmentada y marcada dependencia del conocimiento tácito. Sobre esa base se diseñó un modelo de Contabilidad Digital organizado en cuatro etapas: priorización del proceso según su complejidad y beneficio, análisis de su estado actual (As-Is), diseño del proceso mejorado (To-Be) y soporte tecnológico mediante automatización, analítica de datos e inteligencia artificial. El modelo se validó sobre la conciliación de compras entre ARCA y el sistema contable, proceso priorizado por su recurrencia y carga manual, mediante un prototipo desarrollado en n8n (plataforma low-code), con una capa de IA generativa que interpreta los resultados. Su reimplementación en Python arrojó resultados idénticos, lo que indica que la lógica del modelo no depende de la herramienta. En la empresa analizada, el tiempo del proceso pasó de 3 a 4 horas a 1 a 2 minutos, con mayor trazabilidad y controles preventivos. Aunque la validación se limita a un único proceso, los resultados sugieren que la digitalización en PyMEs depende más de una intervención metodológica ordenada que de grandes inversiones, y redefinen el rol del contador hacia el diseño de procesos y reglas de control.\nPóster en PDF: /publicaciones/2026-contabilidad-pymes-jornadas/contabilidad-pymes.pdf",
    "id": "S104"
   },
   {
@@ -845,7 +845,7 @@
    "url": "/blog/posters-jornadas-2026/",
    "ancla": "p-reclamos-distribuidoras",
    "tipo": "texto",
-   "texto": "Los resultados muestran que la apertura progresiva de canales automáticos (IVR, SMS, aplicación móvil y chatbot) desplazó el registro hacia los canales desatendidos: en 2024 el chatbot concentró el 67 % de los reclamos. Entre dos eventos climáticos extremos, la tormenta del 4 de abril de 2012, con call center, y la del 17 de diciembre de 2023, con el sistema automático, los contactos atendidos pasaron de 109 a 12.071. El análisis de trazabilidad verifica, además, que el despacho a la guardia se produce automáticamente en menos de un minuto desde el ingreso del reclamo.\nPóster en PDF: /assets/posters/jornadas-2026/reclamos-distribuidoras.pdf",
+   "texto": "Los resultados muestran que la apertura progresiva de canales automáticos (IVR, SMS, aplicación móvil y chatbot) desplazó el registro hacia los canales desatendidos: en 2024 el chatbot concentró el 67 % de los reclamos. Entre dos eventos climáticos extremos, la tormenta del 4 de abril de 2012, con call center, y la del 17 de diciembre de 2023, con el sistema automático, los contactos atendidos pasaron de 109 a 12.071. El análisis de trazabilidad verifica, además, que el despacho a la guardia se produce automáticamente en menos de un minuto desde el ingreso del reclamo.\nPóster en PDF: /publicaciones/2026-reclamos-distribuidoras-jornadas/reclamos-distribuidoras.pdf",
    "id": "S106"
   },
   {
@@ -853,7 +853,7 @@
    "url": "/blog/posters-jornadas-2026/",
    "ancla": "p-inferhive",
    "tipo": "texto",
-   "texto": "Póster presentado por el laboratorio. Línea de I+D: HPC y seguridad para IA.\nAutores: Petrocelli, D.; Hernando, A.; Fernández, J. M.\nSíntesis: InferHive ya está en uso: alumnos de grado y posgrado de la UNLu trabajan con modelos de lenguaje sobre cinco GPU de consumo compartidas, sin dinero de por medio.\nResumen: Ejecutar y ajustar modelos de lenguaje de gran escala requiere GPU, cuya oferta se concentra en nubes y marketplaces, mientras en hogares y laboratorios hay GPU de consumo ociosas. InferHive las presta mediante un plano de control en la nube, sin abrir puertos en la red de sus dueños, y registra el uso como créditos sin valor monetario en un libro contable encadenado y firmado. Un planificador ofrece tres niveles de servicio: reserva exclusiva, inferencia compartida y carga interrumpible, con franjas reservadas para las clases. La plataforma opera con cinco GPU (RTX 3090, 4060, 5060, 3060 y GTX 1650 SUPER) en un clúster k3s híbrido, con interfaz compatible con OpenAI, aislamiento entre usuarios y cuotas, y se usa en Sistemas Distribuidos en grado y en las diplomaturas de IA generativa y Blockchain en posgrado. Las cuatro metas del planificador (utilización, reservas, equidad y trabajo perdido) quedan por validar con trazas reales, que se publicarán anonimizadas.\nPóster en PDF: /assets/posters/jornadas-2026/inferhive.pdf",
+   "texto": "Póster presentado por el laboratorio. Línea de I+D: HPC y seguridad para IA.\nAutores: Petrocelli, D.; Hernando, A.; Fernández, J. M.\nSíntesis: InferHive ya está en uso: alumnos de grado y posgrado de la UNLu trabajan con modelos de lenguaje sobre cinco GPU de consumo compartidas, sin dinero de por medio.\nResumen: Ejecutar y ajustar modelos de lenguaje de gran escala requiere GPU, cuya oferta se concentra en nubes y marketplaces, mientras en hogares y laboratorios hay GPU de consumo ociosas. InferHive las presta mediante un plano de control en la nube, sin abrir puertos en la red de sus dueños, y registra el uso como créditos sin valor monetario en un libro contable encadenado y firmado. Un planificador ofrece tres niveles de servicio: reserva exclusiva, inferencia compartida y carga interrumpible, con franjas reservadas para las clases. La plataforma opera con cinco GPU (RTX 3090, 4060, 5060, 3060 y GTX 1650 SUPER) en un clúster k3s híbrido, con interfaz compatible con OpenAI, aislamiento entre usuarios y cuotas, y se usa en Sistemas Distribuidos en grado y en las diplomaturas de IA generativa y Blockchain en posgrado. Las cuatro metas del planificador (utilización, reservas, equidad y trabajo perdido) quedan por validar con trazas reales, que se publicarán anonimizadas.\nPóster en PDF: /publicaciones/2026-inferhive-jornadas/inferhive.pdf",
    "id": "S107"
   },
   {
@@ -869,7 +869,7 @@
    "url": "/blog/posters-jornadas-2026/",
    "ancla": "p-suelos-geoespaciales",
    "tipo": "texto",
-   "texto": "Resumen: La cartografía digital de suelos vincula perfiles de campo y análisis de laboratorio, precisos pero costosos y dispersos, con covariables que cubren el territorio de forma continua (topografía, clima, sensores remotos). Los modelos fundacionales para observación de la Tierra, preentrenados sin etiquetas sobre grandes volúmenes de imágenes satelitales, ofrecen representaciones que podrían fortalecer ese vínculo o sostenerlo con menos muestras locales. En este trabajo, en el cual se realiza una revisión y actualización de una ponencia presentada en el I Congreso Internacional de Inteligencia Artificial Interdisciplinario (Universidad Autónoma Chapingo, 2026), se analizan dos modelos abiertos con estrategias contrastantes: Prithvi-EO-2.0, que incorpora la dimensión temporal mediante series HLS a 30 m, y TerraMind, que integra múltiples modalidades sobre una fecha única. Se examinan su preentrenamiento, sus requisitos de entrada y tres estrategias de adaptación de costo creciente: encoder congelado, ajuste parcial y ajuste eficiente de parámetros. El análisis delimita qué puede transferirse del preentrenamiento (patrones espectrales, temporales y de cobertura) y qué requiere evidencia local: la relación con el pH, el carbono orgánico y la textura, cuya señal en la imagen es indirecta. Sobre esa base se propone adaptar Prithvi-EO a suelos agrícolas de la provincia de Buenos Aires, integrando series HLS con perfiles georreferenciados de SisINTA, y evaluarlo frente a métodos convencionales mediante validación espacial por bloques, fracciones crecientes de muestras y registro de costos de adaptación. La hipótesis es que las representaciones preentrenadas reducen el error de estimación, o lo igualan con menos muestras locales.\nPóster en PDF: /assets/posters/jornadas-2026/suelos-geoespaciales.pdf",
+   "texto": "Resumen: La cartografía digital de suelos vincula perfiles de campo y análisis de laboratorio, precisos pero costosos y dispersos, con covariables que cubren el territorio de forma continua (topografía, clima, sensores remotos). Los modelos fundacionales para observación de la Tierra, preentrenados sin etiquetas sobre grandes volúmenes de imágenes satelitales, ofrecen representaciones que podrían fortalecer ese vínculo o sostenerlo con menos muestras locales. En este trabajo, en el cual se realiza una revisión y actualización de una ponencia presentada en el I Congreso Internacional de Inteligencia Artificial Interdisciplinario (Universidad Autónoma Chapingo, 2026), se analizan dos modelos abiertos con estrategias contrastantes: Prithvi-EO-2.0, que incorpora la dimensión temporal mediante series HLS a 30 m, y TerraMind, que integra múltiples modalidades sobre una fecha única. Se examinan su preentrenamiento, sus requisitos de entrada y tres estrategias de adaptación de costo creciente: encoder congelado, ajuste parcial y ajuste eficiente de parámetros. El análisis delimita qué puede transferirse del preentrenamiento (patrones espectrales, temporales y de cobertura) y qué requiere evidencia local: la relación con el pH, el carbono orgánico y la textura, cuya señal en la imagen es indirecta. Sobre esa base se propone adaptar Prithvi-EO a suelos agrícolas de la provincia de Buenos Aires, integrando series HLS con perfiles georreferenciados de SisINTA, y evaluarlo frente a métodos convencionales mediante validación espacial por bloques, fracciones crecientes de muestras y registro de costos de adaptación. La hipótesis es que las representaciones preentrenadas reducen el error de estimación, o lo igualan con menos muestras locales.\nPóster en PDF: /publicaciones/2026-suelos-geoespaciales-jornadas/suelos-geoespaciales.pdf",
    "id": "S109"
   },
   {
@@ -1205,7 +1205,7 @@
    "url": "/proyectos/abandono-unlu/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Revista - 2024. Efectos de la incorporación de la bimodalidad en estudiantes que se declaran en situación de discapacidad en una universidad argentina. Fernández, J. M.; Oloriz, M. G.. Razón Crítica, (17), 1-18.\nCongreso - 2023. Descubrimiento de patrones de comportamiento vinculados al abandono en la Universidad Nacional de Luján mediante la aplicación de técnicas de aprendizaje automático. Oloriz, M.; Fernández, J. M.; Jara, C.; Martínez, C.; Baquel, R.; Bertoglio, S.; Delfino, H.. XXV Workshop de Investigadores en Ciencias de la Computación, Universidad Nacional del Noroeste, abril de 2023.\nCongreso - 2023. Agrupamiento de Universidades Nacionales en función de sus características. Martínez, C.; Delfino, H.; Bertoglio, S.; Oloriz, M.; Fernández, J. M.. L Coloquio Argentino de Estadística 2023, Argentina.",
+   "texto": "Revista - 2024. Efectos de la incorporación de la bimodalidad en estudiantes que se declaran en situación de discapacidad en una universidad argentina. Fernández, J. M.; Oloriz, M. G.. Razón Crítica, (17), 1-18.\nCongreso - 2023. Descubrimiento de patrones de comportamiento vinculados al abandono en la Universidad Nacional de Luján mediante la aplicación de técnicas de aprendizaje automático. Oloriz, M. G.; Fernández, J. M.; Jara, C.; Martínez, C.; Baquel, R.; Bertoglio, S.; Delfino, H.. XXV Workshop de Investigadores en Ciencias de la Computación, Universidad Nacional del Noroeste, abril de 2023.\nCongreso - 2023. Agrupamiento de Universidades Nacionales en función de sus características. Martínez, C.; Delfino, H.; Bertoglio, S.; Oloriz, M.; Fernández, J. M.. L Coloquio Argentino de Estadística 2023, Argentina.",
    "id": "S151"
   },
   {
@@ -1493,7 +1493,7 @@
    "url": "/proyectos/clasificacion-correos/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Congreso - 2023. Instance retrieval from non-labeled data as a strategy for automatic classification of imbalanced e-mail datasets. Fernández, J. M.; Errecalde, M. L.. XXVIII Congreso Argentino de Ciencias de la Computación (CACIC 2022).\nCongreso - 2022. Multi-class e-mail classification with a semi-supervised approach based on automatic feature selection and information retrieval. Fernández, J. M.; Errecalde, M.. Conference on Cloud Computing, Big Data & Emerging Topics (pp. 75-90). Cham: Springer International Publishing.\nCongreso - 2021. Clasificación automática de correos electrónicos. Fernández, J. M.; Cavasín, N.; Rodríguez, A.; Errecalde, M.. XXIII Workshop de Investigadores en Ciencias de la Computación, Universidad Nacional de Chilecito, abril de 2021. ISBN 978-987-24611-3-3.\nCongreso - 2021. Classic and recent (neural) approaches to automatic text classification: a comparative study with e-mails in the Spanish language. Fernández, J. M.; Cavasin, N.; Errecalde, M.. Short Papers of the 9th Conference on Cloud Computing, Big Data & Emerging Topics (p. 20). Facultad de Informática (UNLP). ISBN 978-950-34-2016-4.",
+   "texto": "Congreso - 2023. Instance retrieval from non-labeled data as a strategy for automatic classification of imbalanced e-mail datasets. Fernández, J. M.; Errecalde, M. L.. XXVIII Congreso Argentino de Ciencias de la Computación (CACIC 2022).\nCongreso - 2022. Multi-class e-mail classification with a semi-supervised approach based on automatic feature selection and information retrieval. Fernández, J. M.; Errecalde, M.. Conference on Cloud Computing, Big Data & Emerging Topics (pp. 75-90). Cham: Springer International Publishing.\nCongreso - 2021. Clasificación automática de correos electrónicos. Fernández, J. M.; Cavasín, N.; Rodríguez, A.; Errecalde, M.. XXIII Workshop de Investigadores en Ciencias de la Computación, Universidad Nacional de Chilecito, abril de 2021. ISBN 978-987-24611-3-3.\nCongreso - 2021. Classic and recent (neural) approaches to automatic text classification: a comparative study with e-mails in the Spanish language. Fernández, J. M.; Cavasín, N.; Errecalde, M.. Short Papers of the 9th Conference on Cloud Computing, Big Data & Emerging Topics (p. 20). Facultad de Informática (UNLP). ISBN 978-950-34-2016-4.",
    "id": "S187"
   },
   {
@@ -1741,7 +1741,7 @@
    "url": "/proyectos/ipac-clementina/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Congreso - 2026. Parameter Efficiency or Efficient Full Fine-Tuning? PEFT vs. GaLore. Camilo, M.; Fernández, J. M.; Errecalde, M.. Second South American NLP School. JAIIO, Jornadas Argentinas de Informática, vol. 12, núm. 5, pp. 1-16. ISSN 2451-7496.\nPóster - 2026. PEFT vs. FFT: ¿entrenar menos parámetros es entrenar más rápido?. Camilo, M.; Fernández, J. M.; Errecalde, M.. Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján.\nPóster - 2026. Parameter Efficiency or Efficient Full Fine-Tuning? PEFT vs. GaLore. Camilo, M.; Fernández, J. M.; Errecalde, M.. Second South American NLP School, Buenos Aires, 3 y 4 de agosto.\nCongreso - 2026. Performance vs. Efficiency in Domain-Specific LLM Adaptation: A Comparative Study of Full Fine-Tuning and LoRA on Real-World Data. Camilo, M.; Fernández, J. M.; Errecalde, M.. XIV Jornadas de Cloud Computing, Big Data & Emerging Topics (JCC-BD&ET 2026), La Plata.\nCongreso - 2025. Fine-tuning y adaptación de modelos de lenguaje abiertos en infraestructura HPC para aplicaciones de dominio específico. Fernández, J. M.; Petrocelli, D. M.; Matuk, R.; Lanson, D.; Zamudio, E.; Cagnina, L. C.; Errecalde, M. L.. XXVII Workshop de Investigadores en Ciencias de la Computación (WICC 2025), Mendoza, 10 y 11 de abril.",
+   "texto": "Congreso - 2026. Parameter Efficiency or Efficient Full Fine-Tuning? PEFT vs. GaLore. Camilo, M.; Fernández, J. M.; Errecalde, M.. Second South American NLP School. JAIIO, Jornadas Argentinas de Informática, vol. 12, núm. 5, pp. 1-16. ISSN 2451-7496.\nPóster - 2026. PEFT vs. FFT: ¿entrenar menos parámetros es entrenar más rápido?. Camilo, M.; Fernández, J. M.; Errecalde, M.. Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján.\nPóster - 2026. Parameter Efficiency or Efficient Full Fine-Tuning? PEFT vs. GaLore. Camilo, M.; Fernández, J. M.; Errecalde, M.. Second South American NLP School, Buenos Aires, 3 y 4 de agosto.\nCongreso - 2026. Performance vs. Efficiency in Domain-Specific LLM Adaptation: A Comparative Study of Full Fine-Tuning and LoRA on Real-World Data. Camilo, M.; Fernández, J. M.; Errecalde, M.. XIV Jornadas de Cloud Computing, Big Data & Emerging Topics (JCC-BD&ET 2026), La Plata.\nCongreso - 2025. Fine-tuning y adaptación de modelos de lenguaje abiertos en infraestructura HPC para aplicaciones de dominio específico. Fernández, J. M.; Petrocelli, D. M.; Matuk, R.; Lanson, D.; Zamudio, E.; Cagnina, L. C.; Gil Costa, G. V.; Errecalde, M. L.. XXVII Workshop de Investigadores en Ciencias de la Computación (WICC 2025), Mendoza, 10 y 11 de abril.",
    "id": "S218"
   },
   {
@@ -1877,7 +1877,7 @@
    "url": "/proyectos/llm-nube/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Póster - 2026. Consulta conversacional de normativa universitaria sobre SUDOCU: un sistema RAG para las universidades nacionales. Fernández, J. M.; Tamasi, F.; Marchetti, S.; Oloriz, M. G.; Errecalde, M.. Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján.\nPóster - 2026. LidIA: retroalimentación formativa asistida por inteligencia artificial con revisión docente. Fernández, J. M.; Petrocelli, D.; Tamasi, F.; Marchetti, S.; Ormella, D.; Dellepiane, P.; Ficcardi, M.. Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján.\nCongreso - 2026. Un RAG portable sobre SUDOCU: consulta conversacional de normativa universitaria mediante estados de diálogo con procedencia. Fernández, J. M.; Tamasi, F.; Marchetti, S.; Oloriz, M.; Errecalde, M.. XXXII Congreso Argentino de Ciencias de la Computación (CACIC 2026), Concepción del Uruguay, Entre Ríos, 5 al 9 de octubre. Libro de actas, edUTecNe. ISBN 978-987-8992-81-5.\nCongreso - 2026. Evidencia documental trazable con RAG: un asistente para auditorías GMP en la industria farmacéutica. Pighin, M. E.; Fernández, J. M.. XXXII Congreso Argentino de Ciencias de la Computación (CACIC 2026), Concepción del Uruguay, Entre Ríos, 5 al 9 de octubre. Libro de actas, edUTecNe. ISBN 978-987-8992-81-5.",
+   "texto": "Póster - 2026. Consulta conversacional de normativa universitaria sobre SUDOCU: un sistema RAG para las universidades nacionales. Fernández, J. M.; Tamasi, F.; Marchetti, S.; Oloriz, M.; Errecalde, M.. Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján.\nPóster - 2026. LidIA: retroalimentación formativa asistida por inteligencia artificial con revisión docente. Fernández, J. M.; Petrocelli, D.; Tamasi, F.; Marchetti, S.; Ormella, D.; Dellepiane, P.; Ficcardi, M.. Jornadas de Ciencia, Tecnología y Extensión 2026, Departamento de Ciencias Básicas, Universidad Nacional de Luján.\nCongreso - 2026. Un RAG portable sobre SUDOCU: consulta conversacional de normativa universitaria mediante estados de diálogo con procedencia. Fernández, J. M.; Tamasi, F.; Marchetti, S.; Oloriz, M.; Errecalde, M.. XXXII Congreso Argentino de Ciencias de la Computación (CACIC 2026), Concepción del Uruguay, Entre Ríos, 5 al 9 de octubre. Libro de actas, edUTecNe. ISBN 978-987-8992-81-5.\nCongreso - 2026. Evidencia documental trazable con RAG: un asistente para auditorías GMP en la industria farmacéutica. Pighin, M. E.; Fernández, J. M.. XXXII Congreso Argentino de Ciencias de la Computación (CACIC 2026), Concepción del Uruguay, Entre Ríos, 5 al 9 de octubre. Libro de actas, edUTecNe. ISBN 978-987-8992-81-5.",
    "id": "S235"
   },
   {
@@ -1893,7 +1893,7 @@
    "url": "/proyectos/llm-nube/",
    "ancla": "publicaciones",
    "tipo": "texto",
-   "texto": "Congreso - 2025. Fine-tuning y adaptación de modelos de lenguaje abiertos en infraestructura HPC para aplicaciones de dominio específico. Fernández, J. M.; Petrocelli, D. M.; Matuk, R.; Lanson, D.; Zamudio, E.; Cagnina, L. C.; Errecalde, M. L.. XXVII Workshop de Investigadores en Ciencias de la Computación (WICC 2025), Mendoza, 10 y 11 de abril.",
+   "texto": "Congreso - 2025. Fine-tuning y adaptación de modelos de lenguaje abiertos en infraestructura HPC para aplicaciones de dominio específico. Fernández, J. M.; Petrocelli, D. M.; Matuk, R.; Lanson, D.; Zamudio, E.; Cagnina, L. C.; Gil Costa, G. V.; Errecalde, M. L.. XXVII Workshop de Investigadores en Ciencias de la Computación (WICC 2025), Mendoza, 10 y 11 de abril.",
    "id": "S237"
   },
   {

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Multi-class e-mail classification with a semi-supervised approach based on automatic feature selection and information retrieval - Publicaciones del LICDIA</title>
+    <meta name="description" content="Fernández, J. M.; Errecalde, M. (2022). Conference on Cloud Computing, Big Data &amp; Emerging Topics (pp. 75-90). Cham: Springer International Publishing." />
+    <link rel="canonical" href="https://licdia.unlu.edu.ar/publicaciones/2022-multiclass-email-jcc/" />
+    <!-- Highwire Press: lo que leen Google Scholar y otros indexadores académicos -->
+    <meta name="citation_title" content="Multi-class e-mail classification with a semi-supervised approach based on automatic feature selection and information retrieval" />
+    <meta name="citation_author" content="Fernández, Juan Manuel" />
+    <meta name="citation_author" content="Errecalde, Marcelo" />
+    <meta name="citation_publication_date" content="2022" />
+    <meta name="citation_conference_title" content="X Conference on Cloud Computing, Big Data &amp; Emerging Topics (JCC-BD&amp;ET 2022)" />
+    <meta name="citation_inbook_title" content="Cloud Computing, Big Data &amp; Emerging Topics" />
+    <meta name="citation_firstpage" content="75" />
+    <meta name="citation_lastpage" content="90" />
+    <meta name="citation_isbn" content="978-3-031-14598-8" />
+    <meta name="citation_issn" content="1865-0929" />
+    <meta name="citation_doi" content="10.1007/978-3-031-14599-5_6" />
+    <meta name="citation_publisher" content="Springer" />
+    <meta name="citation_abstract_html_url" content="https://licdia.unlu.edu.ar/publicaciones/2022-multiclass-email-jcc/" />
+    <meta name="citation_language" content="en" />
+    <meta name="citation_keywords" content="clasificación de texto; semi-supervisado; selección de atributos; correo electrónico" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Multi-class e-mail classification with a semi-supervised approach based on automatic feature selection and information retrieval" />
+    <meta property="og:description" content="Fernández, J. M.; Errecalde, M. (2022). Conference on Cloud Computing, Big Data &amp; Emerging Topics (pp. 75-90). Cham: Springer International Publishing." />
+    <meta property="og:url" content="https://licdia.unlu.edu.ar/publicaciones/2022-multiclass-email-jcc/" />
+    <meta property="og:image" content="https://licdia.unlu.edu.ar/assets/img/licdia-logo-circulo.webp" />
+    <meta name="twitter:card" content="summary" />
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ScholarlyArticle",
+ "name": "Multi-class e-mail classification with a semi-supervised approach based on automatic feature selection and information retrieval",
+ "url": "https://licdia.unlu.edu.ar/publicaciones/2022-multiclass-email-jcc/",
+ "datePublished": "2022",
+ "inLanguage": "en",
+ "author": [
+  {
+   "@type": "Person",
+   "familyName": "Fernández",
+   "givenName": "Juan Manuel",
+   "name": "Juan Manuel Fernández"
+  },
+  {
+   "@type": "Person",
+   "familyName": "Errecalde",
+   "givenName": "Marcelo",
+   "name": "Marcelo Errecalde"
+  }
+ ],
+ "keywords": "clasificación de texto, semi-supervisado, selección de atributos, correo electrónico",
+ "isPartOf": {
+  "@type": "Book",
+  "name": "Cloud Computing, Big Data & Emerging Topics"
+ },
+ "isbn": "978-3-031-14598-8",
+ "pagination": "75-90",
+ "publisher": {
+  "@type": "Organization",
+  "name": "Springer"
+ },
+ "identifier": {
+  "@type": "PropertyValue",
+  "propertyID": "DOI",
+  "value": "10.1007/978-3-031-14599-5_6"
+ }
+}
+    </script>
+    <link rel="icon" type="image/x-icon" href="/assets/img/logo.ico" />
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('licdia-theme');
+                if (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) t = 'dark';
+                if (t === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+            } catch (e) { }
+        })();
+    </script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Montserrat:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="/css/enhancements.css" rel="stylesheet" />
+    <link href="/css/blog.css" rel="stylesheet" />
+    <link href="/css/proyectos.css?v=2026-12-09" rel="stylesheet" />
+    <link href="/css/publicacion.css?v=2026-12-09" rel="stylesheet" />
+    <script src="/js/enhancements.min.js" defer></script>
+</head>
+<body class="blog publicacion">
+    <nav class="navbar navbar-expand-lg navbar-dark bl-nav" lang="es">
+        <div class="container">
+            <a class="navbar-brand" href="/"><span class="bl-logo" aria-hidden="true"><i class="bl-logo-anillo"></i><i class="bl-logo-centro"></i></span>LICDIA<small>UNLu</small></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navBlog" aria-controls="navBlog" aria-expanded="false" aria-label="Abrir el menú">Menú</button>
+            <div class="collapse navbar-collapse" id="navBlog">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="/">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link activo" href="/publicaciones/">Publicaciones</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/blog/">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/dev-ia/">IA Generativa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/blockchain-dev/">Blockchain</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/maestria-ciencia-datos/">Maestría</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <article>
+        <header class="bl-cabecera bl-cabecera-entrada" data-cat="publicaciones">
+            <div class="container bl-angosto">
+                <a class="bl-volver" href="/publicaciones/">← Publicaciones del laboratorio</a>
+                <p class="bl-rotulo"><span class="bl-chip">Congreso</span><span>2022</span></p>
+                <h1 lang="en">Multi-class e-mail classification with a semi-supervised approach based on automatic feature selection and information retrieval</h1>
+                <p class="bl-bajada pb-autores">Juan Manuel Fernández y Marcelo Errecalde</p>
+                <p class="bl-meta">Conference on Cloud Computing, Big Data &amp; Emerging Topics (pp. 75-90). Cham: Springer International Publishing</p>
+            </div>
+        </header>
+
+        <main class="bl-entrada" data-cat="publicaciones">
+            <div class="container bl-angosto">
+                <p class="pb-acciones"><a class="pb-boton" href="https://doi.org/10.1007/978-3-031-14599-5_6" target="_blank" rel="noopener"><i class="fas fa-up-right-from-square"></i> DOI</a></p>
+                <dl class="pr-ficha">
+                    <div><dt>Tipo</dt><dd>Congreso</dd></div>
+                    <div><dt>Evento</dt><dd>X Conference on Cloud Computing, Big Data &amp; Emerging Topics (JCC-BD&amp;ET 2022)</dd></div>
+                    <div><dt>Libro</dt><dd>Cloud Computing, Big Data &amp; Emerging Topics</dd></div>
+                    <div><dt>Versión publicada</dt><dd><a href="https://doi.org/10.1007/978-3-031-14599-5_6" target="_blank" rel="noopener">Springer <i class="fas fa-up-right-from-square"></i></a></dd></div>
+                    <div><dt>Lugar</dt><dd>Cham</dd></div>
+                    <div><dt>Fecha</dt><dd>Junio 2022</dd></div>
+                    <div><dt>Páginas</dt><dd>75-90</dd></div>
+                    <div><dt>Editorial</dt><dd>Springer</dd></div>
+                    <div><dt>ISBN</dt><dd>978-3-031-14598-8</dd></div>
+                    <div><dt>ISSN</dt><dd>1865-0929</dd></div>
+                    <div><dt>DOI</dt><dd><a href="https://doi.org/10.1007/978-3-031-14599-5_6" target="_blank" rel="noopener">10.1007/978-3-031-14599-5_6</a></dd></div>
+                    <div><dt>Idioma</dt><dd>Inglés</dd></div>
+                    <div><dt>Líneas de I+D</dt><dd><a href="/publicaciones/?linea=lenguaje">Modelos de lenguaje abiertos</a></dd></div>
+                    <div><dt>Proyectos</dt><dd><a href="/proyectos/clasificacion-correos/">Clasificación Automática de Correos Electrónicos</a></dd></div>
+                </dl>
+                <div class="bl-texto">
+                    <p class="pb-tags"><span>clasificación de texto</span><span>semi-supervisado</span><span>selección de atributos</span><span>correo electrónico</span></p>
+                    <h2>Cómo citar</h2>
+                    <p class="pb-cita">Fernández, J. M.; Errecalde, M. (2022). Multi-class e-mail classification with a semi-supervised approach based on automatic feature selection and information retrieval. Conference on Cloud Computing, Big Data &amp; Emerging Topics (pp. 75-90). Cham: Springer International Publishing.</p>
+                    <details class="pb-bibtex"><summary>BibTeX</summary><pre>@inproceedings{fernndez2022multiclass,
+  title = {Multi-class e-mail classification with a semi-supervised approach based on automatic feature selection and information retrieval},
+  author = {Fernández, Juan Manuel and Errecalde, Marcelo},
+  year = {2022},
+  booktitle = {Cloud Computing, Big Data &amp; Emerging Topics},
+  pages = {75--90},
+  publisher = {Springer},
+  isbn = {978-3-031-14598-8},
+  issn = {1865-0929},
+  doi = {10.1007/978-3-031-14599-5_6},
+  url = {https://licdia.unlu.edu.ar/publicaciones/2022-multiclass-email-jcc/}
+}</pre></details>
+                </div>
+            </div>
+        </main>
+    </article>
+
+    <footer class="bl-pie" lang="es">
+        <div class="container text-center">
+            <p>LICDIA - Laboratorio de Investigación en Ciencia de Datos e Inteligencia Artificial</p>
+            <p>Departamento de Ciencias Básicas - Universidad Nacional de Luján</p>
+            <p class="mt-3 mb-0"><a href="/">Inicio</a> - <a href="/publicaciones/">Publicaciones</a> - <a href="/blog/">Blog</a> - <a href="/blog/feed.xml">RSS</a></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

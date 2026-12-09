@@ -35,6 +35,54 @@
   <url><loc>https://licdia.unlu.edu.ar/dev-ia/requisitos/</loc><priority>0.8</priority><lastmod>2026-06-02</lastmod></url>
   <url><loc>https://licdia.unlu.edu.ar/dev-ia/por-que-elegirnos/</loc><priority>0.85</priority><lastmod>2026-06-02</lastmod></url>
   <url><loc>https://licdia.unlu.edu.ar/dev-ia/inscripcion-dev-ia/</loc><priority>0.85</priority><lastmod>2026-06-02</lastmod></url>
+  <!-- PUBLICACIONES:INICIO (lo escribe tools/publicaciones/paginas.py) -->
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2026-peft-vs-galore/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2026-contabilidad-digital-ciice/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2026-peft-vs-fft-jornadas/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2026-credenciales-soulbound-jornadas/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2026-rag-sudocu-jornadas/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2026-embeddings-turnos-jornadas/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2026-lidia-jornadas/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2026-restauracion-fachadas-jornadas/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2026-contabilidad-pymes-jornadas/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2026-reclamos-distribuidoras-jornadas/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2026-inferhive-jornadas/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2026-suelos-geoespaciales-jornadas/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2026-remembering-the-flow/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2026-rag-sudocu/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2026-rag-auditorias-gmp/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2026-dm-ai/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2026-llm-actuales-chapingo/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2026-fundacionales-geoespaciales-chapingo/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2026-peft-vs-galore-nlp-school/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2026-fft-vs-lora-jcc/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2026-defense-in-depth-jcc/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2025-agente-cli-docker/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2025-rag-informacion-academica/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2025-fine-tuning-hpc-wicc/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2024-informacion-ambiental-wicc/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2024-bimodalidad-discapacidad/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2024-computer-science-cacic-2023/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2024-siai-anuario-geografia/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2024-siai-cuadernos-extension/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2023-instance-retrieval-cacic/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2023-abandono-unlu-wicc/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2023-agrupamiento-universidades/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2023-siai-polish-colombian/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2022-certificacion-titulos-ran/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2022-multiclass-email-jcc/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2021-clasificacion-correos-wicc/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2021-clasificacion-texto-jcc/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2021-plataforma-colaborativa-europar/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2020-plataforma-colaborativa-ciaca/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2020-plataforma-movil-jcc/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2020-rendimiento-discapacidad-retos/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2020-manga-text-detection/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2019-hybrid-elastic-hpc/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2018-pylissom/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2017-expression-recognition-wiml/</loc><priority>0.6</priority></url>
+  <url><loc>https://licdia.unlu.edu.ar/publicaciones/2017-procesamiento-cloud-movil-cacic/</loc><priority>0.6</priority></url>
+  <!-- PUBLICACIONES:FIN -->
   <!-- BLOG:INICIO (lo escribe tools/blog/generar.py) -->
   <url><loc>https://licdia.unlu.edu.ar/blog/</loc><priority>0.7</priority><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://licdia.unlu.edu.ar/blog/attention-is-all-you-need/</loc><priority>0.6</priority><lastmod>2026-12-02</lastmod></url>
