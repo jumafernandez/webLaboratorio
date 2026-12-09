@@ -21,10 +21,11 @@ body.blog .pb-boton-pdf, body.blog .pb-boton-pdf:hover { color: #fff; }
 .pb-nota { color: var(--bl-tenue); font-style: italic; }
 .pb-cita { padding: .9rem 1.1rem; border-left: 3px solid var(--bl-cat); background: var(--bl-fondo-2); border-radius: 0 10px 10px 0; text-align: left; }
 .pb-bibtex summary { cursor: pointer; color: var(--bl-cat-osc); font: 500 .8rem var(--bl-mono); letter-spacing: .06em; text-transform: uppercase; }
-.pb-bibtex pre { margin: .7rem 0 0; padding: 1rem; border: 1px solid var(--bl-borde); border-radius: 10px; background: var(--bl-fondo-2); font: .78rem/1.5 var(--bl-mono); white-space: pre-wrap; text-align: left; }
+.pb-bibtex pre { margin: .7rem 0 0; padding: 1rem; border: 1px solid var(--bl-borde); border-radius: 10px; background: var(--bl-fondo-2); color: var(--bl-tinta); font: .78rem/1.5 var(--bl-mono); white-space: pre-wrap; text-align: left; }
 
 /* !important: enhancements.css pinta de azul todos los enlaces en modo oscuro */
 [data-theme="dark"] body.blog .pb-boton { background: #0f1829; color: #e6edf7 !important; border-color: #22324d; }
 [data-theme="dark"] body.blog .pb-boton-pdf { background: var(--bl-cat-osc); border-color: var(--bl-cat-osc); color: #fff !important; }
 [data-theme="dark"] .pb-tags span, [data-theme="dark"] .pb-cita, [data-theme="dark"] .pb-bibtex pre { background: #0f1829; border-color: #22324d; }
 [data-theme="dark"] .pb-bibtex summary { color: var(--bl-cat); }
+[data-theme="dark"] .pb-bibtex pre { color: #e2e8f0; }

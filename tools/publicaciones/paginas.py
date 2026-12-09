@@ -16,6 +16,7 @@ import pathlib
 import re
 import string
 import sys
+import unicodedata
 
 AQUI = pathlib.Path(__file__).resolve().parent
 RAIZ = AQUI.parents[1]
@@ -24,7 +25,7 @@ sys.path.insert(0, str(AQUI))
 import enriquecer as E  # noqa: E402
 from gen_pubs_data import LINEAS, PUBS, SITIO, autores_cita, buscar_link, ruta, ruta_pdf  # noqa: E402
 
-VERSION_CSS = "2026-12-09"
+VERSION_CSS = "2026-12-09b"
 TIPO = {"congreso": "Congreso", "revista": "Revista", "poster": "Póster", "libro": "Libro"}
 IDIOMA = {"es": "Español", "en": "Inglés"}
 SANGRIA = "                    "
@@ -284,7 +285,8 @@ def cita(p):
 
 def bibtex(p):
     primer = p["autores"][0][0].split()[0].lower()
-    primer = re.sub(r"[^a-z]", "", html.unescape(primer).encode("ascii", "ignore").decode()) or "licdia"
+    primer = unicodedata.normalize("NFKD", html.unescape(primer))
+    primer = re.sub(r"[^a-z]", "", primer.encode("ascii", "ignore").decode()) or "licdia"
     clave_bib = f"{primer}{p['anio']}{p['slug'].split('-')[0]}"
     tipo = {"revista": "article", "libro": "book"}.get(p["tipo"], "inproceedings")
     autores = " and ".join(f"{a}, {n}" for a, n in p["autores"])
