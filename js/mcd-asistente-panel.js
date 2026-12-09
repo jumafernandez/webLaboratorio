@@ -28,12 +28,12 @@
     var SUGERENCIAS = {
         '': ['¿Qué título otorga y tiene validez nacional?', '¿Cómo es la cursada si trabajo todo el día?', '¿Qué se ve en Aprendizaje Automático?'],
         'plan-de-estudios': ['¿En qué orden se dictan los cursos?', '¿Qué cursos optativos hay?', '¿Cuándo empieza la tesis?'],
-        'aranceles': ['¿Qué pasa después de inscribirme?', '¿Cuándo empieza la cursada?', '¿Qué documentación tengo que presentar?'],
-        'requisitos': ['¿Puedo inscribirme si mi título no es de informática?', '¿Hay cursos de nivelación?', '¿Qué documentación tengo que presentar?'],
+        'aranceles': ['¿Puedo cursar materias sueltas?', '¿Cuándo empieza la cursada?', '¿Cómo es la cursada si trabajo todo el día?'],
+        'requisitos': ['¿Puedo inscribirme si mi título no es de informática?', '¿Hay cursos de nivelación?', '¿Cuántas vacantes hay?'],
         'destinatarios': ['¿Necesito saber programar?', '¿Qué salida laboral tiene?', '¿Cómo es la cursada si trabajo todo el día?'],
         'enfoque': ['¿Qué se ve en Aprendizaje Automático?', '¿Quiénes son los docentes?', '¿Cómo es la tesis?'],
         'por-que-elegirnos': ['¿Quiénes son los docentes?', '¿Cómo es la tesis?', '¿El título tiene validez nacional?'],
-        'inscripcion-maestria-ciencia-datos': ['¿Qué documentación tengo que subir?', '¿Qué pasa después de inscribirme?', '¿Hasta cuándo me puedo inscribir?']
+        'inscripcion-maestria-ciencia-datos': ['¿Cómo me inscribo?', '¿Hasta cuándo me puedo inscribir?', '¿Cuántas vacantes hay?']
     };
     // Grupos de páginas y sus colores: los de los grupos del encabezado de la portada (js/mcd-hero-fondo.js)
     var GRUPOS = {

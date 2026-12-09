@@ -93,7 +93,7 @@
    "url": "/maestria-ciencia-datos/",
    "ancla": "faq3",
    "tipo": "texto",
-   "texto": "¿Cuándo abre la primera cohorte?\nLa inscripción a la primera cohorte 2027 está abierta Inscripción abierta, de diciembre de 2026 a abril de 2027, y la cursada comienza en mayo de 2027. Los cupos son limitados: 40 vacantes por cohorte. La apertura está sujeta a un mínimo de inscriptos; si no se alcanza, se reintegra la matrícula.",
+   "texto": "¿Cuándo abre la primera cohorte?\nLa inscripción a la primera cohorte 2027 está abierta Inscripción abierta, de diciembre de 2026 a abril de 2027, y la cursada comienza en mayo de 2027. Los cupos son limitados: 40 vacantes por cohorte. La apertura está sujeta a un mínimo de inscriptos; si no se alcanza, se reintegra la matrícula. Quienes completen la solicitud de información reciben el aviso cuando se habilite la preinscripción.",
    "id": "S12"
   },
   {
@@ -141,7 +141,7 @@
    "url": "/maestria-ciencia-datos/",
    "ancla": "informacion",
    "tipo": "texto",
-   "texto": "La Maestría en Ciencia de Datos forma profesionales capaces de diseñar, implementar e interpretar soluciones basadas en datos, con criterio ético y legal sobre el uso de la información. Es una carrera de posgrado de la Universidad Nacional de Luján y la Facultad de Ciencia y Tecnología de la UADER, acreditada por CONEAU y con título de validez nacional.\nInscripción abierta a la primera cohorte 2027 - Cupos limitados: 40 vacantes | Inscribirme\nInicio de cursada\nMayo de 2027\nModalidad\nSincrónica, en forma remota o en el aula\nTítulo\nMagíster en Ciencia de Datos\nDuración\n2 años - 776 h",
+   "texto": "La Maestría en Ciencia de Datos forma profesionales capaces de diseñar, implementar e interpretar soluciones basadas en datos, con criterio ético y legal sobre el uso de la información. Es una carrera de posgrado de la Universidad Nacional de Luján y la Facultad de Ciencia y Tecnología de la UADER, acreditada por CONEAU y con título de validez nacional.\nInscripción abierta a la primera cohorte 2027 - Cupos limitados: 40 vacantes | Solicitar información sobre la inscripción\nInicio de cursada\nMayo de 2027\nModalidad\nSincrónica, en forma remota o en el aula\nTítulo\nMagíster en Ciencia de Datos\nDuración\n2 años - 776 h",
    "id": "S18"
   },
   {
@@ -309,7 +309,7 @@
    "url": "/maestria-ciencia-datos/aranceles/",
    "ancla": "informacionAran",
    "tipo": "texto",
-   "texto": "Los cursos de la Maestría también pueden cursarse de manera individual, sin inscripción al programa completo, por profesionales que los requieran en el marco de planes doctorales o maestrías semi-estructuradas que los reconozcan como créditos académicos.\nPara estos cursantes externos a la carrera, el arancel equivale a 1,5 cuotas mensuales por curso ($600.000), abonadas al inicio del dictado. Las becas aplican en los mismos términos: 50% para docentes y nodocentes y 25% para graduados de la UNLu.\nFacturación\nLa factura se solicita por correo electrónico a arancelesposgrado@unlu.edu.ar con los siguientes datos:\nNombre y apellido\nCUIT / CUIL\nCondición IVA\nDirección\nLa factura se emite una vez registrado el pago. La de la matrícula se solicita sola, con los datos que se cargan al subir el comprobante desde el enlace personal.",
+   "texto": "Los cursos de la Maestría también pueden cursarse de manera individual, sin inscripción al programa completo, por profesionales que los requieran en el marco de planes doctorales o maestrías semi-estructuradas que los reconozcan como créditos académicos.\nPara estos cursantes externos a la carrera, el arancel equivale a 1,5 cuotas mensuales por curso ($600.000), abonadas al inicio del dictado. Las becas aplican en los mismos términos: 50% para docentes y nodocentes y 25% para graduados de la UNLu.\nFacturación\nLa factura se solicita por correo electrónico a arancelesposgrado@unlu.edu.ar con los siguientes datos:\nNombre y apellido\nCUIT / CUIL\nCondición IVA\nDirección\nLa factura se emite una vez registrado el pago.",
    "id": "S39"
   },
   {
@@ -317,7 +317,7 @@
    "url": "/maestria-ciencia-datos/aranceles/",
    "ancla": "pagos",
    "tipo": "texto",
-   "texto": "Cuota: del 1 al 10 de cada mes Ver resolución\nEl pago se realiza por transferencia bancaria a la cuenta de la Universidad, con los datos que figuran a continuación.\nDatos para transferencia\nUNIVERSIDAD NACIONAL DE LUJÁN\nCTA CTE 3227770/64 – Banco Nación Sucursal N.º 2300\nCUIT 30-58676240-7\nCBU 0110032720003227770644\nImportante: el comprobante de la matrícula se sube desde el enlace personal que llega con la admisión, y desde ahí se envía a Aranceles de Posgrado con los datos para la factura. Los comprobantes de las cuotas se envían a arancelesposgrado@unlu.edu.ar, con copia a licdia@unlu.edu.ar, indicando nombre, apellido, N.º de documento y carrera/curso.",
+   "texto": "Cuota: del 1 al 10 de cada mes Ver resolución\nEl pago se realiza por transferencia bancaria a la cuenta de la Universidad, con los datos que figuran a continuación.\nDatos para transferencia\nUNIVERSIDAD NACIONAL DE LUJÁN\nCTA CTE 3227770/64 – Banco Nación Sucursal N.º 2300\nCUIT 30-58676240-7\nCBU 0110032720003227770644\nImportante: el comprobante se envía a arancelesposgrado@unlu.edu.ar, con copia a licdia@unlu.edu.ar, indicando nombre, apellido, N.º de documento y carrera/curso.",
    "id": "S40"
   },
   {
@@ -325,7 +325,7 @@
    "url": "/maestria-ciencia-datos/aranceles/",
    "ancla": "",
    "tipo": "texto",
-   "texto": "Las consultas se reciben a través del formulario de la página principal.",
+   "texto": "Las consultas se reciben a través del formulario de la página principal, y quienes lo completan reciben el aviso cuando se habilite la preinscripción.",
    "id": "S41"
   },
   {
@@ -341,7 +341,7 @@
    "url": "/maestria-ciencia-datos/requisitos/",
    "ancla": "",
    "tipo": "texto",
-   "texto": "Inscripción de diciembre de 2026 a abril de 2027, con admisión continua. Cursos de nivelación en abril y cursada desde mayo de 2027. Ver el cronograma.\nConsultas sobre el perfil o la documentación\nLa Comisión Académica revisa la documentación cada semana y el resultado se comunica por correo los viernes. Las consultas sobre el perfil de cada aspirante se reciben por WhatsApp.",
+   "texto": "Inscripción de diciembre de 2026 a abril de 2027, con admisión continua. Cursos de nivelación en abril y cursada desde mayo de 2027. Ver el cronograma.\nConsultas sobre el perfil\nLas consultas sobre el perfil de cada aspirante se reciben por WhatsApp.",
    "id": "S43"
   },
   {
@@ -429,24 +429,16 @@
    "url": "/maestria-ciencia-datos/inscripcion-maestria-ciencia-datos/",
    "ancla": "",
    "tipo": "texto",
-   "texto": "Registro a la primera cohorte 2027 de la Maestría en Ciencia de Datos Inscripción abierta Cupos limitados - 40 vacantes\n1\nVerificar el requisito de ingreso\nEl ingreso a la Maestría requiere contar con título de grado universitario. La Comisión Académica evalúa los antecedentes de cada aspirante.\n2\nReunir la documentación digital\nFotografía tipo 4x4, reciente y con fondo claro.\nCurrículum vitae en PDF o DOCX.\nTítulo de grado, o la constancia si está en trámite.\nDNI de frente y dorso, o pasaporte.\nSi se tiene, el certificado analítico. No hace falta presentar originales ni copias legalizadas.\n3\nCompletar la inscripción en línea\nLos datos y la documentación se cargan en el formulario de esta página. Al enviarlo llega un correo con el número de inscripción y un enlace personal para seguir el trámite.\n4\nEvaluación semanal\nLa Comisión Académica evalúa las inscripciones de cada semana y el resultado se comunica por correo los viernes. Si falta algún documento, se pide por el mismo enlace personal.\n5\nPago de la matrícula",
+   "texto": "Registro a la primera cohorte 2027 de la Maestría en Ciencia de Datos Inscripción abierta Cupos limitados - 40 vacantes\nCronograma: inscripción de diciembre de 2026 a abril de 2027. Cursos de nivelación en abril y cursada desde mayo de 2027. Ver el cronograma de la primera cohorte.\nInscripción abierta Cupos limitados - 40 vacantes",
    "id": "S54"
   },
   {
-   "titulo": "Inscripción (2)",
-   "url": "/maestria-ciencia-datos/inscripcion-maestria-ciencia-datos/",
-   "ancla": "",
-   "tipo": "texto",
-   "texto": "Con la admisión llegan los datos de la cuenta de la Universidad y el importe de la matrícula, que equivale a una cuota. Los graduados de la UNLu tienen una beca del 25 % y los docentes y nodocentes, del 50 % (ver aranceles). El comprobante se sube desde el enlace personal.\n6\nConfirmación de la vacante\nLa vacante queda confirmada cuando se acredita el pago de la matrícula, por orden de acreditación, hasta completar las 40 vacantes de la cohorte.\nCronograma: inscripción de diciembre de 2026 a abril de 2027, con evaluación semanal. Cursos de nivelación en abril y cursada desde mayo de 2027. Ver el cronograma de la primera cohorte.\nInscripción abierta Cupos limitados - 40 vacantes",
-   "id": "S55"
-  },
-  {
-   "titulo": "Inscripción: Formulario de inscripción",
+   "titulo": "Inscripción: Preinscripción en el sistema de la Universidad",
    "url": "/maestria-ciencia-datos/inscripcion-maestria-ciencia-datos/",
    "ancla": "inscripcion",
    "tipo": "texto",
-   "texto": "Primera cohorte 2027. Completarlo lleva unos diez minutos: conviene tener a mano la documentación en PDF o en fotos legibles.\n¿Ya te inscribiste? Consultá tu inscripción",
-   "id": "S56"
+   "texto": "La preinscripción a la primera cohorte 2027 se hace en línea, en el módulo de preinscripción de la Universidad Nacional de Luján. El módulo se habilita cuando se protocolice la resolución de apertura de la cohorte, y en ese momento se publican en esta página el enlace y un video con las instrucciones.\nQuienes completen la solicitud de información reciben el aviso por correo apenas se habilite.",
+   "id": "S55"
   }
  ],
  "videos": []
