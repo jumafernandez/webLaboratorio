@@ -14,7 +14,8 @@ from collections import Counter
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 
 import enriquecer as E  # noqa: E402
-from gen_pubs_data import LINEAS, PROXIMAS, PUBS, autores_cita, buscar_citas, buscar_link, ruta  # noqa: E402
+from gen_pubs_data import (LINEAS, PROXIMAS, PUBS, autores_cita, buscar_citas, buscar_link, fecha_orden,  # noqa: E402
+                           fecha_visible, ruta)
 
 REPO = pathlib.Path(__file__).resolve().parents[2]
 TIPO_LABEL = {
@@ -135,7 +136,7 @@ def card(p):
         ]
     ).lower()
 
-    return f"""                <article class="pub-item" data-anio="{p["anio"]}" data-tipo="{p["tipo"]}"
+    return f"""                <article class="pub-item" data-anio="{p["anio"]}" data-fecha="{p["fecha_orden"]}" data-tipo="{p["tipo"]}"
                     data-area="{attr(p["area"])}" data-sede="{attr(p["sede"])}" data-idioma="{p["idioma"]}"
                     data-acceso="{"si" if (p.get("link") or p.get("pdf")) else "no"}"
                     data-citas="{p.get("citas", 0)}"
@@ -145,7 +146,7 @@ def card(p):
                     data-titulo="{attr(p["titulo"][:120].lower())}"
                     data-buscar="{attr(haystack)}">
                     <div class="pub-meta">
-                        <span class="pub-fecha">{esc(p["fecha"])}</span>
+                        <span class="pub-fecha">{esc(fecha_visible(p) if p["anio"] == ultimo_anio else str(p["anio"]))}</span>
                         {" ".join(badges)}
                         <span class="pub-area">{esc(p["area"])}</span>
                     </div>
@@ -234,7 +235,15 @@ opciones_tag = "\n                        ".join(
     f'<option value="{attr(t)}">{esc(t)}</option>' for t in tags_todos
 )
 
-items_html = "".join(card(p) for p in PUBS)
+# Orden del listado: año, y dentro del año la fecha (fecha_pub si es de ese año; si no, el mes de `fecha`), de la
+# más reciente a la más antigua; los trabajos sin mes van al final de su año y los empates quedan en el orden de
+# gen_pubs_data.py. El HTML sale ya ordenado y el JS de la página repite el mismo criterio (data-fecha).
+for p in PUBS:
+    p["fecha_orden"] = fecha_orden(p)
+# El mes se muestra solo en el último año con trabajos; en los anteriores, solo el año.
+ultimo_anio = max(p["anio"] for p in PUBS)
+orden_listado = sorted(sorted(PUBS, key=lambda p: p["fecha_orden"], reverse=True), key=lambda p: p["anio"], reverse=True)
+items_html = "".join(card(p) for p in orden_listado)
 
 
 def jsonld_item(p, pos):
@@ -566,6 +575,7 @@ HTML = f"""<!DOCTYPE html>
                 lo que consumen los filtros, el buscador y el orden; si alguno falta, esa entrada
                 queda fuera de la faceta correspondiente:
                   data-anio    ano (tambien arma los separadores por ano)
+                  data-fecha   AAAA-MM-DD para ordenar dentro del ano (00 si no se conoce el mes o el dia)
                   data-tipo    congreso | revista | poster | libro
                   data-area    una de las areas que aparecen en el select #pubArea
                   data-sede    congreso o revista, como figura en #pubSede
@@ -627,14 +637,19 @@ HTML = f"""<!DOCTYPE html>
                 if (modo === 'titulo-asc') return it.dataset.titulo;
                 if (modo === 'autor-asc') return (it.dataset.autores.split('|')[0] || '').toLowerCase();
                 if (modo === 'citas-desc') return String(1000 - parseInt(it.dataset.citas || '0', 10)).padStart(4, '0');
-                return it.dataset.anio;
+                // año y, dentro del año, la fecha AAAA-MM-DD (00 si no se conoce el mes o el día)
+                return it.dataset.anio + '|' + (it.dataset.fecha || '');
             }}
 
             function ordenar() {{
                 var modo = estado.orden;
                 var copia = items.slice().sort(function (a, b) {{
                     var ka = clave(a, modo), kb = clave(b, modo);
-                    if (ka === kb) return a.dataset.titulo < b.dataset.titulo ? -1 : 1;
+                    if (ka === kb) {{
+                        // por año: empates en el orden del HTML (el de gen_pubs_data.py); si no, por título
+                        if (modo.indexOf('anio') === 0) return items.indexOf(a) - items.indexOf(b);
+                        return a.dataset.titulo < b.dataset.titulo ? -1 : 1;
+                    }}
                     if (modo === 'anio-desc') return kb.localeCompare(ka);
                     return ka.localeCompare(kb);
                 }});
@@ -646,7 +661,8 @@ HTML = f"""<!DOCTYPE html>
                 listado.querySelectorAll('.pub-sep').forEach(function (s) {{ s.remove(); }});
                 if (estado.orden.indexOf('anio') !== 0) return;
                 var ultimo = null;
-                items.forEach(function (it) {{
+                // en el orden en que quedaron en la página, no en el del HTML original
+                listado.querySelectorAll('.pub-item').forEach(function (it) {{
                     if (it.hidden) return;
                     if (it.dataset.anio !== ultimo) {{
                         ultimo = it.dataset.anio;

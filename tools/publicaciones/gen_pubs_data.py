@@ -3,6 +3,7 @@
 
 import html
 import pathlib
+import re
 
 REPO = pathlib.Path("/home/dp-note/code/teacher/diplomatura/site/webLaboratorio")
 
@@ -1365,3 +1366,25 @@ def ruta(p):
 
 def ruta_pdf(p):
     return ruta(p) + p["pdf"] if p.get("pdf") else None
+
+
+MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre",
+         "noviembre", "diciembre"]
+
+
+def fecha_orden(p):
+    """AAAA-MM-DD para ordenar dentro del año: fecha_pub si es de ese año; si no, el mes de `fecha` (00 si no hay)."""
+    anio = str(p["anio"])
+    if re.fullmatch(anio + r"/\d\d/\d\d", p.get("fecha_pub", "")):
+        return p["fecha_pub"].replace("/", "-")
+    palabra = p["fecha"].split()[0].lower() if " " in p["fecha"] else ""
+    mes = MESES.index(palabra) + 1 if palabra in MESES else 0
+    return f"{anio}-{mes:02d}-00"
+
+
+def fecha_visible(p):
+    """`fecha`, salvo que diga solo el año y fecha_pub dé el mes: entonces «Mes AAAA», coherente con el orden."""
+    mes = int(fecha_orden(p)[5:7])
+    if p["fecha"] == str(p["anio"]) and mes:
+        return f"{MESES[mes - 1].capitalize()} {p['anio']}"
+    return p["fecha"]
