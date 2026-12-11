@@ -533,7 +533,7 @@
    "url": "/publicaciones/2025-agente-cli-docker/",
    "ancla": "",
    "tipo": "texto",
-   "texto": "Octubre 2025. Congreso. LLM y PLN.\nAutores: Robles, R. M.; Fernández, J. M.\nPresentado en: XXXI Congreso Argentino de Ciencias de la Computación (CACIC 2025), Viedma, Río Negro, 6 al 10 de octubre\nPalabras clave: agentes, CLI, Docker, lenguaje natural.\nEnlace: https://sedici.unlp.edu.ar/handle/10915/191417",
+   "texto": "2025. Congreso. LLM y PLN.\nAutores: Robles, R. M.; Fernández, J. M.\nPresentado en: XXXI Congreso Argentino de Ciencias de la Computación (CACIC 2025), Viedma, Río Negro, 6 al 10 de octubre\nPalabras clave: agentes, CLI, Docker, lenguaje natural.\nEnlace: https://sedici.unlp.edu.ar/handle/10915/191417",
    "id": "S67"
   },
   {
@@ -549,7 +549,7 @@
    "url": "/publicaciones/2025-rag-informacion-academica/",
    "ancla": "",
    "tipo": "texto",
-   "texto": "Octubre 2025. Congreso. LLM y PLN.\nAutores: Guerra, F.; Monti, K.; Fernández, J. M.\nPresentado en: XXXI Congreso Argentino de Ciencias de la Computación (CACIC 2025), Viedma, Río Negro, 6 al 10 de octubre\nPalabras clave: RAG, información académica, recuperación de información.\nEnlace: https://sedici.unlp.edu.ar/handle/10915/191535\nResumen: El acceso a información en documentos académicos no estructurados, como programas de asignaturas en PDF, continúa siendo un obstáculo para la comunidad universitaria. Este trabajo propone una solución basada en Retrieval-Augmented Generation (RAG), que integra modelos de lenguaje de gran escala (LLMs) con recuperación semántica para habilitar consultas en lenguaje natural sobre programas de la Universidad Nacional de Luján. La metodología incluye crawling automatizado, extracción y segmentación de texto, vectorización y almacenamiento, complementados con un enrutador inteligente que dirige consultas al índice de cada carrera. Las pruebas preliminares evidencian la capacidad del sistema para recuperar información precisa sobre objetivos, contenidos y docentes, validando la aplicabilidad de RAG en el ámbito académico. Como líneas futuras se plantea optimizar el preprocesamiento OCR, ampliar el corpus y desarrollar una interfaz web accesible para la comunidad.",
+   "texto": "2025. Congreso. LLM y PLN.\nAutores: Guerra, F.; Monti, K.; Fernández, J. M.\nPresentado en: XXXI Congreso Argentino de Ciencias de la Computación (CACIC 2025), Viedma, Río Negro, 6 al 10 de octubre\nPalabras clave: RAG, información académica, recuperación de información.\nEnlace: https://sedici.unlp.edu.ar/handle/10915/191535\nResumen: El acceso a información en documentos académicos no estructurados, como programas de asignaturas en PDF, continúa siendo un obstáculo para la comunidad universitaria. Este trabajo propone una solución basada en Retrieval-Augmented Generation (RAG), que integra modelos de lenguaje de gran escala (LLMs) con recuperación semántica para habilitar consultas en lenguaje natural sobre programas de la Universidad Nacional de Luján. La metodología incluye crawling automatizado, extracción y segmentación de texto, vectorización y almacenamiento, complementados con un enrutador inteligente que dirige consultas al índice de cada carrera. Las pruebas preliminares evidencian la capacidad del sistema para recuperar información precisa sobre objetivos, contenidos y docentes, validando la aplicabilidad de RAG en el ámbito académico. Como líneas futuras se plantea optimizar el preprocesamiento OCR, ampliar el corpus y desarrollar una interfaz web accesible para la comunidad.",
    "id": "S69"
   },
   {
@@ -557,7 +557,7 @@
    "url": "/publicaciones/2025-fine-tuning-hpc-wicc/",
    "ancla": "",
    "tipo": "texto",
-   "texto": "Abril 2025. Congreso. LLM y PLN.\nAutores: Fernández, J. M.; Petrocelli, D. M.; Matuk, R.; Lanson, D.; Zamudio, E.; Cagnina, L. C.; Gil Costa, G. V.; Errecalde, M. L.\nPresentado en: XXVII Workshop de Investigadores en Ciencias de la Computación (WICC 2025), Mendoza, 10 y 11 de abril\nPalabras clave: fine-tuning, HPC, dominio específico, modelos abiertos.\nEnlace: https://sedici.unlp.edu.ar/handle/10915/183892",
+   "texto": "2025. Congreso. LLM y PLN.\nAutores: Fernández, J. M.; Petrocelli, D. M.; Matuk, R.; Lanson, D.; Zamudio, E.; Cagnina, L. C.; Gil Costa, G. V.; Errecalde, M. L.\nPresentado en: XXVII Workshop de Investigadores en Ciencias de la Computación (WICC 2025), Mendoza, 10 y 11 de abril\nPalabras clave: fine-tuning, HPC, dominio específico, modelos abiertos.\nEnlace: https://sedici.unlp.edu.ar/handle/10915/183892",
    "id": "S70"
   },
   {
@@ -569,20 +569,12 @@
    "id": "S71"
   },
   {
-   "titulo": "Publicación: Generación de herramientas de explotación de información ambiental desde bases de datos textuales a partir de técnicas de inteligencia artificial",
-   "url": "/publicaciones/2024-informacion-ambiental-wicc/",
+   "titulo": "Publicación: Productos y procesos de la extensión universitaria en el campo de la gestión ambiental. El Sistema de Información Ambiental Integrada (SIAI) del partido de Luján, Provincia de Buenos Aires",
+   "url": "/publicaciones/2024-siai-cuadernos-extension/",
    "ancla": "",
    "tipo": "texto",
-   "texto": "Abril 2024. Congreso. LLM y PLN.\nAutores: Fernández, J. M.; Lanson, D.; Iglesias, A. N.; Cagnina, L. C.; Errecalde, M. L.\nPresentado en: XXVI Workshop de Investigadores en Ciencias de la Computación (WICC 2024), Puerto Madryn, 18 y 19 de abril\nPalabras clave: información ambiental, minería de textos, bases de datos textuales.\nEnlace: https://sedici.unlp.edu.ar/handle/10915/176171",
+   "texto": "2024. Revista. Ambiente y territorio.\nAutores: Lanson, D.; Iglesias, A. N.; Fernández, J. M.\nPresentado en: Cuadernos de Extensión Universitaria de la UNLPam, Vol. 8, N.º 2, julio-diciembre 2024, Dossier. ISSN 2451-5930, e-ISSN 2718-7500\nPalabras clave: SIAI, extensión universitaria, gestión ambiental.\nEnlace: https://doi.org/10.19137/cuadex-2024-08-0201",
    "id": "S72"
-  },
-  {
-   "titulo": "Publicación: Generación de herramientas de explotación de información ambiental desde bases de datos textuales a partir de técnicas de inteligencia artificial (2)",
-   "url": "/publicaciones/2024-informacion-ambiental-wicc/",
-   "ancla": "",
-   "tipo": "texto",
-   "texto": "Resumen: El avance y desarrollo de la inteligencia artificial ha generado un creciente interés en su aplicación en diversas áreas. Esta tendencia ha impulsado la exploración de nuevas formas de utilizar la inteligencia artificial para producir conocimiento relevante y útil, también en el ámbito ambiental. En particular, se ha identificado un potencial significativo para aprovechar las capacidades de la inteligencia artificial en la generación de información que pueda respaldar la toma de decisiones informada en la gestión ambiental a nivel local. En esa línea, este proyecto se propone se, desde un enfoque enmarcado en el pensamiento complejo, una instancia exploratoria orientada a fortalecer la integración disciplinar de conceptos, para avanzar luego en un balance teórico y experimental donde se complemente el análisis crítico de fuentes (técnica de investigación documental) de información ambiental sobre el área de estudio y el modelado, con el desarrollo de pruebas empíricas de software, algoritmos y métodos, a fin construir una base de conocimiento que posibilite la implementación de los resultados en aplicaciones concretas como el Sistema de Información Ambiental Integrada de Luján (SIAI-Luján), desarrollado en el marco de dos Proyectos de Extensión de la Universidad Nacional de Luján. En este trabajo se describen las acciones emprendidas en el marco de uno de los proyectos de investigación aplicada abordados por el GICiDIA-UNLu, en colaboración con investigadores del LIDIC-UNSL y expertos del dominio, en este caso la información ambiental, así como las líneas de I+D comprendidas en el mismo.",
-   "id": "S73"
   },
   {
    "titulo": "Publicación: Efectos de la incorporación de la bimodalidad en estudiantes que se declaran en situación de discapacidad en una universidad argentina",
@@ -590,7 +582,7 @@
    "ancla": "",
    "tipo": "texto",
    "texto": "2024. Revista. Educación superior.\nAutores: Fernández, J. M.; Oloriz, M. G.\nPresentado en: Razón Crítica, (17), 1-18\nPalabras clave: bimodalidad, discapacidad, inclusión, cohortes.\nEnlace: https://doi.org/10.21789/25007807.2015",
-   "id": "S74"
+   "id": "S73"
   },
   {
    "titulo": "Publicación: Efectos de la incorporación de la bimodalidad en estudiantes que se declaran en situación de discapacidad en una universidad argentina (2)",
@@ -598,15 +590,7 @@
    "ancla": "",
    "tipo": "texto",
    "texto": "Resumen: En esta investigación se analiza el impacto que tuvo la inclusión de prácticas y metodologías de enseñanza mediadas por las Tecnologías de la Información y la Comunicación, así como el aprendizaje activo y el aula invertida en las personas que cursan estudios en la Universidad Nacional de Luján, República Argentina, y se declaran en situación de discapacidad. Partiendo de un estudio anterior, el cual abarcó las cohortes 2010 a 2015 de esta misma institución, se consideraron ahora las cohortes 2018 a 2022 para evaluar el abandono durante el primer año, el egreso y el rendimiento académico, identificando, en cada cohorte, a quienes se declararon en situación de discapacidad al momento de su matriculación. Los resultados obtenidos demuestran que el cambio en los aspectos metodológicos y la implementación de la educación bimodal no impactaron favorablemente en la mejora de la retención y rendimiento académico de estos estudiantes. Finalmente, se observa que la falta de un ámbito colegiado institucional que mantenga una vinculación estrecha y efectiva —lo cual fue señalado como una fortaleza en el estudio anterior— ha incidido, en parte, en los resultados desalentadores respecto al proceso de inclusión educativa de este grupo de estudiantes con demandas y necesidades especiales.",
-   "id": "S75"
-  },
-  {
-   "titulo": "Publicación: Computer Science — CACIC 2023 (libro de actas del XXIX Congreso Argentino de Ciencias de la Computación)",
-   "url": "/publicaciones/2024-computer-science-cacic-2023/",
-   "ancla": "",
-   "tipo": "texto",
-   "texto": "2024. Libro. Edición científica.\nAutores: Pesado, P.; Panessi, W.; Fernández, J. M. (eds.)\nPresentado en: Cham: Springer, 2024. ISBN 978-3-031-62245-8\nPalabras clave: actas, edición, congreso.\nEnlace: https://link.springer.com/book/10.1007/978-3-031-62245-8",
-   "id": "S76"
+   "id": "S74"
   },
   {
    "titulo": "Publicación: Sistemas de Información Ambiental como herramientas para la gestión pública de escala local: el caso del Sistema de Información Ambiental Integral (SIAI) del Partido de Luján, Provincia de Buenos Aires",
@@ -614,31 +598,39 @@
    "ancla": "",
    "tipo": "texto",
    "texto": "2024. Revista. Ambiente y territorio.\nAutores: Lanson, D. E.; Iglesias, A. N.; Fernández, J. M.; Rosenfeld, A.\nPresentado en: Anuario de la División Geografía, (18), 1-10\nPalabras clave: SIAI, gestión pública, información ambiental, escala local.\nEnlace: https://anuario-geografia.unlu.edu.ar/anugeografia/article/view/218\nResumen: El articulo presenta el desarrollo e implementación del Sistema de Información Ambiental Integrada de Luján (SIAI), Buenos Aires, Argentina; una herramienta para la gestión ambiental pública de escala local apta para facilitar la compilación, organización y publicación de datos ambientales para su uso en una toma de decisiones informada orientada al desarrollo sustentable. Para ello se describe la evolución del sistema desde su creación hasta su estado actual y proyección de crecimiento, partiendo de un marco conceptual para una producción reflexiva de información ambiental situada que reconoce sus limitaciones y subjetividades en aras de transparentar su calidad. Finalmente se presentan algunas reflexiones entre las que se destaca la relevancia de la dimensión humana en la aplicación de estas tecnologías.",
+   "id": "S75"
+  },
+  {
+   "titulo": "Publicación: Generación de herramientas de explotación de información ambiental desde bases de datos textuales a partir de técnicas de inteligencia artificial",
+   "url": "/publicaciones/2024-informacion-ambiental-wicc/",
+   "ancla": "",
+   "tipo": "texto",
+   "texto": "2024. Congreso. LLM y PLN.\nAutores: Fernández, J. M.; Lanson, D.; Iglesias, A. N.; Cagnina, L. C.; Errecalde, M. L.\nPresentado en: XXVI Workshop de Investigadores en Ciencias de la Computación (WICC 2024), Puerto Madryn, 18 y 19 de abril\nPalabras clave: información ambiental, minería de textos, bases de datos textuales.\nEnlace: https://sedici.unlp.edu.ar/handle/10915/176171",
+   "id": "S76"
+  },
+  {
+   "titulo": "Publicación: Generación de herramientas de explotación de información ambiental desde bases de datos textuales a partir de técnicas de inteligencia artificial (2)",
+   "url": "/publicaciones/2024-informacion-ambiental-wicc/",
+   "ancla": "",
+   "tipo": "texto",
+   "texto": "Resumen: El avance y desarrollo de la inteligencia artificial ha generado un creciente interés en su aplicación en diversas áreas. Esta tendencia ha impulsado la exploración de nuevas formas de utilizar la inteligencia artificial para producir conocimiento relevante y útil, también en el ámbito ambiental. En particular, se ha identificado un potencial significativo para aprovechar las capacidades de la inteligencia artificial en la generación de información que pueda respaldar la toma de decisiones informada en la gestión ambiental a nivel local. En esa línea, este proyecto se propone se, desde un enfoque enmarcado en el pensamiento complejo, una instancia exploratoria orientada a fortalecer la integración disciplinar de conceptos, para avanzar luego en un balance teórico y experimental donde se complemente el análisis crítico de fuentes (técnica de investigación documental) de información ambiental sobre el área de estudio y el modelado, con el desarrollo de pruebas empíricas de software, algoritmos y métodos, a fin construir una base de conocimiento que posibilite la implementación de los resultados en aplicaciones concretas como el Sistema de Información Ambiental Integrada de Luján (SIAI-Luján), desarrollado en el marco de dos Proyectos de Extensión de la Universidad Nacional de Luján. En este trabajo se describen las acciones emprendidas en el marco de uno de los proyectos de investigación aplicada abordados por el GICiDIA-UNLu, en colaboración con investigadores del LIDIC-UNSL y expertos del dominio, en este caso la información ambiental, así como las líneas de I+D comprendidas en el mismo.",
    "id": "S77"
   },
   {
-   "titulo": "Publicación: Productos y procesos de la extensión universitaria en el campo de la gestión ambiental. El Sistema de Información Ambiental Integrada (SIAI) del partido de Luján, Provincia de Buenos Aires",
-   "url": "/publicaciones/2024-siai-cuadernos-extension/",
+   "titulo": "Publicación: Computer Science — CACIC 2023 (libro de actas del XXIX Congreso Argentino de Ciencias de la Computación)",
+   "url": "/publicaciones/2024-computer-science-cacic-2023/",
    "ancla": "",
    "tipo": "texto",
-   "texto": "2024. Revista. Ambiente y territorio.\nAutores: Lanson, D.; Iglesias, A. N.; Fernández, J. M.\nPresentado en: Cuadernos de Extensión Universitaria de la UNLPam, Vol. 8, N.º 2, julio-diciembre 2024, Dossier. ISSN 2451-5930, e-ISSN 2718-7500\nPalabras clave: SIAI, extensión universitaria, gestión ambiental.\nEnlace: https://doi.org/10.19137/cuadex-2024-08-0201",
+   "texto": "2024. Libro. Edición científica.\nAutores: Pesado, P.; Panessi, W.; Fernández, J. M. (eds.)\nPresentado en: Cham: Springer, 2024. ISBN 978-3-031-62245-8\nPalabras clave: actas, edición, congreso.\nEnlace: https://link.springer.com/book/10.1007/978-3-031-62245-8",
    "id": "S78"
-  },
-  {
-   "titulo": "Publicación: Instance retrieval from non-labeled data as a strategy for automatic classification of imbalanced e-mail datasets",
-   "url": "/publicaciones/2023-instance-retrieval-cacic/",
-   "ancla": "",
-   "tipo": "texto",
-   "texto": "2023. Congreso. LLM y PLN.\nAutores: Fernández, J. M.; Errecalde, M. L.\nPresentado en: XXVIII Congreso Argentino de Ciencias de la Computación (CACIC 2022)\nPalabras clave: clasificación de texto, desbalanceo, correo electrónico, recuperación de instancias.\nEnlace: https://sedici.unlp.edu.ar/handle/10915/149456\nResumen: One of the main challenges in automatic email classification problems occurs when it is necessary to work with a relatively large number of classes and the classes are highly imbalanced. That happens even when non-labeled textual bases are available because manual labeling is costly. In this respect, all automatic text classification strategies –to a greater or lesser extent– are sensitive to the problems of imbalance between classes. The most widely used approaches for learning from unbalanced databases consists of resampling techniques, either by undersampling or oversampling the datasets. However, existing techniques have some problems to be solved. In this work we present a new proposal that consists of balancing the classes of the data set by retrieving unlabeled instances (e-mails) that are similar to those of the minority classes. It is shown that, for the data set used, it is a valid, viable and competitive strategy with respect to the resampling strategies currently used to learn from imbalanced email databases.",
-   "id": "S79"
   },
   {
    "titulo": "Publicación: Descubrimiento de patrones de comportamiento vinculados al abandono en la Universidad Nacional de Luján mediante la aplicación de técnicas de aprendizaje automático",
    "url": "/publicaciones/2023-abandono-unlu-wicc/",
    "ancla": "",
    "tipo": "texto",
-   "texto": "Abril 2023. Congreso. Educación superior.\nAutores: Oloriz, M. G.; Fernández, J. M.; Jara, C.; Martínez, C.; Baquel, R.; Bertoglio, S.; Delfino, H.\nPresentado en: XXV Workshop de Investigadores en Ciencias de la Computación, Universidad Nacional del Noroeste, abril de 2023\nPalabras clave: abandono, aprendizaje automático, minería de datos.",
-   "id": "S80"
+   "texto": "2023. Congreso. Educación superior.\nAutores: Oloriz, M. G.; Fernández, J. M.; Jara, C.; Martínez, C.; Baquel, R.; Bertoglio, S.; Delfino, H.\nPresentado en: XXV Workshop de Investigadores en Ciencias de la Computación, Universidad Nacional del Noroeste, abril de 2023\nPalabras clave: abandono, aprendizaje automático, minería de datos.",
+   "id": "S79"
   },
   {
    "titulo": "Publicación: Descubrimiento de patrones de comportamiento vinculados al abandono en la Universidad Nacional de Luján mediante la aplicación de técnicas de aprendizaje automático (2)",
@@ -646,6 +638,14 @@
    "ancla": "",
    "tipo": "texto",
    "texto": "Resumen: El objetivo principal de este proyecto consiste en identificar comportamientos vinculados al abandono en el ámbito de la Universidad Nacional de Luján, así como también a nivel nacional, a efectos de generar modelos y acciones que permitan disminuir este fenómeno negativo a partir de la aplicación de técnicas y estrategias propias de aprendizaje automático. El estudio del abandono en la educación superior resulta un tema de relevancia dado el continuo debate que se propicia respecto de los recursos públicos que las naciones afectan a su sostenimiento, principalmente en Argentina, donde el subsistema de gestión pública abarca más del 75 % de la matrícula total del sistema. Las altas tasas de abandono ponen en tensión la política de gratuidad e ingreso irrestricto que se aplica históricamente y que es reconocido como uno de los medios para la movilidad social. La multicausalidad del fenómeno requiere de su estudio y análisis desde diferentes perspectivas así como de la definición de políticas académicas para tratar de disminuir el fracaso educativo en el nivel superior. Por su parte, en la actualidad, existen numerosas técnicas de ciencia de datos mediante las cuales es posible extraer conocimiento a partir de bases de datos, las cuales están siendo aplicadas a áreas muy disímiles. Estas técnicas permiten encontrar patrones que no podrían ser descubiertos mediante las técnicas convencionales de análisis de datos multivariantes. En este trabajo se describen las principales acciones desarrolladas, así como las líneas de I+D comprendidas en el mismo.",
+   "id": "S80"
+  },
+  {
+   "titulo": "Publicación: Instance retrieval from non-labeled data as a strategy for automatic classification of imbalanced e-mail datasets",
+   "url": "/publicaciones/2023-instance-retrieval-cacic/",
+   "ancla": "",
+   "tipo": "texto",
+   "texto": "2023. Congreso. LLM y PLN.\nAutores: Fernández, J. M.; Errecalde, M. L.\nPresentado en: XXVIII Congreso Argentino de Ciencias de la Computación (CACIC 2022)\nPalabras clave: clasificación de texto, desbalanceo, correo electrónico, recuperación de instancias.\nEnlace: https://sedici.unlp.edu.ar/handle/10915/149456\nResumen: One of the main challenges in automatic email classification problems occurs when it is necessary to work with a relatively large number of classes and the classes are highly imbalanced. That happens even when non-labeled textual bases are available because manual labeling is costly. In this respect, all automatic text classification strategies –to a greater or lesser extent– are sensitive to the problems of imbalance between classes. The most widely used approaches for learning from unbalanced databases consists of resampling techniques, either by undersampling or oversampling the datasets. However, existing techniques have some problems to be solved. In this work we present a new proposal that consists of balancing the classes of the data set by retrieving unlabeled instances (e-mails) that are similar to those of the minority classes. It is shown that, for the data set used, it is a valid, viable and competitive strategy with respect to the resampling strategies currently used to learn from imbalanced email databases.",
    "id": "S81"
   },
   {
@@ -665,19 +665,19 @@
    "id": "S83"
   },
   {
+   "titulo": "Publicación: Multi-class e-mail classification with a semi-supervised approach based on automatic feature selection and information retrieval",
+   "url": "/publicaciones/2022-multiclass-email-jcc/",
+   "ancla": "",
+   "tipo": "texto",
+   "texto": "2022. Congreso. 2 citas. LLM y PLN.\nAutores: Fernández, J. M.; Errecalde, M.\nPresentado en: Conference on Cloud Computing, Big Data & Emerging Topics (pp. 75-90). Cham: Springer International Publishing\nPalabras clave: clasificación de texto, semi-supervisado, selección de atributos, correo electrónico.\nEnlace: https://doi.org/10.1007/978-3-031-14599-5_6",
+   "id": "S84"
+  },
+  {
    "titulo": "Publicación: La automatización de la certificación de títulos universitarios en Argentina como garantía del derecho al acceso a la información pública y la mejora en el uso de recursos",
    "url": "/publicaciones/2022-certificacion-titulos-ran/",
    "ancla": "",
    "tipo": "texto",
    "texto": "2022. Revista. Educación superior.\nAutores: Oloriz, M.; Rissi, M.; Fernández, J. M.; Masón, M. R.\nPresentado en: RAN — Revista Academia & Negocios, 8(2)\nPalabras clave: certificación de títulos, gestión pública, acceso a la información.\nEnlace: https://doi.org/10.29393/ran8-12acmm40012",
-   "id": "S84"
-  },
-  {
-   "titulo": "Publicación: Multi-class e-mail classification with a semi-supervised approach based on automatic feature selection and information retrieval",
-   "url": "/publicaciones/2022-multiclass-email-jcc/",
-   "ancla": "",
-   "tipo": "texto",
-   "texto": "Junio 2022. Congreso. 2 citas. LLM y PLN.\nAutores: Fernández, J. M.; Errecalde, M.\nPresentado en: Conference on Cloud Computing, Big Data & Emerging Topics (pp. 75-90). Cham: Springer International Publishing\nPalabras clave: clasificación de texto, semi-supervisado, selección de atributos, correo electrónico.\nEnlace: https://doi.org/10.1007/978-3-031-14599-5_6",
    "id": "S85"
   },
   {
@@ -685,7 +685,7 @@
    "url": "/publicaciones/2021-clasificacion-correos-wicc/",
    "ancla": "",
    "tipo": "texto",
-   "texto": "Abril 2021. Congreso. LLM y PLN.\nAutores: Fernández, J. M.; Cavasín, N.; Rodríguez, A.; Errecalde, M.\nPresentado en: XXIII Workshop de Investigadores en Ciencias de la Computación, Universidad Nacional de Chilecito, abril de 2021. ISBN 978-987-24611-3-3\nPalabras clave: clasificación de texto, correo electrónico.\nEnlace: https://sedici.unlp.edu.ar/handle/10915/120066",
+   "texto": "2021. Congreso. LLM y PLN.\nAutores: Fernández, J. M.; Cavasín, N.; Rodríguez, A.; Errecalde, M.\nPresentado en: XXIII Workshop de Investigadores en Ciencias de la Computación, Universidad Nacional de Chilecito, abril de 2021. ISBN 978-987-24611-3-3\nPalabras clave: clasificación de texto, correo electrónico.\nEnlace: https://sedici.unlp.edu.ar/handle/10915/120066",
    "id": "S86"
   },
   {
@@ -713,19 +713,19 @@
    "id": "S89"
   },
   {
-   "titulo": "Publicación: Collaborative, distributed and scalable platform based on mobile, cloud, micro services and containers for intensive computing tasks",
-   "url": "/publicaciones/2020-plataforma-movil-jcc/",
-   "ancla": "",
-   "tipo": "texto",
-   "texto": "2020. Congreso. 1 cita. HPC y cloud.\nAutores: Petrocelli, D.; De Giusti, A. E.; Naiouf, M.\nPresentado en: Short Papers of the 8th Conference on Cloud Computing, Big Data & Emerging Topics (JCC-BD&ET 2020)\nPalabras clave: microservicios, contenedores, móviles, cómputo intensivo.\nEnlace: https://sedici.unlp.edu.ar/handle/10915/104766\nResumen: Compute-heavy workloads are traditionally run on x86-based HPC platforms and Intel, AMD or Nvidia GPUs; these require a high initial capital expense and ongoing maintenance costs. ARM-based mobile devicesoffer a rad-ically different paradigm with substantially lower capital and maintenance costs and higher gains in performance and efficiency in recent years. When compared to their x-86 brethren, they have become ubiquitous in consumer markets and are making steady gains in the server market. Given this shifting computer paradigm, it is conceivable that a cost- and power-efficient solution for our world’s data processing would include those very same ARM-based mobile devices while they are idling. Given that context, we developed and deployed an auto-scalable, distributed and redundant platform on the basis of a cloud-based service managed via container orchestration and microservices that are in charge of recycling and optimizing these idle resources. We tested the platform performing distributed video compression. We concluded the system allows for improvements in terms of scalability, flexibility, stability, efficiency, and cost for compute-heavy work-loads.",
-   "id": "S90"
-  },
-  {
    "titulo": "Publicación: El rendimiento académico de los estudiantes en situación de discapacidad",
    "url": "/publicaciones/2020-rendimiento-discapacidad-retos/",
    "ancla": "",
    "tipo": "texto",
    "texto": "2020. Revista. 2 citas. Educación superior.\nAutores: Oloriz, M.; Fernández, J. M.\nPresentado en: Revista RETOS XXI, 4(1)\nPalabras clave: rendimiento académico, discapacidad, inclusión.\nEnlace: https://doi.org/10.33412/retosxxi.v4.1.2792\nResumen: El rendimiento académico de los estudiantes, principalmente durante los primeros años de estudios universitarios, es uno de los factores con mayor incidencia respecto del abandono educativo. Se caracterizó el abandono en la Universidad Nacional de Luján (UNLu), analizando las posibles causas del fenómeno y estudiando el impacto de los Programas de Becas respecto de la mejora en la retención y el rendimiento académico de los estudiantes. La UNLu ha implementado desde el año 2008 una Comisión Permanente de Seguimiento de la Accesibilidad que tiene por finalidad contribuir a superar las barreras a la accesibilidad y la promoción de los estudiantes con discapacidad. Se abordó el estudio del rendimiento académico y abandono de aquellos ingresantes que declaran alguna situación de discapacidad al momento de su inscripción. Se trabajó con los ingresantes de las cohortes 2010 a 2015, encontrando un mejor desempeño de los estudiantes que se declararon en situación de discapacidad respecto de los demás integrantes de la misma corte, tanto en su desempeño académico como en la tasa de abandono y la tasa de graduación.",
+   "id": "S90"
+  },
+  {
+   "titulo": "Publicación: Collaborative, distributed and scalable platform based on mobile, cloud, micro services and containers for intensive computing tasks",
+   "url": "/publicaciones/2020-plataforma-movil-jcc/",
+   "ancla": "",
+   "tipo": "texto",
+   "texto": "2020. Congreso. 1 cita. HPC y cloud.\nAutores: Petrocelli, D.; De Giusti, A. E.; Naiouf, M.\nPresentado en: Short Papers of the 8th Conference on Cloud Computing, Big Data & Emerging Topics (JCC-BD&ET 2020)\nPalabras clave: microservicios, contenedores, móviles, cómputo intensivo.\nEnlace: https://sedici.unlp.edu.ar/handle/10915/104766\nResumen: Compute-heavy workloads are traditionally run on x86-based HPC platforms and Intel, AMD or Nvidia GPUs; these require a high initial capital expense and ongoing maintenance costs. ARM-based mobile devicesoffer a rad-ically different paradigm with substantially lower capital and maintenance costs and higher gains in performance and efficiency in recent years. When compared to their x-86 brethren, they have become ubiquitous in consumer markets and are making steady gains in the server market. Given this shifting computer paradigm, it is conceivable that a cost- and power-efficient solution for our world’s data processing would include those very same ARM-based mobile devices while they are idling. Given that context, we developed and deployed an auto-scalable, distributed and redundant platform on the basis of a cloud-based service managed via container orchestration and microservices that are in charge of recycling and optimizing these idle resources. We tested the platform performing distributed video compression. We concluded the system allows for improvements in terms of scalability, flexibility, stability, efficiency, and cost for compute-heavy work-loads.",
    "id": "S91"
   },
   {
@@ -3597,7 +3597,7 @@
    "url": "/maestria-ciencia-datos/aranceles/",
    "ancla": "pagos",
    "tipo": "texto",
-   "texto": "Cómo pagar\nCuota: del 1 al 10 de cada mes Ver resolución\nEl pago se realiza por transferencia bancaria a la cuenta de la Universidad, con los datos que figuran a continuación.\nDatos para transferencia\nUNIVERSIDAD NACIONAL DE LUJÁN\nCTA CTE 3227770/64 – Banco Nación Sucursal N.º 2300\nCUIT 30-58676240-7\nCBU 0110032720003227770644\nImportante: el comprobante de la matrícula se sube desde el enlace personal que llega con la admisión, y desde ahí se envía a Aranceles de Posgrado con los datos para la factura. Los comprobantes de las cuotas se envían a arancelesposgrado@unlu.edu.ar, con copia a licdia@unlu.edu.ar, indicando nombre, apellido, N.º de documento y carrera/curso.",
+   "texto": "Cómo pagar\nCuota: del 1 al 10 de cada mes Ver resolución\nEl pago se realiza por transferencia bancaria a la cuenta de la Universidad, con los datos que figuran a continuación.\nDatos para transferencia\nUNIVERSIDAD NACIONAL DE LUJÁN\nCTA CTE 3227770/64 – Banco Nación Sucursal N.º 2300\nCUIT 30-58676240-7\nCBU 0110032720003227770644\nImportante: el comprobante se envía a arancelesposgrado@unlu.edu.ar, con copia a licdia@unlu.edu.ar, indicando nombre, apellido, N.º de documento y carrera/curso.",
    "id": "S450"
   },
   {
@@ -3605,7 +3605,7 @@
    "url": "/maestria-ciencia-datos/aranceles/",
    "ancla": "",
    "tipo": "texto",
-   "texto": "Consultas y preinscripción\nLas consultas se reciben a través del formulario de la página principal. Ir al formulario",
+   "texto": "Consultas y preinscripción\nLas consultas se reciben a través del formulario de la página principal, y quienes lo completan reciben el aviso cuando se habilite la preinscripción. Solicitar información",
    "id": "S451"
   },
   {
@@ -3621,7 +3621,7 @@
    "url": "/maestria-ciencia-datos/aranceles/",
    "ancla": "",
    "tipo": "texto",
-   "texto": "Quienes deban cursar uno o más cursos de nivelación abonan un único derecho de nivelación de una cuota en abril de 2027, que no está incluido en el total.\nLas becas se aplican también a estos conceptos.\nCursos individuales\nLos cursos de la Maestría también pueden cursarse de manera individual, sin inscripción al programa completo, por profesionales que los requieran en el marco de planes doctorales o maestrías semi-estructuradas que los reconozcan como créditos académicos.\nPara estos cursantes externos a la carrera, el arancel equivale a 1,5 cuotas mensuales por curso ($600.000), abonadas al inicio del dictado. Las becas aplican en los mismos términos: 50% para docentes y nodocentes y 25% para graduados de la UNLu.\nFacturación\nLa factura se solicita por correo electrónico a arancelesposgrado@unlu.edu.ar con los siguientes datos:\nNombre y apellido\nCUIT / CUIL\nCondición IVA\nDirección\nLa factura se emite una vez registrado el pago. La de la matrícula se solicita sola, con los datos que se cargan al subir el comprobante desde el enlace personal.\nVolver",
+   "texto": "Quienes deban cursar uno o más cursos de nivelación abonan un único derecho de nivelación de una cuota en abril de 2027, que no está incluido en el total.\nLas becas se aplican también a estos conceptos.\nCursos individuales\nLos cursos de la Maestría también pueden cursarse de manera individual, sin inscripción al programa completo, por profesionales que los requieran en el marco de planes doctorales o maestrías semi-estructuradas que los reconozcan como créditos académicos.\nPara estos cursantes externos a la carrera, el arancel equivale a 1,5 cuotas mensuales por curso ($600.000), abonadas al inicio del dictado. Las becas aplican en los mismos términos: 50% para docentes y nodocentes y 25% para graduados de la UNLu.\nFacturación\nLa factura se solicita por correo electrónico a arancelesposgrado@unlu.edu.ar con los siguientes datos:\nNombre y apellido\nCUIT / CUIL\nCondición IVA\nDirección\nLa factura se emite una vez registrado el pago.\nVolver",
    "id": "S453"
   },
   {
@@ -3653,7 +3653,7 @@
    "url": "/maestria-ciencia-datos/",
    "ancla": "containerInfo",
    "tipo": "texto",
-   "texto": "Modalidad: Sincrónica, en forma remota o en el aula\nHorario: Dos veces por semana, de 18 a 21 h\nEstado: Primera cohorte 2027 Inscripción abierta\nInicio de cursada: Mayo de 2027\nDuración: 2 años, en régimen semestral\nInscripción: Diciembre de 2026 a abril de 2027 Cupos limitados - 40 vacantes\nInscribirme\nTítulo: Magíster en Ciencia de Datos, con validez nacional",
+   "texto": "Modalidad: Sincrónica, en forma remota o en el aula\nHorario: Dos veces por semana, de 18 a 21 h\nEstado: Primera cohorte 2027 Inscripción abierta\nInicio de cursada: Mayo de 2027\nDuración: 2 años, en régimen semestral\nInscripción: Diciembre de 2026 a abril de 2027 Cupos limitados - 40 vacantes\nSolicitar información\nTítulo: Magíster en Ciencia de Datos, con validez nacional",
    "id": "S457"
   },
   {
@@ -3797,7 +3797,7 @@
    "url": "/maestria-ciencia-datos/",
    "ancla": "faq",
    "tipo": "texto",
-   "texto": "Preguntas frecuentes\nTítulo de Magíster en Ciencia de Datos, con Reconocimiento Oficial y Validez Nacional (Disposición SSPU N° 490/25). Propuesta interinstitucional de la UNLu y la FCyT-UADER, acreditada favorablemente por CONEAU (Acta 621, 25/11/2024).\nCursada sincrónica, con encuentros que pueden seguirse en forma remota o en el aula, en el marco de la modalidad presencial con la que la carrera está acreditada. Régimen semestral, 2 años de duración. Estructura: 8 cursos obligatorios, 2 optativos y tesis, con 776 horas en total. Los cursos se dictan de forma consecutiva, con 2 encuentros semanales sincrónicos de tres horas, desde las 18 h, que pueden seguirse en forma remota o en el aula y cubren el 60% de la carga horaria.\nLa inscripción a la primera cohorte 2027 está abierta Inscripción abierta, de diciembre de 2026 a abril de 2027, y la cursada comienza en mayo de 2027. Los cupos son limitados: 40 vacantes por cohorte. La apertura está sujeta a un mínimo de inscriptos; si no se alcanza, se reintegra la matrícula.\nTítulo de grado universitario. El Comité Académico evalúa los antecedentes de cada aspirante y asigna, cuando corresponde, cursos de nivelación. El cupo es limitado, de 40 vacantes por cohorte.",
+   "texto": "Preguntas frecuentes\nTítulo de Magíster en Ciencia de Datos, con Reconocimiento Oficial y Validez Nacional (Disposición SSPU N° 490/25). Propuesta interinstitucional de la UNLu y la FCyT-UADER, acreditada favorablemente por CONEAU (Acta 621, 25/11/2024).\nCursada sincrónica, con encuentros que pueden seguirse en forma remota o en el aula, en el marco de la modalidad presencial con la que la carrera está acreditada. Régimen semestral, 2 años de duración. Estructura: 8 cursos obligatorios, 2 optativos y tesis, con 776 horas en total. Los cursos se dictan de forma consecutiva, con 2 encuentros semanales sincrónicos de tres horas, desde las 18 h, que pueden seguirse en forma remota o en el aula y cubren el 60% de la carga horaria.\nLa inscripción a la primera cohorte 2027 está abierta Inscripción abierta, de diciembre de 2026 a abril de 2027, y la cursada comienza en mayo de 2027. Los cupos son limitados: 40 vacantes por cohorte. La apertura está sujeta a un mínimo de inscriptos; si no se alcanza, se reintegra la matrícula. Quienes completen la solicitud de información reciben el aviso cuando se habilite la preinscripción.\nTítulo de grado universitario. El Comité Académico evalúa los antecedentes de cada aspirante y asigna, cuando corresponde, cursos de nivelación. El cupo es limitado, de 40 vacantes por cohorte.",
    "id": "S475"
   },
   {
@@ -3813,7 +3813,7 @@
    "url": "/maestria-ciencia-datos/",
    "ancla": "contact",
    "tipo": "texto",
-   "texto": "Solicitud de información\nLa apertura de la inscripción se comunicará por correo electrónico\nDatos de contacto",
+   "texto": "Solicitud de información\nEl aviso de la preinscripción llega por correo electrónico\nDatos de contacto",
    "id": "S477"
   },
   {
@@ -3821,7 +3821,7 @@
    "url": "/maestria-ciencia-datos/",
    "ancla": "",
    "tipo": "texto",
-   "texto": "Maestría en Ciencia de Datos\nUniversidad Nacional de Luján - Universidad Autónoma de Entre Ríos\nInscripción abierta - Primera cohorte 2027 - Cupos limitados Inscribirme Solicitar información\nPresentación\nLa Maestría en Ciencia de Datos forma profesionales capaces de diseñar, implementar e interpretar soluciones basadas en datos, con criterio ético y legal sobre el uso de la información. Es una carrera de posgrado de la Universidad Nacional de Luján y la Facultad de Ciencia y Tecnología de la UADER, acreditada por CONEAU y con título de validez nacional.\nLa maestría en cuarenta términos\ndatos\nmodelos\nregresión\naprendizaje\nobjetivos\nrepresentaciones\nformulación\nanálisis discriminante lineal\nanálisis en componentes principales\nanálisis factorial de correspondencias\nbinning\ncasos paradigmáticos\nclustering jerárquico\nconceptualización del problema\ncross-validation\ndata-informed\ndivisión en entrenamiento\nestadística geoespacial\nevaluación de la visualización\nevaluar la incertidumbre\nexplicación de la variabilidad\nmétodos lineales\nmétricas de performance\noptimización básica\nprivacidad de los usuarios\nsupport vector machines\ntransformación\ndata-driven\ndiscretización\nobjetivo de la investigación\nscraping\ngeneración\nDBSCAN\nbagging\ncrawling\nembeddings\nmáxima verosimilitud\nboosting\ndefinición del problema\nreducción de dimensionalidad\nVarios cursos\nTécnicas de análisis\nFundamentos\nAprendizaje automático\nVisualización\nAplicada I\nAplicada II\nLegales y éticos\nTaller de tesis",
+   "texto": "Maestría en Ciencia de Datos\nUniversidad Nacional de Luján - Universidad Autónoma de Entre Ríos\nInscripción abierta - Primera cohorte 2027 - Cupos limitados Solicitar información\nPresentación\nLa Maestría en Ciencia de Datos forma profesionales capaces de diseñar, implementar e interpretar soluciones basadas en datos, con criterio ético y legal sobre el uso de la información. Es una carrera de posgrado de la Universidad Nacional de Luján y la Facultad de Ciencia y Tecnología de la UADER, acreditada por CONEAU y con título de validez nacional.\nLa maestría en cuarenta términos\ndatos\nmodelos\nregresión\naprendizaje\nobjetivos\nrepresentaciones\nformulación\nanálisis discriminante lineal\nanálisis en componentes principales\nanálisis factorial de correspondencias\nbinning\ncasos paradigmáticos\nclustering jerárquico\nconceptualización del problema\ncross-validation\ndata-informed\ndivisión en entrenamiento\nestadística geoespacial\nevaluación de la visualización\nevaluar la incertidumbre\nexplicación de la variabilidad\nmétodos lineales\nmétricas de performance\noptimización básica\nprivacidad de los usuarios\nsupport vector machines\ntransformación\ndata-driven\ndiscretización\nobjetivo de la investigación\nscraping\ngeneración\nDBSCAN\nbagging\ncrawling\nembeddings\nmáxima verosimilitud\nboosting\ndefinición del problema\nreducción de dimensionalidad\nVarios cursos\nTécnicas de análisis\nFundamentos\nAprendizaje automático\nVisualización\nAplicada I\nAplicada II\nLegales y éticos\nTaller de tesis",
    "id": "S478"
   },
   {
@@ -3829,7 +3829,7 @@
    "url": "/maestria-ciencia-datos/",
    "ancla": "",
    "tipo": "texto",
-   "texto": "Tamaño según TF-IDF: cantidad de cursos obligatorios en cuyos contenidos mínimos aparece el término (Res. HCS 789/23), ponderada por su rareza en los 21.364 documentos del digesto de la UNLu. Color según el curso donde aparece; en blanco, los que aparecen en más de uno.\nInscripción abierta a la primera cohorte 2027 - Cupos limitados: 40 vacantes | Inscribirme\nInicio de cursada\nMayo de 2027\nModalidad\nSincrónica, en forma remota o en el aula\nTítulo\nMagíster en Ciencia de Datos\nDuración\n2 años - 776 h\nInscribirme - cupos limitados",
+   "texto": "Tamaño según TF-IDF: cantidad de cursos obligatorios en cuyos contenidos mínimos aparece el término (Res. HCS 789/23), ponderada por su rareza en los 21.364 documentos del digesto de la UNLu. Color según el curso donde aparece; en blanco, los que aparecen en más de uno.\nInscripción abierta a la primera cohorte 2027 - Cupos limitados: 40 vacantes | Solicitar información sobre la inscripción\nInicio de cursada\nMayo de 2027\nModalidad\nSincrónica, en forma remota o en el aula\nTítulo\nMagíster en Ciencia de Datos\nDuración\n2 años - 776 h\nSolicitar información",
    "id": "S479"
   },
   {
@@ -3893,7 +3893,7 @@
    "url": "/maestria-ciencia-datos/por-que-elegirnos/",
    "ancla": "",
    "tipo": "texto",
-   "texto": "Primera cohorte 2027 Inscripción abierta\nLa inscripción está abierta de diciembre de 2026 a abril de 2027. Los cupos son limitados: 40 vacantes por cohorte. Inscribirme",
+   "texto": "Primera cohorte 2027 Inscripción abierta\nLa inscripción está abierta de diciembre de 2026 a abril de 2027. Los cupos son limitados: 40 vacantes por cohorte. Quienes completen la solicitud de información reciben el aviso cuando se habilite la preinscripción. Solicitar información",
    "id": "S487"
   },
   {
@@ -3941,7 +3941,7 @@
    "url": "/maestria-ciencia-datos/requisitos/",
    "ancla": "",
    "tipo": "texto",
-   "texto": "Inscripción de diciembre de 2026 a abril de 2027, con admisión continua. Cursos de nivelación en abril y cursada desde mayo de 2027. Ver el cronograma.\nConsultas sobre el perfil o la documentación\nLa Comisión Académica revisa la documentación cada semana y el resultado se comunica por correo los viernes. Las consultas sobre el perfil de cada aspirante se reciben por WhatsApp.\nSolicitar información\nVolver",
+   "texto": "Inscripción de diciembre de 2026 a abril de 2027, con admisión continua. Cursos de nivelación en abril y cursada desde mayo de 2027. Ver el cronograma.\nConsultas sobre el perfil o la documentación\nLa Comisión Académica revisa cada semana las preinscripciones finalizadas y el resultado se comunica por correo los viernes. Las consultas sobre el perfil de cada aspirante se reciben por WhatsApp.\nSolicitar información\nVolver",
    "id": "S493"
   },
   {

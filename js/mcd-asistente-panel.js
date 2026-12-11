@@ -33,7 +33,7 @@
         'destinatarios': ['¿Necesito saber programar?', '¿Qué salida laboral tiene?', '¿Cómo es la cursada si trabajo todo el día?'],
         'enfoque': ['¿Qué se ve en Aprendizaje Automático?', '¿Quiénes son los docentes?', '¿Cómo es la tesis?'],
         'por-que-elegirnos': ['¿Quiénes son los docentes?', '¿Cómo es la tesis?', '¿El título tiene validez nacional?'],
-        'inscripcion-maestria-ciencia-datos': ['¿Cómo me inscribo?', '¿Hasta cuándo me puedo inscribir?', '¿Cuántas vacantes hay?']
+        'inscripcion-maestria-ciencia-datos': ['¿Cómo me inscribo?', '¿Qué pasa después de inscribirme?', '¿Hasta cuándo me puedo inscribir?']
     };
     // Grupos de páginas y sus colores: los de los grupos del encabezado de la portada (js/mcd-hero-fondo.js)
     var GRUPOS = {
